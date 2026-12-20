@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-20T19:08:48.000Z",
-  "summary": "20 Dec 2026: live Chartoo US Apple Music Reggae songs unchanged (#92 Top Notch, #127 Wild n' Rich; 18:42:37 displayed); videos refreshed (19:06:52, 6 matches). US PopVortex iTunes Reggae #58 Top Notch (Chartoo #99 at 12:34:43, trackers differ); Modern Dancehall #18. Kworb 450 complete Songs 12:20 EST unchanged; Jamarii stale (12 Dec). Reggae Vibes Jamaica and Soundcharts airplay reconfirmed; Florida station rank column unavailable, dated Observer #2 retained. Spotify, YouTube, Shazam, Audiomack, Deezer, Amazon, Billboard and other markets/genre/video coverage incomplete or stale; older verified observations retained.",
+  "checkedAt": "2026-12-20T19:11:22.455Z",
+  "summary": "20 Dec 2026: Official Apple Music US Reggae Top 200 fully inspected: Top Notch #92; Wild n' Rich #127; both corroborate Chartoo. US Apple Music Reggae videos refreshed (19:06:52, 6 matches). US PopVortex iTunes Reggae #58 Top Notch (Chartoo #99 at 12:34:43, trackers differ); Modern Dancehall #18. Kworb 450 complete Songs 12:20 EST unchanged; Jamarii stale (12 Dec). Reggae Vibes Jamaica and Soundcharts airplay reconfirmed; Florida dated Observer #2 retained. Spotify, YouTube, Shazam, Audiomack, Deezer, Amazon, Billboard and other markets/genre/video coverage incomplete or stale; older verified observations retained.",
   "rows": [
     {
       "t": "days",
@@ -287,9 +287,9 @@
       "l": "United States",
       "date": "20 Dec 2026",
       "d": 23,
-      "url": "https://www.chartoo.com/apple-music/top-songs/24-reggae",
+      "url": "https://music.apple.com/us/new/top-charts/songs/?genreId=24",
       "h": false,
-      "notes": "Chartoo rendered source timestamp 2026-12-20 18:42:37 (time as displayed; ranks unchanged from previous check)."
+      "notes": "Apple Music official US Reggae Top 200 fully inspected 20 Dec 2026; position matches Chartoo snapshot 18:42:37 (movement from Chartoo; Apple does not show movement)."
     },
     {
       "t": "wild",
@@ -299,9 +299,9 @@
       "l": "United States",
       "date": "20 Dec 2026",
       "d": 11,
-      "url": "https://www.chartoo.com/apple-music/top-songs/24-reggae",
+      "url": "https://music.apple.com/us/new/top-charts/songs/?genreId=24",
       "h": false,
-      "notes": "Chartoo rendered source timestamp 2026-12-20 18:42:37 (time as displayed; ranks unchanged from previous check)."
+      "notes": "Apple Music official US Reggae Top 200 fully inspected 20 Dec 2026; position matches Chartoo snapshot 18:42:37 (movement from Chartoo; Apple does not show movement)."
     },
     {
       "t": "good",
