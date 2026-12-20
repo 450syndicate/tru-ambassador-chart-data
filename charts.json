@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-20T22:08:22Z",
-  "summary": "20 Dec 2026: official Apple Music Reggae Top 200 in US, Jamaica, UK & Canada and all-genre US/Jamaica fully inspected. Chartoo streaming/video/sales snapshots updated; PopVortex confirms US reggae downloads. Kworb 450 full Songs 16:20 EST: Grenada iTunes #4 new; Jamarii stale (12 Dec). Reggae Vibes and Soundcharts airplay reconfirmed. Florida station rank column unavailable; dated Observer #2 retained. Spotify/official YouTube/Shazam incomplete or inaccessible; Deezer/Audiomack stale, Amazon/Billboard/iTunes videos unverified. Prior rows retained where checks were incomplete.",
+  "checkedAt": "2026-12-20T23:13:56Z",
+  "summary": "20 Dec 2026: official Apple Music Reggae Top 200 US/Jamaica/UK/Canada and all-genre US/Jamaica fully inspected; unchanged. Chartoo US reggae and modern dancehall downloads updated (23:11); PopVortex confirms #44. Chartoo streaming/video snapshots unchanged. Kworb 450 full Songs 17:50 EST unchanged; Jamarii stale (12 Dec). Reggae Vibes and Soundcharts airplay reconfirmed. Florida station rank column blank; dated Observer #2 retained. Official Spotify/YouTube/Shazam inaccessible or incomplete; Deezer/Audiomack/Amazon/Billboard and iTunes music videos lack verified fresh results. Prior rows retained where checks incomplete.",
   "rows": [
     {
       "t": "days",
@@ -133,7 +133,7 @@
       "d": 67,
       "url": "https://kworb.net/itunes/artist/450.html",
       "h": false,
-      "notes": "Kworb source snapshot 2026-12-20 16:20 EST; complete Songs listing; 24-hour movement."
+      "notes": "Kworb source snapshot 2026-12-20 17:50 EST; complete Songs listing; 24-hour movement."
     },
     {
       "t": "notch",
@@ -145,7 +145,7 @@
       "d": -5,
       "url": "https://kworb.net/itunes/artist/450.html",
       "h": false,
-      "notes": "Kworb source snapshot 2026-12-20 16:20 EST; complete Songs listing; 24-hour movement."
+      "notes": "Kworb source snapshot 2026-12-20 17:50 EST; complete Songs listing; 24-hour movement."
     },
     {
       "t": "notch",
@@ -157,7 +157,7 @@
       "d": 143,
       "url": "https://kworb.net/itunes/artist/450.html",
       "h": false,
-      "notes": "Kworb source snapshot 2026-12-20 16:20 EST; complete Songs listing; 24-hour movement."
+      "notes": "Kworb source snapshot 2026-12-20 17:50 EST; complete Songs listing; 24-hour movement."
     },
     {
       "t": "notch",
@@ -169,7 +169,7 @@
       "d": null,
       "url": "https://music.apple.com/jm/new/top-charts/songs/",
       "h": false,
-      "notes": "Official Jamaica all-genre Top 200 fully inspected 20 Dec 2026, 17:01–17:07 EST; Apple does not display upstream timestamp. Newer first-party observation supersedes Kworb snapshot 2026-12-20 16:20 EST (#64); no verified movement."
+      "notes": "Official Top 200 fully inspected 20 Dec 2026, 18:08–18:12 EST; Apple does not display upstream timestamp. Newer first-party observation supersedes Kworb 2026-12-20 17:50 EST (#64); movement not verified."
     },
     {
       "t": "notch",
@@ -181,7 +181,7 @@
       "d": 51,
       "url": "https://kworb.net/itunes/artist/450.html",
       "h": false,
-      "notes": "Kworb source snapshot 2026-12-20 16:20 EST; complete Songs listing; 24-hour movement."
+      "notes": "Kworb source snapshot 2026-12-20 17:50 EST; complete Songs listing; 24-hour movement."
     },
     {
       "t": "notch",
@@ -193,7 +193,7 @@
       "d": "New",
       "url": "https://kworb.net/itunes/artist/450.html",
       "h": false,
-      "notes": "Kworb source snapshot 2026-12-20 16:20 EST; complete Songs listing; 24-hour movement."
+      "notes": "Kworb source snapshot 2026-12-20 17:50 EST; complete Songs listing; 24-hour movement."
     },
     {
       "t": "notch",
@@ -205,7 +205,7 @@
       "d": 13,
       "url": "https://kworb.net/itunes/artist/450.html",
       "h": false,
-      "notes": "Kworb source snapshot 2026-12-20 16:20 EST; complete Songs listing; 24-hour movement."
+      "notes": "Kworb source snapshot 2026-12-20 17:50 EST; complete Songs listing; 24-hour movement."
     },
     {
       "t": "notch",
@@ -217,7 +217,7 @@
       "d": 61,
       "url": "https://kworb.net/itunes/artist/450.html",
       "h": false,
-      "notes": "Kworb source snapshot 2026-12-20 16:20 EST; complete Songs listing; 24-hour movement."
+      "notes": "Kworb source snapshot 2026-12-20 17:50 EST; complete Songs listing; 24-hour movement."
     },
     {
       "t": "notch",
@@ -229,7 +229,7 @@
       "d": -8,
       "url": "https://kworb.net/itunes/artist/450.html",
       "h": false,
-      "notes": "Kworb source snapshot 2026-12-20 16:20 EST; complete Songs listing; 24-hour movement."
+      "notes": "Kworb source snapshot 2026-12-20 17:50 EST; complete Songs listing; 24-hour movement."
     },
     {
       "t": "notch",
@@ -241,7 +241,7 @@
       "d": -21,
       "url": "https://kworb.net/itunes/artist/450.html",
       "h": false,
-      "notes": "Kworb source snapshot 2026-12-20 16:20 EST; complete Songs listing; 24-hour movement."
+      "notes": "Kworb source snapshot 2026-12-20 17:50 EST; complete Songs listing; 24-hour movement."
     },
     {
       "t": "notch",
@@ -253,7 +253,7 @@
       "d": -24,
       "url": "https://kworb.net/itunes/artist/450.html",
       "h": false,
-      "notes": "Kworb source snapshot 2026-12-20 16:20 EST; complete Songs listing; 24-hour movement."
+      "notes": "Kworb source snapshot 2026-12-20 17:50 EST; complete Songs listing; 24-hour movement."
     },
     {
       "t": "notch",
@@ -265,7 +265,7 @@
       "d": "New",
       "url": "https://kworb.net/itunes/artist/450.html",
       "h": false,
-      "notes": "Kworb source snapshot 2026-12-20 16:20 EST; complete Songs listing; 24-hour movement."
+      "notes": "Kworb source snapshot 2026-12-20 17:50 EST; complete Songs listing; 24-hour movement."
     },
     {
       "t": "notch",
@@ -277,7 +277,7 @@
       "d": -30,
       "url": "https://kworb.net/itunes/artist/450.html",
       "h": false,
-      "notes": "Kworb source snapshot 2026-12-20 16:20 EST; complete Songs listing; 24-hour movement."
+      "notes": "Kworb source snapshot 2026-12-20 17:50 EST; complete Songs listing; 24-hour movement."
     },
     {
       "t": "good",
@@ -289,7 +289,7 @@
       "d": "New",
       "url": "https://kworb.net/itunes/artist/450.html",
       "h": false,
-      "notes": "Kworb source snapshot 2026-12-20 16:20 EST; complete Songs listing; 24-hour movement."
+      "notes": "Kworb source snapshot 2026-12-20 17:50 EST; complete Songs listing; 24-hour movement."
     },
     {
       "t": "good",
@@ -301,7 +301,7 @@
       "d": "New",
       "url": "https://kworb.net/itunes/artist/450.html",
       "h": false,
-      "notes": "Kworb source snapshot 2026-12-20 16:20 EST; complete Songs listing; 24-hour movement."
+      "notes": "Kworb source snapshot 2026-12-20 17:50 EST; complete Songs listing; 24-hour movement."
     },
     {
       "t": "journey",
@@ -313,7 +313,7 @@
       "d": "New",
       "url": "https://kworb.net/itunes/artist/450.html",
       "h": false,
-      "notes": "Kworb source snapshot 2026-12-20 16:20 EST; complete Songs listing; 24-hour movement."
+      "notes": "Kworb source snapshot 2026-12-20 17:50 EST; complete Songs listing; 24-hour movement."
     },
     {
       "t": "journey",
@@ -325,7 +325,7 @@
       "d": "New",
       "url": "https://kworb.net/itunes/artist/450.html",
       "h": false,
-      "notes": "Kworb source snapshot 2026-12-20 16:20 EST; complete Songs listing; 24-hour movement."
+      "notes": "Kworb source snapshot 2026-12-20 17:50 EST; complete Songs listing; 24-hour movement."
     },
     {
       "t": "journey",
@@ -337,7 +337,7 @@
       "d": 27,
       "url": "https://kworb.net/itunes/artist/450.html",
       "h": false,
-      "notes": "Kworb source snapshot 2026-12-20 16:20 EST; complete Songs listing; 24-hour movement."
+      "notes": "Kworb source snapshot 2026-12-20 17:50 EST; complete Songs listing; 24-hour movement."
     },
     {
       "t": "imperfections",
@@ -349,7 +349,7 @@
       "d": "New",
       "url": "https://kworb.net/itunes/artist/450.html",
       "h": false,
-      "notes": "Kworb source snapshot 2026-12-20 16:20 EST; complete Songs listing; 24-hour movement."
+      "notes": "Kworb source snapshot 2026-12-20 17:50 EST; complete Songs listing; 24-hour movement."
     },
     {
       "t": "badgyal",
@@ -361,7 +361,7 @@
       "d": "New",
       "url": "https://kworb.net/itunes/artist/450.html",
       "h": false,
-      "notes": "Kworb source snapshot 2026-12-20 16:20 EST; complete Songs listing; 24-hour movement."
+      "notes": "Kworb source snapshot 2026-12-20 17:50 EST; complete Songs listing; 24-hour movement."
     },
     {
       "t": "wellnessbench",
@@ -373,7 +373,7 @@
       "d": "New",
       "url": "https://kworb.net/itunes/artist/450.html",
       "h": false,
-      "notes": "Kworb source snapshot 2026-12-20 16:20 EST; complete Songs listing; 24-hour movement."
+      "notes": "Kworb source snapshot 2026-12-20 17:50 EST; complete Songs listing; 24-hour movement."
     },
     {
       "t": "wild",
@@ -385,7 +385,7 @@
       "d": "New",
       "url": "https://kworb.net/itunes/artist/450.html",
       "h": false,
-      "notes": "Kworb source snapshot 2026-12-20 16:20 EST; complete Songs listing; 24-hour movement."
+      "notes": "Kworb source snapshot 2026-12-20 17:50 EST; complete Songs listing; 24-hour movement."
     },
     {
       "t": "notch",
@@ -397,7 +397,7 @@
       "d": 30,
       "url": "https://music.apple.com/us/new/top-charts/songs/?genreId=24",
       "h": false,
-      "notes": "Official United States Reggae Top 200 fully inspected 20 Dec 2026, 17:01–17:07 EST; Apple does not display upstream timestamp. Rank matches Chartoo displayed snapshot 2026-12-20 22:03:04; movement from Chartoo."
+      "notes": "Official Top 200 fully inspected 20 Dec 2026, 18:08–18:12 EST; Apple does not display upstream timestamp. Rank matches Chartoo displayed snapshot 2026-12-20 22:03:04; movement from Chartoo."
     },
     {
       "t": "wild",
@@ -409,7 +409,7 @@
       "d": 8,
       "url": "https://music.apple.com/us/new/top-charts/songs/?genreId=24",
       "h": false,
-      "notes": "Official United States Reggae Top 200 fully inspected 20 Dec 2026, 17:01–17:07 EST; Apple does not display upstream timestamp. Rank matches Chartoo displayed snapshot 2026-12-20 22:03:04; movement from Chartoo."
+      "notes": "Official Top 200 fully inspected 20 Dec 2026, 18:08–18:12 EST; Apple does not display upstream timestamp. Rank matches Chartoo displayed snapshot 2026-12-20 22:03:04; movement from Chartoo."
     },
     {
       "t": "notch",
@@ -421,7 +421,7 @@
       "d": null,
       "url": "https://music.apple.com/jm/new/top-charts/songs/?genreId=24",
       "h": false,
-      "notes": "Official Jamaica Reggae Top 200 fully inspected 20 Dec 2026, 17:01–17:07 EST; Apple does not display upstream timestamp. Movement not published."
+      "notes": "Official Top 200 fully inspected 20 Dec 2026, 18:08–18:12 EST; Apple does not display upstream timestamp. Movement not published."
     },
     {
       "t": "notch",
@@ -433,7 +433,7 @@
       "d": null,
       "url": "https://music.apple.com/gb/new/top-charts/songs/?genreId=24",
       "h": false,
-      "notes": "Official United Kingdom Reggae Top 200 fully inspected 20 Dec 2026, 17:01–17:07 EST; Apple does not display upstream timestamp. Movement not published."
+      "notes": "Official Top 200 fully inspected 20 Dec 2026, 18:08–18:12 EST; Apple does not display upstream timestamp. Movement not published."
     },
     {
       "t": "wild",
@@ -445,7 +445,7 @@
       "d": null,
       "url": "https://music.apple.com/gb/new/top-charts/songs/?genreId=24",
       "h": false,
-      "notes": "Official United Kingdom Reggae Top 200 fully inspected 20 Dec 2026, 17:01–17:07 EST; Apple does not display upstream timestamp. Movement not published."
+      "notes": "Official Top 200 fully inspected 20 Dec 2026, 18:08–18:12 EST; Apple does not display upstream timestamp. Movement not published."
     },
     {
       "t": "notch",
@@ -457,7 +457,7 @@
       "d": null,
       "url": "https://music.apple.com/ca/new/top-charts/songs/?genreId=24",
       "h": false,
-      "notes": "Official Canada Reggae Top 200 fully inspected 20 Dec 2026, 17:01–17:07 EST; Apple does not display upstream timestamp. Movement not published."
+      "notes": "Official Top 200 fully inspected 20 Dec 2026, 18:08–18:12 EST; Apple does not display upstream timestamp. Movement not published."
     },
     {
       "t": "wild",
@@ -469,7 +469,7 @@
       "d": null,
       "url": "https://music.apple.com/ca/new/top-charts/songs/?genreId=24",
       "h": false,
-      "notes": "Official Canada Reggae Top 200 fully inspected 20 Dec 2026, 17:01–17:07 EST; Apple does not display upstream timestamp. Movement not published."
+      "notes": "Official Top 200 fully inspected 20 Dec 2026, 18:08–18:12 EST; Apple does not display upstream timestamp. Movement not published."
     },
     {
       "t": "notch",
@@ -480,7 +480,7 @@
       "date": "20 Dec 2026",
       "d": 16,
       "url": "https://www.chartoo.com/itunes/topsongs/reggae/moderndancehall",
-      "h": false,
+      "h": true,
       "notes": "Chartoo rendered source timestamp 2026-12-20 21:04:03 (as displayed); complete Top 100 downloads."
     },
     {
@@ -492,7 +492,7 @@
       "date": "20 Dec 2026",
       "d": null,
       "url": "https://www.chartoo.com/itunes/topsongs/reggae/moderndancehall",
-      "h": false,
+      "h": true,
       "notes": "Chartoo rendered source timestamp 2026-12-20 21:04:03 (as displayed); complete Top 100 downloads. Source marks re-entry."
     },
     {
@@ -504,7 +504,7 @@
       "date": "20 Dec 2026",
       "d": null,
       "url": "https://www.chartoo.com/itunes/topsongs/reggae/moderndancehall",
-      "h": false,
+      "h": true,
       "notes": "Chartoo rendered source timestamp 2026-12-20 21:04:03 (as displayed); complete Top 100 downloads. Source marks re-entry."
     },
     {
@@ -516,7 +516,7 @@
       "date": "20 Dec 2026",
       "d": 7,
       "url": "https://www.chartoo.com/itunes/topsongs/reggae",
-      "h": false,
+      "h": true,
       "notes": "Chartoo rendered source timestamp 2026-12-20 21:03:56 (as displayed); complete US iTunes Top 100 reggae downloads; PopVortex rendered #66 too (no update timestamp shown)."
     },
     {
@@ -529,7 +529,7 @@
       "d": "New",
       "url": "https://kworb.net/itunes/artist/450.html",
       "h": false,
-      "notes": "Kworb source snapshot 2026-12-20 16:20 EST; complete Songs listing; 24-hour movement."
+      "notes": "Kworb source snapshot 2026-12-20 17:50 EST; complete Songs listing; 24-hour movement."
     },
     {
       "t": "notch",
@@ -1538,6 +1538,54 @@
       "url": "https://www.chartoo.com/itunes/topsongs/reggae/moderndancehall",
       "h": true,
       "notes": "Chartoo rendered source timestamp 2026-12-20 19:07:03 (as displayed); complete Top 100 downloads. Source marks re-entry."
+    },
+    {
+      "t": "notch",
+      "r": 6,
+      "s": "iTunes",
+      "c": "Modern Dancehall Top Songs",
+      "l": "United States",
+      "date": "20 Dec 2026",
+      "d": 22,
+      "url": "https://www.chartoo.com/itunes/topsongs/reggae/moderndancehall",
+      "h": false,
+      "notes": "Chartoo rendered source timestamp 2026-12-20 23:11:53 (as displayed); complete Top 100 downloads."
+    },
+    {
+      "t": "days",
+      "r": 55,
+      "s": "iTunes",
+      "c": "Modern Dancehall Top Songs",
+      "l": "United States",
+      "date": "20 Dec 2026",
+      "d": null,
+      "url": "https://www.chartoo.com/itunes/topsongs/reggae/moderndancehall",
+      "h": false,
+      "notes": "Chartoo rendered source timestamp 2026-12-20 23:11:53 (as displayed); complete Top 100 downloads. Source marks re-entry."
+    },
+    {
+      "t": "selfworth",
+      "r": 65,
+      "s": "iTunes",
+      "c": "Modern Dancehall Top Songs",
+      "l": "United States",
+      "date": "20 Dec 2026",
+      "d": null,
+      "url": "https://www.chartoo.com/itunes/topsongs/reggae/moderndancehall",
+      "h": false,
+      "notes": "Chartoo rendered source timestamp 2026-12-20 23:11:53 (as displayed); complete Top 100 downloads. Source marks re-entry."
+    },
+    {
+      "t": "notch",
+      "r": 44,
+      "s": "iTunes",
+      "c": "Reggae Top Songs",
+      "l": "United States",
+      "date": "20 Dec 2026",
+      "d": 29,
+      "url": "https://www.chartoo.com/itunes/topsongs/reggae",
+      "h": false,
+      "notes": "Chartoo rendered source timestamp 2026-12-20 23:11:35 (as displayed); complete Top 100 downloads; PopVortex rendered #44 too (no update timestamp shown)."
     }
   ]
 }
