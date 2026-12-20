@@ -1,0 +1,13 @@
+# Tru Ambassador Artistes – public data feed
+This repository contains only public chart positions, playlist placements and catalog metrics for the Jamaican dancehall artists 450 and Jamarii. The website reads the JSON files from the main branch. No credentials or private artist-account information belong here.
+
+## Format
+- `charts.json`: `{version:1, checkedAt, summary, rows:[{t,r,s,c,l,date,d,url,h,notes}]}`; t is a key in catalog.json's tracks map, r is positive integer rank, s is the platform, c is chart name, l is market, date is source observation date including year, d is signed movement (positive = up), "New" or null, h marks historical records. Do not invent dates, ranks or movement. If an entire fresh chart is confirmed, move prior changed or departed entries to history with their actual dates; dedupe history and keep up to 500.
+- `cities.json`: same rows format with added city field, platform Apple Music, chart City Top 25, ranks 1–25, location city + country; includes cityCheck {checked:[city names with fully inspected charts],date,url} and matching playlists. Keep prior records and actual dates where checks fail. Do not claim full worldwide coverage on partial scans.
+- `playlists.json`: {version:1, checkedAt, summary, playlists:[{n,by,s,url,img?,entries:[[trackKey,positionOrNull]],date}]}. A missing rank is null. Positions are playlist order, not streams or music chart rank. Include actual verified date.
+- `catalog.json`: {version:1,checkedAt,summary,artists:[{n,audience,audienceDate,source}],tracks:{id:{n,a,img,url,preview,secs,plays?,playsDate?,apple?}}}. a is comma+space separated artist credits; URL is canonical Spotify track URL. If public verified Apple-only recording is added, use its Apple URL in apple and keep url empty. Never invent missing plays or listeners.
+- checkedAt is ISO-8601 last actual check; per-source dates remain unchanged on failed or stale sources. Summary describes verified coverage, failures and limitations honestly. HTTPS public sources only. 
+- A change to the feed must not contain credentials, subscription secrets, private account data or personal details. Keep verified prior data if an upstream service is unavailable. Only the user’s already-authorized connection may write to this repository.
+
+## Intended refresh
+Streaming and sales charts are checked hourly. City Top 25 and playlist placements are checked every six hours. Public streaming statistics and releases are checked daily. Actual availability varies by source; some lists update daily/weekly or require a separate authorized data provider.
