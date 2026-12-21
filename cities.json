@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-21T13:16:24Z",
-  "summary": "21 Dec 2026: discovered and fully inspected all 106 official Apple Music city charts worldwide (2,650 ordered song rows). Only exact artist match: 450 & Weekday, Top Notch #11 in Kingston, Jamaica (up 3 from #14 on previous scan). All nine initially incomplete city playlists subsequently loaded and were fully inspected. Kingston playlist synchronized.",
+  "checkedAt": "2026-12-21T20:16:24Z",
+  "summary": "21 Dec 2026: discovered all 106 official Apple Music city playlists and fully inspected 25 ordered song rows in each (2,650 total). Only exact artist match: 450 & Weekday, Top Notch #11 in Kingston, Jamaica, unchanged from previous scan. All 106 complete, no unverified cities.",
   "cityCheck": {
     "checked": [
       "Accra",
@@ -148,10 +148,10 @@
       "l": "Kingston, Jamaica",
       "c": "City Top 25",
       "date": "21 Dec 2026",
-      "d": 3,
+      "d": 0,
       "url": "https://music.apple.com/us/playlist/top-25-kingston/pl.66938025d1cf488093eeaee2b93b888b",
       "h": false,
-      "notes": "Official Apple Music ordered 25-song playlist fully inspected 21 Dec 2026: #11, 450 & Weekday; up 3 compared with previous verified scan (#14).",
+      "notes": "Official Apple Music Kingston ordered 25-song playlist fully inspected 21 Dec 2026; Top Notch #11, 450 & Weekday; unchanged from previous verified scan.",
       "city": "Kingston"
     }
   ],
