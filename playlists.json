@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-21T06:23:32Z",
-  "summary": "21 Dec 2026: all 20 known Spotify and all 3 known Apple Music playlists fully checked; order unchanged. Four additional Spotify lists checked: 3 complete, one partial (900/1,077) not published; Bedroom Dancehall added (Tonight #133). Two newly discovered Apple Music playlists fully inspected and added: Run Tings (Top Notch #3, Code Switch #44) and Pressure Drop (Top Notch #4). Exact same-title, same-credit, matching-duration Spotify versions mapped at song level; no stream totals combined. Playlist order is not a chart rank.",
+  "checkedAt": "2026-12-21T13:19:34Z",
+  "summary": "21 Dec 2026: all 21 known public Spotify playlists fully checked in ordered connector listings and all five Apple Music playlists fully inspected (all displayed song counts matched). In the public Top 100 Weekly: Jamaica Spotify playlist, Top Notch newly confirmed #88 and No Days Off #94 (was #70). Six entries in New Dancehall 2026 — Latest Songs & Riddims moved one slot down. Other placements unchanged. Exact same title, credit and duration alternate Spotify recordings mapped at song level; no streams combined. Search found no additional confirmed non-personalized playlist. Playlist order is not chart rank.",
   "playlists": [
     {
       "n": "Fever",
@@ -608,27 +608,27 @@
       "entries": [
         [
           "days",
-          37
+          38
         ],
         [
           "good",
-          42
+          43
         ],
         [
           "remix",
-          92
+          93
         ],
         [
           "selfworth",
-          125
+          126
         ],
         [
           "rbfeatshenseea450",
-          137
+          138
         ],
         [
           "notch",
-          148
+          149
         ]
       ],
       "date": "21 Dec 2026"
@@ -752,8 +752,12 @@
       "img": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000bebbc8fea83610f9d4184b339894",
       "entries": [
         [
+          "notch",
+          88
+        ],
+        [
           "days",
-          70
+          94
         ]
       ],
       "date": "21 Dec 2026"
