@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-21T20:10:38Z",
-  "summary": "21 Dec: official US/JM/UK/CA Reggae Top 200: Top Notch #60/#62/#50/#58; Wild n' Rich US #129/UK #160/CA #168. UK duplicate #52 same song ID. Kworb 450 complete Songs 15:05 EST: Journey Dominica #72, Top Notch Cayman #27, Anguilla #31; Jamaica overall #59 reconfirmed. Jamarii tracker stale 12 Dec. Live PopVortex US reggae sales #73; Florida radio #1 Good Morning. Chartoo streaming security check; video, iTunes reggae/modern dancehall indexed snapshots older or same, iTunes videos unavailable. Reggae Vibes same week; Soundcharts older cache; Observer older. Audiomack, Spotify, other YouTube, Shazam, Deezer, Amazon, Billboard not freshly verified; prior rows retained.",
+  "checkedAt": "2026-12-21T20:17:14Z",
+  "summary": "21 Dec: official US/JM/UK/CA Reggae Top 200: Top Notch #60/#62/#50/#58; Wild n' Rich US #129/UK #160/CA #168. UK duplicate #52 same song ID. Kworb 450 complete Songs 15:05 EST: Journey Dominica #72, Top Notch Cayman #27, Anguilla #31; Jamaica overall #59 corroborated, direct refresh timed out. Jamarii tracker stale 12 Dec. PopVortex US reggae sales #73; Florida radio #1 Good Morning. Audiomack US Caribbean 199 rows reverified, unchanged. Chartoo live security check; indexed video and sales snapshots older/same; iTunes videos unavailable. Reggae Vibes same week, Soundcharts older cache, Observer older. Spotify, other YouTube, Shazam, Deezer, Amazon, Billboard not freshly verified; prior rows retained.",
   "rows": [
     {
       "t": "days",
@@ -157,7 +157,7 @@
       "d": null,
       "url": "https://audiomack.com/top/songs/dancehall",
       "h": false,
-      "notes": "Official live US Caribbean Top Songs chart 21 Dec 2026 at 14:10 EST; all 199 displayed ranks, no Load More remained; no upstream timestamp or verified movement."
+      "notes": "Official live US Caribbean Top Songs chart reverified 21 Dec 2026; all 199 displayed ranks, no Load More remained. Unchanged; no upstream timestamp or verified movement."
     },
     {
       "t": "days",
@@ -169,7 +169,7 @@
       "d": null,
       "url": "https://audiomack.com/top/songs/dancehall",
       "h": false,
-      "notes": "Official live US Caribbean Top Songs chart 21 Dec 2026 at 14:10 EST; all 199 displayed ranks, no Load More remained; no upstream timestamp or verified movement."
+      "notes": "Official live US Caribbean Top Songs chart reverified 21 Dec 2026; all 199 displayed ranks, no Load More remained. Unchanged; no upstream timestamp or verified movement."
     },
     {
       "t": "world",
@@ -181,7 +181,7 @@
       "d": null,
       "url": "https://audiomack.com/top/songs/dancehall",
       "h": false,
-      "notes": "Official live US Caribbean Top Songs chart 21 Dec 2026 at 14:10 EST; all 199 displayed ranks, no Load More remained; no upstream timestamp or verified movement."
+      "notes": "Official live US Caribbean Top Songs chart reverified 21 Dec 2026; all 199 displayed ranks, no Load More remained. Unchanged; no upstream timestamp or verified movement."
     },
     {
       "t": "good",
@@ -193,7 +193,7 @@
       "d": null,
       "url": "https://audiomack.com/top/songs/dancehall",
       "h": false,
-      "notes": "Official live US Caribbean Top Songs chart 21 Dec 2026 at 14:10 EST; all 199 displayed ranks, no Load More remained; no upstream timestamp or verified movement."
+      "notes": "Official live US Caribbean Top Songs chart reverified 21 Dec 2026; all 199 displayed ranks, no Load More remained. Unchanged; no upstream timestamp or verified movement."
     },
     {
       "t": "mirror",
@@ -205,7 +205,7 @@
       "d": null,
       "url": "https://audiomack.com/top/songs/dancehall",
       "h": false,
-      "notes": "Official live US Caribbean Top Songs chart 21 Dec 2026 at 14:10 EST; all 199 displayed ranks, no Load More remained; no upstream timestamp or verified movement."
+      "notes": "Official live US Caribbean Top Songs chart reverified 21 Dec 2026; all 199 displayed ranks, no Load More remained. Unchanged; no upstream timestamp or verified movement."
     },
     {
       "t": "notch",
