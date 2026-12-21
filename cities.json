@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-21T06:22:31Z",
-  "summary": "21 Dec 2026: discovered and fully inspected all 106 city charts in Apple Music's official worldwide directory (2,650 ordered song rows). Only exact artist match: 450 & Weekday, Top Notch #14 in Kingston, Jamaica (unchanged). All ten initially incomplete city lists subsequently loaded and were fully verified. City playlist entry synchronized.",
+  "checkedAt": "2026-12-21T13:16:24Z",
+  "summary": "21 Dec 2026: discovered and fully inspected all 106 official Apple Music city charts worldwide (2,650 ordered song rows). Only exact artist match: 450 & Weekday, Top Notch #11 in Kingston, Jamaica (up 3 from #14 on previous scan). All nine initially incomplete city playlists subsequently loaded and were fully inspected. Kingston playlist synchronized.",
   "cityCheck": {
     "checked": [
       "Accra",
@@ -124,7 +124,7 @@
       "date": "21 Dec 2026",
       "d": 0,
       "url": "https://music.apple.com/us/playlist/top-25-kingston/pl.66938025d1cf488093eeaee2b93b888b",
-      "h": false,
+      "h": true,
       "notes": "Official Apple Music ordered 25-song playlist fully inspected 21 Dec 2026: #14, 450 & Weekday; unchanged from preceding scan.",
       "city": "Kingston"
     },
@@ -140,6 +140,19 @@
       "h": true,
       "notes": "",
       "city": "Kingston"
+    },
+    {
+      "t": "notch",
+      "r": 11,
+      "s": "Apple Music",
+      "l": "Kingston, Jamaica",
+      "c": "City Top 25",
+      "date": "21 Dec 2026",
+      "d": 3,
+      "url": "https://music.apple.com/us/playlist/top-25-kingston/pl.66938025d1cf488093eeaee2b93b888b",
+      "h": false,
+      "notes": "Official Apple Music ordered 25-song playlist fully inspected 21 Dec 2026: #11, 450 & Weekday; up 3 compared with previous verified scan (#14).",
+      "city": "Kingston"
     }
   ],
   "playlists": [
@@ -152,7 +165,7 @@
       "entries": [
         [
           "notch",
-          14
+          11
         ]
       ],
       "city": "Kingston"
