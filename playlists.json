@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-21T00:13:28Z",
-  "summary": "20 Dec 2026: all 17 known Spotify playlists fully inspected via the authorized public catalog connector; This Is Jamarii, This Is 450 and This Is Weekday order updated. Five additional Spotify playlists checked, four complete, three with verified placements added. One large playlist incomplete and not published. Apple Music playlist refresh limited by HTTP 429 during city scan; three prior Apple Music placements lists retained with original dates. Playlist position is not a chart rank.",
+  "checkedAt": "2026-12-21T06:23:32Z",
+  "summary": "21 Dec 2026: all 20 known Spotify and all 3 known Apple Music playlists fully checked; order unchanged. Four additional Spotify lists checked: 3 complete, one partial (900/1,077) not published; Bedroom Dancehall added (Tonight #133). Two newly discovered Apple Music playlists fully inspected and added: Run Tings (Top Notch #3, Code Switch #44) and Pressure Drop (Top Notch #4). Exact same-title, same-credit, matching-duration Spotify versions mapped at song level; no stream totals combined. Playlist order is not a chart rank.",
   "playlists": [
     {
       "n": "Fever",
@@ -19,14 +19,14 @@
           60
         ]
       ],
-      "date": "20 Dec 2026"
+      "date": "21 Dec 2026"
     },
     {
       "n": "All Reggae",
       "s": "Apple Music",
       "by": "Apple Music",
       "url": "https://music.apple.com/jm/playlist/all-reggae/pl.70e5370006504b09bff1119a281119f0",
-      "date": "20 Dec 2026",
+      "date": "21 Dec 2026",
       "entries": [
         [
           "notch",
@@ -238,7 +238,7 @@
           47
         ]
       ],
-      "date": "20 Dec 2026"
+      "date": "21 Dec 2026"
     },
     {
       "n": "This Is 450",
@@ -448,14 +448,14 @@
           50
         ]
       ],
-      "date": "20 Dec 2026"
+      "date": "21 Dec 2026"
     },
     {
       "n": "Breaking Reggae",
       "s": "Apple Music",
       "by": "Apple Music",
       "url": "https://music.apple.com/hr/playlist/breaking-reggae/pl.93db219da1b547b6add3123f999a90ed",
-      "date": "20 Dec 2026",
+      "date": "21 Dec 2026",
       "entries": [
         [
           "codeswitch",
@@ -571,7 +571,7 @@
           50
         ]
       ],
-      "date": "20 Dec 2026"
+      "date": "21 Dec 2026"
     },
     {
       "n": "New Dancehall 2026 🇯🇲 Official",
@@ -597,7 +597,7 @@
           90
         ]
       ],
-      "date": "20 Dec 2026"
+      "date": "21 Dec 2026"
     },
     {
       "n": "New Dancehall 2026 🇯🇲 — Latest Songs & Riddims",
@@ -631,14 +631,14 @@
           148
         ]
       ],
-      "date": "20 Dec 2026"
+      "date": "21 Dec 2026"
     },
     {
       "n": "Worldwide Riddim",
       "s": "Apple Music",
       "by": "Apple Music",
       "url": "https://music.apple.com/mx/playlist/worldwide-riddim/pl.6b5b097ae9904504ab9229a39b9e0062?l=en-GB",
-      "date": "20 Dec 2026",
+      "date": "21 Dec 2026",
       "entries": [
         [
           "notch",
@@ -658,7 +658,7 @@
           20
         ]
       ],
-      "date": "20 Dec 2026"
+      "date": "21 Dec 2026"
     },
     {
       "n": "This Is Nhance",
@@ -672,7 +672,7 @@
           27
         ]
       ],
-      "date": "20 Dec 2026"
+      "date": "21 Dec 2026"
     },
     {
       "n": "This Is Shakespeare",
@@ -686,7 +686,7 @@
           1
         ]
       ],
-      "date": "20 Dec 2026"
+      "date": "21 Dec 2026"
     },
     {
       "n": "R&B Connect",
@@ -700,7 +700,7 @@
           79
         ]
       ],
-      "date": "20 Dec 2026"
+      "date": "21 Dec 2026"
     },
     {
       "n": "This Is Valiant",
@@ -714,7 +714,7 @@
           9
         ]
       ],
-      "date": "20 Dec 2026"
+      "date": "21 Dec 2026"
     },
     {
       "n": "This Is Shaneil Muir",
@@ -728,7 +728,7 @@
           5
         ]
       ],
-      "date": "20 Dec 2026"
+      "date": "21 Dec 2026"
     },
     {
       "n": "New Reggae 2026 🇯🇲 — Latest Songs & Riddims",
@@ -742,7 +742,7 @@
           2
         ]
       ],
-      "date": "20 Dec 2026"
+      "date": "21 Dec 2026"
     },
     {
       "n": "Top 100 Weekly: Jamaica",
@@ -756,7 +756,7 @@
           70
         ]
       ],
-      "date": "20 Dec 2026"
+      "date": "21 Dec 2026"
     },
     {
       "n": "JAMAICAN DANCEHALL TRENDING HITS 2026🎵🔥",
@@ -778,7 +778,7 @@
           204
         ]
       ],
-      "date": "20 Dec 2026"
+      "date": "21 Dec 2026"
     },
     {
       "n": "New 2026 Dancehall 🇯🇲 [Ex]",
@@ -786,7 +786,7 @@
       "s": "Spotify",
       "url": "https://open.spotify.com/playlist/77PHsWeaTxJKa2WVJgTuv9",
       "img": "https://mosaic.scdn.co/1280/ab67616d0000b273093bb154f78bdb7492fb87b0ab67616d0000b27313c0b382c47133789ffeeda0ab67616d0000b2738d56bb5bae13e95b4c595584ab67616d0000b273bec2feaae57190409e77da16",
-      "date": "20 Dec 2026",
+      "date": "21 Dec 2026",
       "entries": [
         [
           "notokay",
@@ -864,7 +864,7 @@
       "s": "Spotify",
       "url": "https://open.spotify.com/playlist/3p1Iaf0a1C5VYthG52nUpP",
       "img": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebbccfd57151e33ef2ffc99412c",
-      "date": "20 Dec 2026",
+      "date": "21 Dec 2026",
       "entries": [
         [
           "notch",
@@ -928,7 +928,7 @@
           126
         ]
       ],
-      "date": "20 Dec 2026"
+      "date": "21 Dec 2026"
     },
     {
       "n": "2026 Dancehall Bedroom Mix💦🛏️",
@@ -942,7 +942,7 @@
           4
         ]
       ],
-      "date": "20 Dec 2026"
+      "date": "21 Dec 2026"
     },
     {
       "n": "2026 Soca & Dancehall Mix",
@@ -960,7 +960,51 @@
           165
         ]
       ],
-      "date": "20 Dec 2026"
+      "date": "21 Dec 2026"
+    },
+    {
+      "n": "Bedroom Dancehall 😏💦",
+      "by": "shaynamarie",
+      "s": "Spotify",
+      "url": "https://open.spotify.com/playlist/4NjGPJO0C80bagscbuFxxX",
+      "img": "https://mosaic.scdn.co/1280/ab67616d0000b2733e0199b2aaf9fee36d76ebe3ab67616d0000b273478c75e4900568dd7b350ec2ab67616d0000b27372dcc21971f12f739a59ab1bab67616d0000b2739bf4a08b3fa9a4442ce85e50",
+      "entries": [
+        [
+          "tonight",
+          133
+        ]
+      ],
+      "date": "21 Dec 2026"
+    },
+    {
+      "n": "Run Tings",
+      "s": "Apple Music",
+      "by": "Apple Music Reggae",
+      "url": "https://music.apple.com/mw/playlist/run-tings/pl.e75fb4f0f6f649a89f7c28ef4cc0442f",
+      "date": "21 Dec 2026",
+      "entries": [
+        [
+          "notch",
+          3
+        ],
+        [
+          "codeswitch",
+          44
+        ]
+      ]
+    },
+    {
+      "n": "Pressure Drop",
+      "s": "Apple Music",
+      "by": "Apple Music",
+      "url": "https://music.apple.com/es/playlist/pressure-drop/pl.863b5b8f54b947e5beee578e171bb27d?l=en-GB",
+      "date": "21 Dec 2026",
+      "entries": [
+        [
+          "notch",
+          4
+        ]
+      ]
     }
   ]
 }
