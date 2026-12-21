@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-21T13:19:34Z",
-  "summary": "21 Dec 2026: all 21 known public Spotify playlists fully checked in ordered connector listings and all five Apple Music playlists fully inspected (all displayed song counts matched). In the public Top 100 Weekly: Jamaica Spotify playlist, Top Notch newly confirmed #88 and No Days Off #94 (was #70). Six entries in New Dancehall 2026 — Latest Songs & Riddims moved one slot down. Other placements unchanged. Exact same title, credit and duration alternate Spotify recordings mapped at song level; no streams combined. Search found no additional confirmed non-personalized playlist. Playlist order is not chart rank.",
+  "checkedAt": "2026-12-21T20:16:46Z",
+  "summary": "21 Dec 2026: all 21 known Spotify and five Apple Music playlists fully inspected; Spotify orders unchanged. Apple Music: Worldwide Riddim Top Notch #6 (was #5); Run Tings Top Notch #8 (was #3), Code Switch #48 (was #44); Pressure Drop Top Notch #5 (was #4). Four additional public Spotify playlists fully checked: three matched, 24 total confirmed placements including Highway and Nakupenda, added to catalog first. Imperfections alternate Spotify recording matches title, credits, artwork and preview. No additional Apple playlist verified. Positions are playlist order, not streaming chart rank.",
   "playlists": [
     {
       "n": "Fever",
@@ -642,7 +642,7 @@
       "entries": [
         [
           "notch",
-          5
+          6
         ]
       ]
     },
@@ -989,11 +989,11 @@
       "entries": [
         [
           "notch",
-          3
+          8
         ],
         [
           "codeswitch",
-          44
+          48
         ]
       ]
     },
@@ -1006,9 +1006,135 @@
       "entries": [
         [
           "notch",
-          4
+          5
         ]
       ]
+    },
+    {
+      "n": "🇯🇲  2026 Dancehall Mix Updated weekly!!🔥 New Dancehall  2026 Official  MIX",
+      "by": "DJ Kenii",
+      "s": "Spotify",
+      "url": "https://open.spotify.com/playlist/63LkBCO9eY99pXyoVUcJMF",
+      "img": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebb57332e29c4dc4132736339f2",
+      "entries": [
+        [
+          "lifeline",
+          22
+        ],
+        [
+          "wild",
+          55
+        ],
+        [
+          "imperfections",
+          67
+        ],
+        [
+          "knowwehyado",
+          76
+        ],
+        [
+          "levels",
+          121
+        ],
+        [
+          "addicted",
+          179
+        ],
+        [
+          "timefiyou",
+          204
+        ],
+        [
+          "highway",
+          209
+        ],
+        [
+          "badgyal",
+          273
+        ],
+        [
+          "nakupenda",
+          492
+        ],
+        [
+          "whatif",
+          571
+        ],
+        [
+          "gyalthief",
+          657
+        ],
+        [
+          "crawsis",
+          712
+        ],
+        [
+          "rumours",
+          732
+        ],
+        [
+          "iloveyou",
+          739
+        ],
+        [
+          "good",
+          779
+        ]
+      ],
+      "date": "21 Dec 2026"
+    },
+    {
+      "n": "2026 Dancehall Top 100  **Updated Weekly**",
+      "by": "DJ Trends",
+      "s": "Spotify",
+      "url": "https://open.spotify.com/playlist/4ZguEZAxrmOuG2IxqIWuaw",
+      "img": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000bebb60407157786ce33e019226fd",
+      "entries": [
+        [
+          "days",
+          38
+        ],
+        [
+          "good",
+          93
+        ],
+        [
+          "goodole",
+          99
+        ]
+      ],
+      "date": "21 Dec 2026"
+    },
+    {
+      "n": "🇯🇲 New 2026 Clean Dancehall Playlist  Mix🔥Updated weekly,  Positive Jamaican music, Best Songs only!!",
+      "by": "Dj Dettol 90s🔥🔥",
+      "s": "Spotify",
+      "url": "https://open.spotify.com/playlist/6ZvpEUNfIpZG63OoDelp0M",
+      "img": "https://mosaic.scdn.co/1280/ab67616d0000b2736e74013212c0db1d4a9594c9ab67616d0000b273b2b9f226ea1dd9abce9d814eab67616d0000b273db8fb3aff6a7fc64d53b9c1bab67616d0000b273f5ba3df85bf9fc630e113113",
+      "entries": [
+        [
+          "overwhelming",
+          37
+        ],
+        [
+          "knowwehyado",
+          45
+        ],
+        [
+          "levels",
+          463
+        ],
+        [
+          "journey",
+          466
+        ],
+        [
+          "wild",
+          697
+        ]
+      ],
+      "date": "21 Dec 2026"
     }
   ]
 }
