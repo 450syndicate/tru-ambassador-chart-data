@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-21T13:16:24Z",
-  "summary": "21 Dec: official Apple Music Reggae US/CA Top 200 complete; Top Notch #69/#59, Wild n' Rich #128/#165. JM/UK Reggae and JM overall first 150: Top Notch #54/#57/#55; UK #158 retained. Kworb 450 full Songs 06:50 EST unchanged; Jamarii stale 12 Dec. Chartoo streaming/video timestamps 10:01:55/10:02:07 unchanged; partial, prior retained. US iTunes Reggae #60 (PopVortex full 100; Chartoo 12:10:57 older), Modern Dancehall #9 (-3, 12:13:18). Audiomack US #4, Florida radio #1. Reggae Vibes/Observer same dated reports; Soundcharts, Spotify, YouTube, Shazam, Deezer, Amazon, Billboard and other local/genre checks incomplete or no fresh ranks; prior retained. US iTunes video not verified.",
+  "checkedAt": "2026-12-21T13:23:54Z",
+  "summary": "21 Dec: official Apple Music Reggae Top 200 US/JM/UK/CA and JM overall complete: Top Notch #69/#54/#57/#59, JM overall #55; Wild n' Rich #128/#158/#165 US/UK/CA. Kworb 450 complete Songs 06:50 EST unchanged; Jamarii stale 12 Dec. Chartoo US streaming 10:01:55 older/conflicting; videos 10:02:07 full: #95 No Days Off, #102 Good Morning, #124 Self Worth, #143 Bounce, #154 Confession; Crawsis exited. US iTunes Reggae #60 (-8, 13:20:44), Modern Dancehall #10 (-4, 13:20:32); iTunes video 13:23:08 all 63 no matches. Audiomack US #4; Florida radio #1; Soundcharts JM/FG, Observer, Reggae Vibes reconfirmed. Spotify/YouTube/Shazam/Deezer/Amazon/Billboard and other markets incomplete or no fresh results; prior retained.",
   "rows": [
     {
       "t": "days",
@@ -72,7 +72,7 @@
       "date": "20 Dec 2026",
       "d": -4,
       "url": "https://www.chartoo.com/apple-music/top-music-videos/24-reggae",
-      "h": false,
+      "h": true,
       "notes": "Chartoo rendered source timestamp 2026-12-20 22:03:18 (as displayed); complete Top 200 music video chart."
     },
     {
@@ -84,7 +84,7 @@
       "date": "20 Dec 2026",
       "d": 77,
       "url": "https://www.chartoo.com/apple-music/top-music-videos/24-reggae",
-      "h": false,
+      "h": true,
       "notes": "Chartoo rendered source timestamp 2026-12-20 22:03:18 (as displayed); complete Top 200 music video chart."
     },
     {
@@ -96,7 +96,7 @@
       "date": "20 Dec 2026",
       "d": 5,
       "url": "https://www.chartoo.com/apple-music/top-music-videos/24-reggae",
-      "h": false,
+      "h": true,
       "notes": "Chartoo rendered source timestamp 2026-12-20 22:03:18 (as displayed); complete Top 200 music video chart."
     },
     {
@@ -109,7 +109,7 @@
       "d": 57,
       "url": "https://www.chartoo.com/apple-music/top-music-videos/24-reggae",
       "h": false,
-      "notes": "Chartoo rendered source timestamp 2026-12-21 10:02:07 (as displayed); exact screenshot row 143, 450 & Weekday. Partial chart inspection."
+      "notes": "Chartoo rendered snapshot 2026-12-21 10:02:07 (as displayed); all 200 ordered US Apple Music Reggae Top Music Videos rows inspected. Signed movement as displayed."
     },
     {
       "t": "crawsis",
@@ -120,7 +120,7 @@
       "date": "20 Dec 2026",
       "d": null,
       "url": "https://www.chartoo.com/apple-music/top-music-videos/24-reggae",
-      "h": false,
+      "h": true,
       "notes": "Chartoo rendered source timestamp 2026-12-20 22:03:18 (as displayed); complete Top 200 music video chart. Source marks re-entry."
     },
     {
@@ -1825,7 +1825,7 @@
       "d": null,
       "url": "https://music.apple.com/gb/new/top-charts/songs/?genreId=24",
       "h": false,
-      "notes": "Official UK Reggae Top Songs ranks 1–150 inspected 21 Dec 2026 ~08:09 EST; #57 reconfirmed; final 50 not inspected this run."
+      "notes": "Official United Kingdom Reggae Top Songs Top 200 fully inspected 21 Dec 2026 ~08:21–08:23 EST; no upstream timestamp or verified movement."
     },
     {
       "t": "wild",
@@ -2005,7 +2005,7 @@
       "d": null,
       "url": "https://music.apple.com/gb/new/top-charts/songs/?genreId=24",
       "h": false,
-      "notes": "Official United Kingdom Reggae Top Songs Top 200 fully inspected 21 Dec 2026 ~07:15–07:16 EST; no upstream timestamp or verified movement."
+      "notes": "Official United Kingdom Reggae Top Songs Top 200 fully inspected 21 Dec 2026 ~08:21–08:23 EST; no upstream timestamp or verified movement."
     },
     {
       "t": "wild",
@@ -2089,7 +2089,7 @@
       "d": null,
       "url": "https://www.chartoo.com/apple-music/top-music-videos/24-reggae",
       "h": false,
-      "notes": "Chartoo rendered source timestamp 2026-12-21 10:02:07 (as displayed); exact screenshot row 154, Deno Crazy & 450. Source marks re-entry; partial chart inspection."
+      "notes": "Chartoo rendered snapshot 2026-12-21 10:02:07 (as displayed); all 200 ordered US Apple Music Reggae Top Music Videos rows inspected. Source marks re-entry; movement unavailable."
     },
     {
       "t": "notch",
@@ -2113,7 +2113,7 @@
       "d": null,
       "url": "https://music.apple.com/us/new/top-charts/songs/?genreId=24",
       "h": false,
-      "notes": "Official United States Reggae Top Songs Top 200 fully inspected 21 Dec 2026 ~08:07 EST; no upstream timestamp or verified movement. Chartoo displayed 2026-12-21 10:01:55 (unchanged); not used for movement."
+      "notes": "Official US Reggae Top Songs Top 200 fully inspected 21 Dec 2026 ~08:07 EST. Chartoo full 200, snapshot 2026-12-21 10:01:55 displayed #67, conflicting with newer first-party #69; no movement used."
     },
     {
       "t": "wild",
@@ -2125,7 +2125,7 @@
       "d": null,
       "url": "https://music.apple.com/us/new/top-charts/songs/?genreId=24",
       "h": false,
-      "notes": "Official United States Reggae Top Songs Top 200 fully inspected 21 Dec 2026 ~08:07 EST; no upstream timestamp or verified movement. Chartoo displayed 2026-12-21 10:01:55 (unchanged); not used for movement."
+      "notes": "Official US Reggae Top Songs Top 200 fully inspected 21 Dec 2026 ~08:07 EST. Chartoo full 200, snapshot 2026-12-21 10:01:55 displayed #130, conflicting with newer first-party #128; no movement used."
     },
     {
       "t": "notch",
@@ -2137,7 +2137,7 @@
       "d": null,
       "url": "https://music.apple.com/jm/new/top-charts/songs/?genreId=24",
       "h": false,
-      "notes": "Official Jamaica Reggae Top Songs ranks 1–150 inspected 21 Dec 2026 ~08:08 EST; #54 reconfirmed; final 50 not inspected this run."
+      "notes": "Official Jamaica Reggae Top Songs Top 200 fully inspected 21 Dec 2026 ~08:21–08:23 EST; no upstream timestamp or verified movement."
     },
     {
       "t": "notch",
@@ -2149,7 +2149,7 @@
       "d": null,
       "url": "https://music.apple.com/jm/new/top-charts/songs/",
       "h": false,
-      "notes": "Official Jamaica all-genre Top Songs ranks 1–150 inspected 21 Dec 2026 ~08:08–08:09 EST; #55 reconfirmed; final 50 not inspected. Kworb #64 06:50 EST is older."
+      "notes": "Official Jamaica all-genre Top Songs Top 200 fully inspected 21 Dec 2026 ~08:21–08:23 EST; #55 reconfirmed; no verified movement. Kworb #64 06:50 EST older."
     },
     {
       "t": "notch",
@@ -2160,7 +2160,7 @@
       "date": "21 Dec 2026",
       "d": -3,
       "url": "https://www.chartoo.com/itunes/topsongs/reggae/moderndancehall",
-      "h": false,
+      "h": true,
       "notes": "Chartoo rendered snapshot 2026-12-21 12:13:18 (as displayed); exact #9, 450 & Weekday, signed -3; partial chart inspection."
     },
     {
@@ -2242,10 +2242,58 @@
       "c": "Reggae Top Songs",
       "l": "United States",
       "date": "21 Dec 2026",
-      "d": null,
-      "url": "https://www.popvortex.com/music/charts/top-reggae-songs.php",
+      "d": -8,
+      "url": "https://www.chartoo.com/itunes/topsongs/reggae",
       "h": false,
-      "notes": "Live PopVortex US iTunes Reggae Top 100 fully inspected 21 Dec 2026 ~08:10 EST: #60, 450 & Weekday. No displayed upstream timestamp or signed movement; Chartoo still showed older unchanged timestamp 2026-12-21 12:10:57. Paid downloads, not streaming."
+      "notes": "Chartoo rendered snapshot 2026-12-21 13:20:44 (as displayed); full Top 100, exact #60, 450 & Weekday, signed -8. Live PopVortex full US Reggae Top 100 #60 corroborated. Paid downloads, not streaming."
+    },
+    {
+      "t": "days",
+      "r": 95,
+      "s": "Apple Music",
+      "c": "Reggae Top Music Videos",
+      "l": "United States",
+      "date": "21 Dec 2026",
+      "d": 12,
+      "url": "https://www.chartoo.com/apple-music/top-music-videos/24-reggae",
+      "h": false,
+      "notes": "Chartoo rendered snapshot 2026-12-21 10:02:07 (as displayed); all 200 ordered US Apple Music Reggae Top Music Videos rows inspected. Signed movement as displayed."
+    },
+    {
+      "t": "good",
+      "r": 102,
+      "s": "Apple Music",
+      "c": "Reggae Top Music Videos",
+      "l": "United States",
+      "date": "21 Dec 2026",
+      "d": -18,
+      "url": "https://www.chartoo.com/apple-music/top-music-videos/24-reggae",
+      "h": false,
+      "notes": "Chartoo rendered snapshot 2026-12-21 10:02:07 (as displayed); all 200 ordered US Apple Music Reggae Top Music Videos rows inspected. Signed movement as displayed."
+    },
+    {
+      "t": "selfworth",
+      "r": 124,
+      "s": "Apple Music",
+      "c": "Reggae Top Music Videos",
+      "l": "United States",
+      "date": "21 Dec 2026",
+      "d": 71,
+      "url": "https://www.chartoo.com/apple-music/top-music-videos/24-reggae",
+      "h": false,
+      "notes": "Chartoo rendered snapshot 2026-12-21 10:02:07 (as displayed); all 200 ordered US Apple Music Reggae Top Music Videos rows inspected. Signed movement as displayed."
+    },
+    {
+      "t": "notch",
+      "r": 10,
+      "s": "iTunes",
+      "c": "Modern Dancehall Top Songs",
+      "l": "United States",
+      "date": "21 Dec 2026",
+      "d": -4,
+      "url": "https://www.chartoo.com/itunes/topsongs/reggae/moderndancehall",
+      "h": false,
+      "notes": "Chartoo rendered snapshot 2026-12-21 13:20:32 (as displayed); full US Modern Dancehall Top 100 inspected, exact #10, 450 & Weekday, signed -4."
     }
   ]
 }
