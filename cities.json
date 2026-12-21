@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-21T00:11:38Z",
-  "summary": "20 Dec 2026: discovered all 106 city charts and fully inspected ordered 25-song lists in 92 cities (2,300 songs). Only confirmed match: Top Notch #14, Kingston, Jamaica. Apple Music returned HTTP 429 for 14 cities: Santiago, Sendai, Seoul, Shanghai, Sydney, Taipei, Tel Aviv, Tokyo, Toronto, Vancouver, Vienna, Warsaw, Winnipeg and Zürich. Prior positions in unverified cities retained; city playlist entry synchronized.",
+  "checkedAt": "2026-12-21T06:22:31Z",
+  "summary": "21 Dec 2026: discovered and fully inspected all 106 city charts in Apple Music's official worldwide directory (2,650 ordered song rows). Only exact artist match: 450 & Weekday, Top Notch #14 in Kingston, Jamaica (unchanged). All ten initially incomplete city lists subsequently loaded and were fully verified. City playlist entry synchronized.",
   "cityCheck": {
     "checked": [
       "Accra",
@@ -90,14 +90,28 @@
       "San Francisco",
       "San José",
       "San Juan",
+      "Santiago",
       "Santo Domingo",
       "Sapporo",
       "Seattle",
+      "Sendai",
+      "Seoul",
+      "Shanghai",
+      "Sydney",
       "São Paulo",
+      "Taipei",
+      "Tel Aviv",
+      "Tokyo",
+      "Toronto",
+      "Vancouver",
+      "Vienna",
+      "Warsaw",
       "Washington, D.C.",
-      "Wuhan"
+      "Winnipeg",
+      "Wuhan",
+      "Zürich"
     ],
-    "date": "20 Dec 2026",
+    "date": "21 Dec 2026",
     "url": "https://music.apple.com/us/new/top-charts/city-charts"
   },
   "rows": [
@@ -107,11 +121,11 @@
       "s": "Apple Music",
       "l": "Kingston, Jamaica",
       "c": "City Top 25",
-      "date": "20 Dec 2026",
+      "date": "21 Dec 2026",
       "d": 0,
       "url": "https://music.apple.com/us/playlist/top-25-kingston/pl.66938025d1cf488093eeaee2b93b888b",
       "h": false,
-      "notes": "Official Apple Music ordered 25 songs inspected 20 Dec 2026. Rank unchanged from preceding verified scan.",
+      "notes": "Official Apple Music ordered 25-song playlist fully inspected 21 Dec 2026: #14, 450 & Weekday; unchanged from preceding scan.",
       "city": "Kingston"
     },
     {
@@ -134,7 +148,7 @@
       "s": "Apple Music",
       "by": "Apple Music",
       "url": "https://music.apple.com/us/playlist/top-25-kingston/pl.66938025d1cf488093eeaee2b93b888b",
-      "date": "20 Dec 2026",
+      "date": "21 Dec 2026",
       "entries": [
         [
           "notch",
