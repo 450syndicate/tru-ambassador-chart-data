@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-21T20:16:02Z",
-  "summary": "21 Dec 2026: official public Spotify artist pages earlier confirmed 450 (478,427) and Jamarii (115,887) monthly listeners and 19 distinct popular-song stream counts. Other counts/dates unchanged. Latest verified releases Top Notch (27 Nov) and Applause (13 Dec). Added existing recordings Highway and Nakupenda (450) after exact public Spotify playlist track metadata verification; no stream or release dates invented. Imperfections alternate link has identical title, credits, cover and preview; existing song key retained. Daily audience/plays otherwise unchanged.",
+  "checkedAt": "2026-12-21T23:09:39Z",
+  "summary": "21 Dec 2026: added verified existing recording Bad Gyal Remix (450, NLE Choppa), Spotify official single track, artwork, 2:43 duration, release 14 Jun 2024; Apple song also confirmed. Preview and plays unavailable. Earlier official Spotify artist and stream checks: 450 478,427, Jamarii 115,887 monthly listeners; 19 distinct popular track counts, all preserved with their actual dates. Latest verified releases Top Notch (27 Nov) and Applause (13 Dec). No further daily metrics check due; previous catalog entries retained.",
   "artists": [
     {
       "n": "Jamarii",
@@ -893,6 +893,16 @@
       "url": "https://open.spotify.com/track/5oGBbeegd4U0CAbtQvvo6u",
       "preview": "https://p.scdn.co/mp3-preview/282c90c1e2cb182b3a203ef2182949b1cd371df0.mp3",
       "secs": 173
+    },
+    "badgyalremix": {
+      "n": "Bad Gyal Remix",
+      "a": "450, NLE Choppa",
+      "img": "https://i.scdn.co/image/ab67616d0000e1a3a426f9ade0e53da54d827369",
+      "url": "https://open.spotify.com/track/5RNOkfjPZoozOaWKDKubnT",
+      "preview": "",
+      "secs": 163,
+      "apple": "https://music.apple.com/us/song/1751836182",
+      "releaseDate": "2024-06-14"
     }
   }
 }
