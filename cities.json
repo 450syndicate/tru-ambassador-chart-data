@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-21T20:16:24Z",
-  "summary": "21 Dec 2026: discovered all 106 official Apple Music city playlists and fully inspected 25 ordered song rows in each (2,650 total). Only exact artist match: 450 & Weekday, Top Notch #11 in Kingston, Jamaica, unchanged from previous scan. All 106 complete, no unverified cities.",
+  "checkedAt": "2026-12-22T03:13:03Z",
+  "summary": "21 Dec 2026: discovered all 106 official Apple Music city playlists; fully inspected 25 ordered songs per city (2,650 rows), including eight rechecks of numeric song titles. Only exact artist match: Top Notch, 450 & Weekday #11 in Kingston, Jamaica, unchanged. All 106 complete; no unverified cities.",
   "cityCheck": {
     "checked": [
       "Accra",
