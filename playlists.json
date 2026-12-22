@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-21T20:16:46Z",
-  "summary": "21 Dec 2026: all 21 known Spotify and five Apple Music playlists fully inspected; Spotify orders unchanged. Apple Music: Worldwide Riddim Top Notch #6 (was #5); Run Tings Top Notch #8 (was #3), Code Switch #48 (was #44); Pressure Drop Top Notch #5 (was #4). Four additional public Spotify playlists fully checked: three matched, 24 total confirmed placements including Highway and Nakupenda, added to catalog first. Imperfections alternate Spotify recording matches title, credits, artwork and preview. No additional Apple playlist verified. Positions are playlist order, not streaming chart rank.",
+  "checkedAt": "2026-12-22T03:13:03Z",
+  "summary": "21 Dec 2026: all 24 known public Spotify playlists and five Apple Music playlists fully inspected. Spotify: Applause #8 in This Is Jamarii (was #11), Question #14 (was #36); This Is Weekday reordered. Five additional public Spotify playlists inspected, one matched: DJ Kenii Fresh Finds, 15 confirmed placements (Rumours #85, Self Worth #108, Lifeline #120). Apple Music orders unchanged. Alternate Spotify IDs linked to existing song-level keys by exact title, credits and matching duration; no stream-count changes. No additional Apple playlist verified; positions are playlist order.",
   "playlists": [
     {
       "n": "Fever",
@@ -78,19 +78,19 @@
           7
         ],
         [
-          "makeit",
+          "applause",
           8
         ],
         [
-          "passmeby",
+          "makeit",
           9
         ],
         [
-          "chattychatty",
+          "passmeby",
           10
         ],
         [
-          "applause",
+          "chattychatty",
           11
         ],
         [
@@ -102,39 +102,39 @@
           13
         ],
         [
-          "yttb",
+          "question",
           14
         ],
         [
-          "noescape",
+          "yttb",
           15
         ],
         [
-          "notsorry",
+          "noescape",
           16
         ],
         [
-          "nevergiveup",
+          "notsorry",
           17
         ],
         [
-          "alright",
+          "nevergiveup",
           18
         ],
         [
-          "jealous",
+          "everlasting",
           19
         ],
         [
-          "everlasting",
+          "jealous",
           20
         ],
         [
-          "wickedgyal",
+          "alright",
           21
         ],
         [
-          "nuclear",
+          "wickedgyal",
           22
         ],
         [
@@ -142,11 +142,11 @@
           23
         ],
         [
-          "tiny",
+          "nuclear",
           24
         ],
         [
-          "people",
+          "tiny",
           25
         ],
         [
@@ -158,11 +158,11 @@
           27
         ],
         [
-          "realestate",
+          "people",
           28
         ],
         [
-          "purpose",
+          "realestate",
           29
         ],
         [
@@ -174,11 +174,11 @@
           31
         ],
         [
-          "shalalah",
+          "purpose",
           32
         ],
         [
-          "solidasarock",
+          "shalalah",
           33
         ],
         [
@@ -190,7 +190,7 @@
           35
         ],
         [
-          "question",
+          "solidasarock",
           36
         ],
         [
@@ -202,15 +202,15 @@
           38
         ],
         [
-          "foreverevil",
+          "everyday",
           39
         ],
         [
-          "everyday",
+          "fvckrystart",
           40
         ],
         [
-          "fvckrystart",
+          "foreverevil",
           41
         ],
         [
@@ -218,11 +218,11 @@
           42
         ],
         [
-          "fuckponhim",
+          "gwaan",
           43
         ],
         [
-          "gwaan",
+          "fuckponhim",
           44
         ],
         [
@@ -556,11 +556,11 @@
         ],
         [
           "delulu",
-          26
+          27
         ],
         [
           "gta",
-          31
+          32
         ],
         [
           "yttb",
@@ -1132,6 +1132,76 @@
         [
           "wild",
           697
+        ]
+      ],
+      "date": "21 Dec 2026"
+    },
+    {
+      "n": "🇯🇲 2026 Dancehall Mix Fresh Finds - New Dancehall Hits🔥 Top Trending Dancehall Official/Reggae Weekly",
+      "by": "DJ Kenii",
+      "s": "Spotify",
+      "url": "https://open.spotify.com/playlist/5xfwskFZHsLGebzGpfkXT9",
+      "img": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebb7b07c60e12a753352dfe4fa3",
+      "entries": [
+        [
+          "rumours",
+          85
+        ],
+        [
+          "selfworth",
+          108
+        ],
+        [
+          "lifeline",
+          120
+        ],
+        [
+          "overwhelming",
+          353
+        ],
+        [
+          "addicted",
+          370
+        ],
+        [
+          "demongyal",
+          384
+        ],
+        [
+          "levels",
+          405
+        ],
+        [
+          "waterfall",
+          487
+        ],
+        [
+          "coldstreetspt1_falconn",
+          529
+        ],
+        [
+          "whatif",
+          542
+        ],
+        [
+          "badgyal",
+          573
+        ],
+        [
+          "gyalthief",
+          756
+        ],
+        [
+          "timefiyou",
+          836
+        ],
+        [
+          "iloveyou",
+          891
+        ],
+        [
+          "good",
+          981
         ]
       ],
       "date": "21 Dec 2026"
