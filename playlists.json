@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-22T03:13:03Z",
-  "summary": "21 Dec 2026: all 24 known public Spotify playlists and five Apple Music playlists fully inspected. Spotify: Applause #8 in This Is Jamarii (was #11), Question #14 (was #36); This Is Weekday reordered. Five additional public Spotify playlists inspected, one matched: DJ Kenii Fresh Finds, 15 confirmed placements (Rumours #85, Self Worth #108, Lifeline #120). Apple Music orders unchanged. Alternate Spotify IDs linked to existing song-level keys by exact title, credits and matching duration; no stream-count changes. No additional Apple playlist verified; positions are playlist order.",
+  "checkedAt": "2026-12-22T10:13:16Z",
+  "summary": "22 Dec 2026: all 25 known public Spotify playlists fully inspected via official ordered listings. Faith #10 in This Is Valiant (was #9); others unchanged. New public CARLDE MAN Mix: Top Notch #6 of 50, exact artist credit verified in signed-out public player and Spotify listing; algorithmic mix order may vary. All five known Apple Music playlists fully inspected, unchanged. Alternate Imperfections ID mapped using identical preview/artwork, exact title and credits. Positions are playlist order, not chart ranks.",
   "playlists": [
     {
       "n": "Fever",
@@ -19,14 +19,14 @@
           60
         ]
       ],
-      "date": "21 Dec 2026"
+      "date": "22 Dec 2026"
     },
     {
       "n": "All Reggae",
       "s": "Apple Music",
       "by": "Apple Music",
       "url": "https://music.apple.com/jm/playlist/all-reggae/pl.70e5370006504b09bff1119a281119f0",
-      "date": "21 Dec 2026",
+      "date": "22 Dec 2026",
       "entries": [
         [
           "notch",
@@ -238,7 +238,7 @@
           47
         ]
       ],
-      "date": "21 Dec 2026"
+      "date": "22 Dec 2026"
     },
     {
       "n": "This Is 450",
@@ -448,14 +448,14 @@
           50
         ]
       ],
-      "date": "21 Dec 2026"
+      "date": "22 Dec 2026"
     },
     {
       "n": "Breaking Reggae",
       "s": "Apple Music",
       "by": "Apple Music",
       "url": "https://music.apple.com/hr/playlist/breaking-reggae/pl.93db219da1b547b6add3123f999a90ed",
-      "date": "21 Dec 2026",
+      "date": "22 Dec 2026",
       "entries": [
         [
           "codeswitch",
@@ -571,7 +571,7 @@
           50
         ]
       ],
-      "date": "21 Dec 2026"
+      "date": "22 Dec 2026"
     },
     {
       "n": "New Dancehall 2026 🇯🇲 Official",
@@ -597,7 +597,7 @@
           90
         ]
       ],
-      "date": "21 Dec 2026"
+      "date": "22 Dec 2026"
     },
     {
       "n": "New Dancehall 2026 🇯🇲 — Latest Songs & Riddims",
@@ -631,14 +631,14 @@
           149
         ]
       ],
-      "date": "21 Dec 2026"
+      "date": "22 Dec 2026"
     },
     {
       "n": "Worldwide Riddim",
       "s": "Apple Music",
       "by": "Apple Music",
       "url": "https://music.apple.com/mx/playlist/worldwide-riddim/pl.6b5b097ae9904504ab9229a39b9e0062?l=en-GB",
-      "date": "21 Dec 2026",
+      "date": "22 Dec 2026",
       "entries": [
         [
           "notch",
@@ -658,7 +658,7 @@
           20
         ]
       ],
-      "date": "21 Dec 2026"
+      "date": "22 Dec 2026"
     },
     {
       "n": "This Is Nhance",
@@ -672,7 +672,7 @@
           27
         ]
       ],
-      "date": "21 Dec 2026"
+      "date": "22 Dec 2026"
     },
     {
       "n": "This Is Shakespeare",
@@ -686,7 +686,7 @@
           1
         ]
       ],
-      "date": "21 Dec 2026"
+      "date": "22 Dec 2026"
     },
     {
       "n": "R&B Connect",
@@ -700,7 +700,7 @@
           79
         ]
       ],
-      "date": "21 Dec 2026"
+      "date": "22 Dec 2026"
     },
     {
       "n": "This Is Valiant",
@@ -711,10 +711,10 @@
       "entries": [
         [
           "faith",
-          9
+          10
         ]
       ],
-      "date": "21 Dec 2026"
+      "date": "22 Dec 2026"
     },
     {
       "n": "This Is Shaneil Muir",
@@ -728,7 +728,7 @@
           5
         ]
       ],
-      "date": "21 Dec 2026"
+      "date": "22 Dec 2026"
     },
     {
       "n": "New Reggae 2026 🇯🇲 — Latest Songs & Riddims",
@@ -742,7 +742,7 @@
           2
         ]
       ],
-      "date": "21 Dec 2026"
+      "date": "22 Dec 2026"
     },
     {
       "n": "Top 100 Weekly: Jamaica",
@@ -760,7 +760,7 @@
           94
         ]
       ],
-      "date": "21 Dec 2026"
+      "date": "22 Dec 2026"
     },
     {
       "n": "JAMAICAN DANCEHALL TRENDING HITS 2026🎵🔥",
@@ -782,7 +782,7 @@
           204
         ]
       ],
-      "date": "21 Dec 2026"
+      "date": "22 Dec 2026"
     },
     {
       "n": "New 2026 Dancehall 🇯🇲 [Ex]",
@@ -790,7 +790,7 @@
       "s": "Spotify",
       "url": "https://open.spotify.com/playlist/77PHsWeaTxJKa2WVJgTuv9",
       "img": "https://mosaic.scdn.co/1280/ab67616d0000b273093bb154f78bdb7492fb87b0ab67616d0000b27313c0b382c47133789ffeeda0ab67616d0000b2738d56bb5bae13e95b4c595584ab67616d0000b273bec2feaae57190409e77da16",
-      "date": "21 Dec 2026",
+      "date": "22 Dec 2026",
       "entries": [
         [
           "notokay",
@@ -868,7 +868,7 @@
       "s": "Spotify",
       "url": "https://open.spotify.com/playlist/3p1Iaf0a1C5VYthG52nUpP",
       "img": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebbccfd57151e33ef2ffc99412c",
-      "date": "21 Dec 2026",
+      "date": "22 Dec 2026",
       "entries": [
         [
           "notch",
@@ -932,7 +932,7 @@
           126
         ]
       ],
-      "date": "21 Dec 2026"
+      "date": "22 Dec 2026"
     },
     {
       "n": "2026 Dancehall Bedroom Mix💦🛏️",
@@ -946,7 +946,7 @@
           4
         ]
       ],
-      "date": "21 Dec 2026"
+      "date": "22 Dec 2026"
     },
     {
       "n": "2026 Soca & Dancehall Mix",
@@ -964,7 +964,7 @@
           165
         ]
       ],
-      "date": "21 Dec 2026"
+      "date": "22 Dec 2026"
     },
     {
       "n": "Bedroom Dancehall 😏💦",
@@ -978,14 +978,14 @@
           133
         ]
       ],
-      "date": "21 Dec 2026"
+      "date": "22 Dec 2026"
     },
     {
       "n": "Run Tings",
       "s": "Apple Music",
       "by": "Apple Music Reggae",
       "url": "https://music.apple.com/mw/playlist/run-tings/pl.e75fb4f0f6f649a89f7c28ef4cc0442f",
-      "date": "21 Dec 2026",
+      "date": "22 Dec 2026",
       "entries": [
         [
           "notch",
@@ -1002,7 +1002,7 @@
       "s": "Apple Music",
       "by": "Apple Music",
       "url": "https://music.apple.com/es/playlist/pressure-drop/pl.863b5b8f54b947e5beee578e171bb27d?l=en-GB",
-      "date": "21 Dec 2026",
+      "date": "22 Dec 2026",
       "entries": [
         [
           "notch",
@@ -1082,7 +1082,7 @@
           779
         ]
       ],
-      "date": "21 Dec 2026"
+      "date": "22 Dec 2026"
     },
     {
       "n": "2026 Dancehall Top 100  **Updated Weekly**",
@@ -1104,7 +1104,7 @@
           99
         ]
       ],
-      "date": "21 Dec 2026"
+      "date": "22 Dec 2026"
     },
     {
       "n": "🇯🇲 New 2026 Clean Dancehall Playlist  Mix🔥Updated weekly,  Positive Jamaican music, Best Songs only!!",
@@ -1134,7 +1134,7 @@
           697
         ]
       ],
-      "date": "21 Dec 2026"
+      "date": "22 Dec 2026"
     },
     {
       "n": "🇯🇲 2026 Dancehall Mix Fresh Finds - New Dancehall Hits🔥 Top Trending Dancehall Official/Reggae Weekly",
@@ -1204,7 +1204,21 @@
           981
         ]
       ],
-      "date": "21 Dec 2026"
+      "date": "22 Dec 2026"
+    },
+    {
+      "n": "CARLDE MAN Mix",
+      "by": "Spotify",
+      "s": "Spotify",
+      "url": "https://open.spotify.com/playlist/37i9dQZF1EIXV8rF3TYQOs",
+      "img": "https://pickasso.spotifycdn.com/image/ab67c0de0000deef/dt/v1/img/artistmix/2b6MstUE4IXViGRBdSWrj7/en",
+      "entries": [
+        [
+          "notch",
+          6
+        ]
+      ],
+      "date": "22 Dec 2026"
     }
   ]
 }
