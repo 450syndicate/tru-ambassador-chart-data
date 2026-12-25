@@ -1,8 +1,80 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-25T00:07:11Z",
-  "summary": "24 Dec: US/JM official Apple Music Reggae full 200 Songs & Videos: Top Notch #52 US, #27 JM; Wild n' Rich #126 US; US videos Good Morning #91, No Days Off #124, Tonight #147, Cold Streets Pt.2 #169, Anomaly #195; no JM video matches. Kworb complete Songs 18:50/18:35 EST (Top Notch JM all-genre #24). US PopVortex full sales Top 100 no matches; fresh Dec 23 releases visible. Chartoo live security check, indexed genre/subgenre lists stale; Florida radio rank column unavailable in index. Soundcharts JM #60 confirmed same week. Other markets/platforms including Spotify, Audiomack, YouTube direct, Shazam, Deezer, Amazon, Billboard, Observer, iTunes videos and further weekly reports not freshly verified; prior rows preserved.",
+  "checkedAt": "2026-12-25T00:12:00Z",
+  "summary": "24 Dec: official Apple Reggae Top 200 US/JM/UK/CA Songs: Top Notch #52/27/42/43; Wild n' Rich #126/—/135/147. US videos Good Morning #91, No Days Off #124, Tonight #147, Cold Streets Pt.2 #169, Anomaly #195; JM none, both full 200. Official JM all-genre #28 vs earlier Kworb #24; both artist Kworb complete Songs 18:50/18:35 EST. PopVortex full US sales Top 100 no matches. Chartoo security verification; indexed genre/subgenre charts stale. Florida radio #1 confirmed Observer 23 Dec; station rank blank. Weekly Reggae Vibes same issue; Soundcharts JM #60 same week. Other markets/platforms (Spotify, Audiomack, YouTube direct, Shazam, Deezer, Amazon, Billboard, iTunes videos) not freshly verified; retained prior rows.",
   "rows": [
+    {
+      "t": "notch",
+      "r": 42,
+      "l": "United Kingdom",
+      "url": "https://music.apple.com/gb/new/top-charts/songs/?genreId=24",
+      "c": "Reggae Top Songs",
+      "s": "Apple Music",
+      "date": "24 Dec 2026",
+      "h": false,
+      "d": null,
+      "notes": "Official Apple Music full Top 200, all ranks inspected 24 Dec 2026, approximately 19:10–19:11 EST; exact artist credit 450 & Weekday, no upstream timestamp or verified movement."
+    },
+    {
+      "t": "wild",
+      "r": 135,
+      "l": "United Kingdom",
+      "url": "https://music.apple.com/gb/new/top-charts/songs/?genreId=24",
+      "c": "Reggae Top Songs",
+      "s": "Apple Music",
+      "date": "24 Dec 2026",
+      "h": false,
+      "d": null,
+      "notes": "Official Apple Music full Top 200, all ranks inspected 24 Dec 2026, approximately 19:10–19:11 EST; exact artist credit 450 & Weekday, no upstream timestamp or verified movement."
+    },
+    {
+      "t": "notch",
+      "r": 43,
+      "l": "Canada",
+      "url": "https://music.apple.com/ca/new/top-charts/songs/?genreId=24",
+      "c": "Reggae Top Songs",
+      "s": "Apple Music",
+      "date": "24 Dec 2026",
+      "h": false,
+      "d": null,
+      "notes": "Official Apple Music full Top 200, all ranks inspected 24 Dec 2026, approximately 19:10–19:11 EST; exact artist credit 450 & Weekday, no upstream timestamp or verified movement."
+    },
+    {
+      "t": "wild",
+      "r": 147,
+      "l": "Canada",
+      "url": "https://music.apple.com/ca/new/top-charts/songs/?genreId=24",
+      "c": "Reggae Top Songs",
+      "s": "Apple Music",
+      "date": "24 Dec 2026",
+      "h": false,
+      "d": null,
+      "notes": "Official Apple Music full Top 200, all ranks inspected 24 Dec 2026, approximately 19:10–19:11 EST; exact artist credit 450 & Weekday, no upstream timestamp or verified movement."
+    },
+    {
+      "t": "notch",
+      "r": 28,
+      "l": "Jamaica",
+      "url": "https://music.apple.com/jm/new/top-charts/songs/",
+      "c": "Top Songs",
+      "s": "Apple Music",
+      "date": "24 Dec 2026",
+      "h": false,
+      "d": null,
+      "notes": "Official Jamaica all-genre Top 200, all ordered ranks inspected 24 Dec 2026, approximately 19:10 EST; exact 450 & Weekday credit. Newer direct observation preferred over Kworb 18:50 EST #24. No upstream timestamp or verified movement."
+    },
+    {
+      "t": "good",
+      "r": 1,
+      "s": "Radio",
+      "c": "Florida Reggae & Dancehall Radio Singles Top 20",
+      "l": "United States",
+      "date": "23 Dec 2026",
+      "d": null,
+      "url": "https://www.jamaicaobserver.com/2026/12/23/jamaican-bam-bam-ends-2026-high/",
+      "h": false,
+      "notes": "Jamaica Observer dated report explicitly confirms Good Morning by 450 and Jr Gong took #1 on Voice of the Caribbean Florida Reggae and Dancehall Top 20 Radio Singles chart. The station homepage on 24 Dec lists the song first but rank column has blank text; #1 verified by dated report, not inferred from order."
+    },
     {
       "t": "notch",
       "r": 52,
@@ -120,7 +192,7 @@
       "date": "24 Dec 2026",
       "d": 20,
       "url": "https://kworb.net/itunes/artist/450.html",
-      "h": false,
+      "h": true,
       "notes": "Kworb rendered snapshot 2026-12-24 18:50 EST; complete charting Songs listing, all markets/services, albums excluded. 24-hour signed movement as displayed."
     },
     {
@@ -360,7 +432,7 @@
       "date": "24 Dec 2026",
       "d": "New",
       "url": "https://kworb.net/itunes/artist/450.html",
-      "h": false,
+      "h": true,
       "notes": "Kworb rendered snapshot 2026-12-24 18:50 EST; complete charting Songs listing, all markets/services, albums excluded. NE (new in 24-hour comparison). Jamarii 18:35 EST listing agrees on rank."
     },
     {
@@ -852,7 +924,7 @@
       "date": "22 Dec 2026",
       "d": null,
       "url": "https://music.apple.com/gb/new/top-charts/songs/?genreId=24",
-      "h": false,
+      "h": true,
       "notes": "Official United Kingdom Reggae Top 200, all 200 ordered ranks inspected 22 Dec 2026, 09:15–09:18 EST; exact 450 & Weekday credit. No upstream timestamp or verified movement."
     },
     {
@@ -864,7 +936,7 @@
       "date": "22 Dec 2026",
       "d": null,
       "url": "https://music.apple.com/gb/new/top-charts/songs/?genreId=24",
-      "h": false,
+      "h": true,
       "notes": "Official United Kingdom Reggae Top 200, all 200 ordered ranks inspected 22 Dec 2026, 09:15–09:18 EST; exact 450 & Weekday credit. No upstream timestamp or verified movement."
     },
     {
@@ -876,7 +948,7 @@
       "date": "22 Dec 2026",
       "d": null,
       "url": "https://music.apple.com/ca/new/top-charts/songs/?genreId=24",
-      "h": false,
+      "h": true,
       "notes": "Official Canada Reggae Top 200, all 200 ordered ranks inspected 22 Dec 2026, 09:15–09:18 EST; exact 450 & Weekday credit. No upstream timestamp or verified movement."
     },
     {
@@ -888,7 +960,7 @@
       "date": "22 Dec 2026",
       "d": null,
       "url": "https://music.apple.com/ca/new/top-charts/songs/?genreId=24",
-      "h": false,
+      "h": true,
       "notes": "Official Canada Reggae Top 200, all 200 ordered ranks inspected 22 Dec 2026, 09:15–09:18 EST; exact 450 & Weekday credit. No upstream timestamp or verified movement."
     },
     {
@@ -902,18 +974,6 @@
       "url": "https://music.apple.com/jm/new/top-charts/songs/",
       "h": true,
       "notes": "Official Jamaica national all-genre Top 200, all 200 ordered ranks inspected 22 Dec 2026, 09:15–09:18 EST; exact 450 & Weekday credit, #48. Kworb 09:05 EST #59 conflicts; official preferred. No upstream timestamp or verified movement."
-    },
-    {
-      "t": "good",
-      "r": 1,
-      "s": "Radio",
-      "c": "Florida Reggae & Dancehall Radio Singles Top 20",
-      "l": "United States",
-      "date": "22 Dec 2026",
-      "d": null,
-      "url": "https://voiceofthecaribbean.com/",
-      "h": false,
-      "notes": "Voice of the Caribbean homepage, all 20 ordered Florida radio entries inspected 22 Dec 2026, 09:11–09:15 EST; Good Morning, 450 Ft. Damian “Jr. Gong” Marley #1. No upstream timestamp or movement supplied."
     },
     {
       "t": "notch",
