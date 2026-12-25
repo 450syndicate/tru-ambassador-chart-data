@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-25T00:12:00Z",
-  "summary": "24 Dec 2026: all 26 known public Spotify playlists fully inspected via authorized ordered collection listings (all pages and counts matched, exact artist IDs); all five known Apple Music playlists fully inspected (144, 98, 103, 99 and 100 ordered songs), placements unchanged. Alternate Spotify release IDs matched by exact title, artist credits and duration; preview/artwork when available. CARLDE MAN Mix Top Notch #4 (was #6); personalized order may vary. No new playlist placements independently confirmed. Playlist order, not chart ranks.",
+  "checkedAt": "2026-12-25T07:20:14Z",
+  "summary": "25 Dec 2026: all 26 known Spotify playlists fully inspected via authorized ordered collection listings (every page and total matched, exact artist IDs). Alternate Imperfections recording ID matched by same artist/title, artwork and identical preview URL. All five known Apple Music playlists fully inspected (144, 98, 103, 99, 100 songs); positions unchanged. Spotify order changed in This Is 450, This Is Jamarii and This Is Nhance; Make It #30. No new playlist placements independently confirmed. Personalized order may vary; playlist order is not chart rank.",
   "playlists": [
     {
       "n": "Fever",
@@ -19,14 +19,14 @@
           60
         ]
       ],
-      "date": "24 Dec 2026"
+      "date": "25 Dec 2026"
     },
     {
       "n": "All Reggae",
       "s": "Apple Music",
       "by": "Apple Music",
       "url": "https://music.apple.com/jm/playlist/all-reggae/pl.70e5370006504b09bff1119a281119f0",
-      "date": "24 Dec 2026",
+      "date": "25 Dec 2026",
       "entries": [
         [
           "notch",
@@ -90,11 +90,11 @@
           10
         ],
         [
-          "chattychatty",
+          "gta",
           11
         ],
         [
-          "gta",
+          "chattychatty",
           12
         ],
         [
@@ -102,11 +102,11 @@
           13
         ],
         [
-          "question",
+          "yttb",
           14
         ],
         [
-          "yttb",
+          "question",
           15
         ],
         [
@@ -122,11 +122,11 @@
           18
         ],
         [
-          "everlasting",
+          "jealous",
           19
         ],
         [
-          "jealous",
+          "everlasting",
           20
         ],
         [
@@ -154,7 +154,7 @@
           26
         ],
         [
-          "nuclear",
+          "teef",
           27
         ],
         [
@@ -162,7 +162,7 @@
           28
         ],
         [
-          "teef",
+          "nuclear",
           29
         ],
         [
@@ -178,11 +178,11 @@
           32
         ],
         [
-          "realestate",
+          "style",
           33
         ],
         [
-          "style",
+          "realestate",
           34
         ],
         [
@@ -194,27 +194,27 @@
           36
         ],
         [
-          "daadaadee",
+          "fight",
           37
         ],
         [
-          "fight",
+          "daadaadee",
           38
         ],
         [
-          "fvckrystart",
+          "foreverevil",
           39
         ],
         [
-          "fuckponhim",
+          "everyday",
           40
         ],
         [
-          "foreverevil",
+          "bounce",
           41
         ],
         [
-          "bounce",
+          "fuckponhim",
           42
         ],
         [
@@ -222,7 +222,7 @@
           43
         ],
         [
-          "everyday",
+          "fvckrystart",
           44
         ],
         [
@@ -238,7 +238,7 @@
           47
         ]
       ],
-      "date": "24 Dec 2026"
+      "date": "25 Dec 2026"
     },
     {
       "n": "This Is 450",
@@ -308,11 +308,11 @@
           15
         ],
         [
-          "imperfections",
+          "wellnessbench",
           16
         ],
         [
-          "wellnessbench",
+          "imperfections",
           17
         ],
         [
@@ -332,11 +332,11 @@
           21
         ],
         [
-          "nopatience",
+          "dozeoff",
           22
         ],
         [
-          "dozeoff",
+          "nopatience",
           23
         ],
         [
@@ -392,15 +392,15 @@
           36
         ],
         [
-          "lifeline",
+          "upsidedown",
           37
         ],
         [
-          "upsidedown",
+          "lifeline",
           38
         ],
         [
-          "rumours",
+          "confession",
           39
         ],
         [
@@ -408,7 +408,7 @@
           40
         ],
         [
-          "confession",
+          "rumours",
           41
         ],
         [
@@ -448,14 +448,14 @@
           50
         ]
       ],
-      "date": "24 Dec 2026"
+      "date": "25 Dec 2026"
     },
     {
       "n": "Breaking Reggae",
       "s": "Apple Music",
       "by": "Apple Music",
       "url": "https://music.apple.com/hr/playlist/breaking-reggae/pl.93db219da1b547b6add3123f999a90ed",
-      "date": "24 Dec 2026",
+      "date": "25 Dec 2026",
       "entries": [
         [
           "codeswitch",
@@ -571,7 +571,7 @@
           48
         ]
       ],
-      "date": "24 Dec 2026"
+      "date": "25 Dec 2026"
     },
     {
       "n": "New Dancehall 2026 🇯🇲 Official",
@@ -597,7 +597,7 @@
           89
         ]
       ],
-      "date": "24 Dec 2026"
+      "date": "25 Dec 2026"
     },
     {
       "n": "New Dancehall 2026 🇯🇲 — Latest Songs & Riddims",
@@ -631,14 +631,14 @@
           150
         ]
       ],
-      "date": "24 Dec 2026"
+      "date": "25 Dec 2026"
     },
     {
       "n": "Worldwide Riddim",
       "s": "Apple Music",
       "by": "Apple Music",
       "url": "https://music.apple.com/mx/playlist/worldwide-riddim/pl.6b5b097ae9904504ab9229a39b9e0062?l=en-GB",
-      "date": "24 Dec 2026",
+      "date": "25 Dec 2026",
       "entries": [
         [
           "notch",
@@ -658,7 +658,7 @@
           20
         ]
       ],
-      "date": "24 Dec 2026"
+      "date": "25 Dec 2026"
     },
     {
       "n": "This Is Nhance",
@@ -669,10 +669,10 @@
       "entries": [
         [
           "makeit",
-          28
+          30
         ]
       ],
-      "date": "24 Dec 2026"
+      "date": "25 Dec 2026"
     },
     {
       "n": "This Is Shakespeare",
@@ -686,7 +686,7 @@
           1
         ]
       ],
-      "date": "24 Dec 2026"
+      "date": "25 Dec 2026"
     },
     {
       "n": "R&B Connect",
@@ -700,7 +700,7 @@
           80
         ]
       ],
-      "date": "24 Dec 2026"
+      "date": "25 Dec 2026"
     },
     {
       "n": "This Is Valiant",
@@ -714,7 +714,7 @@
           10
         ]
       ],
-      "date": "24 Dec 2026"
+      "date": "25 Dec 2026"
     },
     {
       "n": "This Is Shaneil Muir",
@@ -728,7 +728,7 @@
           5
         ]
       ],
-      "date": "24 Dec 2026"
+      "date": "25 Dec 2026"
     },
     {
       "n": "New Reggae 2026 🇯🇲 — Latest Songs & Riddims",
@@ -742,7 +742,7 @@
           2
         ]
       ],
-      "date": "24 Dec 2026"
+      "date": "25 Dec 2026"
     },
     {
       "n": "Top 100 Weekly: Jamaica",
@@ -760,7 +760,7 @@
           94
         ]
       ],
-      "date": "24 Dec 2026"
+      "date": "25 Dec 2026"
     },
     {
       "n": "JAMAICAN DANCEHALL TRENDING HITS 2026🎵🔥",
@@ -782,7 +782,7 @@
           204
         ]
       ],
-      "date": "24 Dec 2026"
+      "date": "25 Dec 2026"
     },
     {
       "n": "New 2026 Dancehall 🇯🇲 [Ex]",
@@ -790,7 +790,7 @@
       "s": "Spotify",
       "url": "https://open.spotify.com/playlist/77PHsWeaTxJKa2WVJgTuv9",
       "img": "https://mosaic.scdn.co/1280/ab67616d0000b273093bb154f78bdb7492fb87b0ab67616d0000b27313c0b382c47133789ffeeda0ab67616d0000b2738d56bb5bae13e95b4c595584ab67616d0000b273bec2feaae57190409e77da16",
-      "date": "24 Dec 2026",
+      "date": "25 Dec 2026",
       "entries": [
         [
           "notokay",
@@ -868,7 +868,7 @@
       "s": "Spotify",
       "url": "https://open.spotify.com/playlist/3p1Iaf0a1C5VYthG52nUpP",
       "img": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebbccfd57151e33ef2ffc99412c",
-      "date": "24 Dec 2026",
+      "date": "25 Dec 2026",
       "entries": [
         [
           "notch",
@@ -932,7 +932,7 @@
           130
         ]
       ],
-      "date": "24 Dec 2026"
+      "date": "25 Dec 2026"
     },
     {
       "n": "2026 Dancehall Bedroom Mix💦🛏️",
@@ -946,7 +946,7 @@
           4
         ]
       ],
-      "date": "24 Dec 2026"
+      "date": "25 Dec 2026"
     },
     {
       "n": "2026 Soca & Dancehall Mix",
@@ -964,7 +964,7 @@
           165
         ]
       ],
-      "date": "24 Dec 2026"
+      "date": "25 Dec 2026"
     },
     {
       "n": "Bedroom Dancehall 😏💦",
@@ -978,14 +978,14 @@
           133
         ]
       ],
-      "date": "24 Dec 2026"
+      "date": "25 Dec 2026"
     },
     {
       "n": "Run Tings",
       "s": "Apple Music",
       "by": "Apple Music Reggae",
       "url": "https://music.apple.com/mw/playlist/run-tings/pl.e75fb4f0f6f649a89f7c28ef4cc0442f",
-      "date": "24 Dec 2026",
+      "date": "25 Dec 2026",
       "entries": [
         [
           "notch",
@@ -1002,7 +1002,7 @@
       "s": "Apple Music",
       "by": "Apple Music",
       "url": "https://music.apple.com/es/playlist/pressure-drop/pl.863b5b8f54b947e5beee578e171bb27d?l=en-GB",
-      "date": "24 Dec 2026",
+      "date": "25 Dec 2026",
       "entries": [
         [
           "notch",
@@ -1082,7 +1082,7 @@
           782
         ]
       ],
-      "date": "24 Dec 2026"
+      "date": "25 Dec 2026"
     },
     {
       "n": "2026 Dancehall Top 100  **Updated Weekly**",
@@ -1104,7 +1104,7 @@
           99
         ]
       ],
-      "date": "24 Dec 2026"
+      "date": "25 Dec 2026"
     },
     {
       "n": "🇯🇲 New 2026 Clean Dancehall Playlist  Mix🔥Updated weekly,  Positive Jamaican music, Best Songs only!!",
@@ -1134,7 +1134,7 @@
           697
         ]
       ],
-      "date": "24 Dec 2026"
+      "date": "25 Dec 2026"
     },
     {
       "n": "🇯🇲 2026 Dancehall Mix Fresh Finds - New Dancehall Hits🔥 Top Trending Dancehall Official/Reggae Weekly",
@@ -1204,7 +1204,7 @@
           986
         ]
       ],
-      "date": "24 Dec 2026"
+      "date": "25 Dec 2026"
     },
     {
       "n": "CARLDE MAN Mix",
@@ -1218,7 +1218,7 @@
           4
         ]
       ],
-      "date": "24 Dec 2026"
+      "date": "25 Dec 2026"
     }
   ]
 }
