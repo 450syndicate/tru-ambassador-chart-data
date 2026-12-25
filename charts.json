@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-25T19:13:45Z",
-  "summary": "25 Dec: official full Apple Top 200 US Reggae #53 Top Notch/#116 Wild n’ Rich; US Reggae videos #103 Good Morning/#163 No Days Off; Jamaica Reggae #26 and overall #27. Live PopVortex US iTunes Reggae #39 Mood/#57 Top Notch. Kworb full song snapshots 450 13:35 EST/Jamarii 14:05 EST: Jamaica official preferred; BVI #101 No Days Off/#105 Mirror Mirror. Reggae Vibes 25–31 Dec: #4 Good Morning/#7 No Days Off. Florida #1 corroborated by 23 Dec Observer, rank column not visible in indexed station page. Chartoo security verification; indexed snapshots stale. UK/CA, other genre/video charts, Spotify, Audiomack, YouTube, Shazam, Deezer, Amazon, Billboard and Soundcharts not fully reverified; existing rows/dates retained.",
+  "checkedAt": "2026-12-25T19:23:01Z",
+  "summary": "25 Dec: official full Apple Top 200 US Reggae #53 Top Notch/#116 Wild n’ Rich; JM #26 and overall #27; UK #40/#141, CA #48/#152; US Reggae videos #103 Good Morning/#163 No Days Off. Live PopVortex US iTunes Reggae #39 Mood/#57 Top Notch. Kworb full songs 450 13:35 EST, Jamarii 14:05 EST: BVI #101 No Days Off/#105 Mirror Mirror. Reggae Vibes 25–31 Dec #4 Good Morning/#7 No Days Off; Shazam global #45. Florida station 20 rows, rank column inaccessible; #1 confirmed by 23 Dec Observer, prior retained. Chartoo security verification; index stale. Other national, genre/video charts, Spotify, Audiomack, YouTube, Shazam markets, Deezer, Amazon, Billboard, Soundcharts not fully reverified; prior rows/dates retained.",
   "rows": [
     {
       "t": "notch",
@@ -36,7 +36,7 @@
       "date": "25 Dec 2026",
       "d": null,
       "url": "https://music.apple.com/ca/new/top-charts/songs/?genreId=24",
-      "h": false,
+      "h": true,
       "notes": "Official Canada Reggae Top Songs: all 200 numbered entries inspected 25 Dec 2026, 04:03–04:11 EST; exact credit 450 & Weekday. No upstream timestamp or verified signed movement."
     },
     {
@@ -48,7 +48,7 @@
       "date": "25 Dec 2026",
       "d": null,
       "url": "https://music.apple.com/gb/new/top-charts/songs/?genreId=24",
-      "h": false,
+      "h": true,
       "notes": "Official United Kingdom Reggae Top Songs: all 200 numbered entries inspected 25 Dec 2026, 04:03–04:11 EST; exact credit 450 & Weekday. No upstream timestamp or verified signed movement."
     },
     {
@@ -120,7 +120,7 @@
       "date": "25 Dec 2026",
       "d": null,
       "url": "https://www.shazam.com/charts/genre/world/reggae-dancehall",
-      "h": false,
+      "h": true,
       "notes": "Official Global Shazam Reggae/Dancehall chart, all 50 numbered ranks inspected 25 Dec 2026, 04:03–04:11 EST; exact credit 450 & Weekday. No upstream timestamp or verified movement."
     },
     {
@@ -264,7 +264,7 @@
       "date": "25 Dec 2026",
       "d": null,
       "url": "https://music.apple.com/ca/new/top-charts/songs/?genreId=24",
-      "h": false,
+      "h": true,
       "notes": "Official Canada Reggae Top Songs: all 200 numbered entries inspected 25 Dec 2026, 04:03–04:11 EST; exact credit 450 and Weekday. No upstream timestamp or verified signed movement."
     },
     {
@@ -288,7 +288,7 @@
       "date": "25 Dec 2026",
       "d": null,
       "url": "https://music.apple.com/gb/new/top-charts/songs/?genreId=24",
-      "h": false,
+      "h": true,
       "notes": "Official United Kingdom Reggae Top Songs: all 200 numbered entries inspected 25 Dec 2026, 04:03–04:11 EST; exact credit 450 and Weekday. No upstream timestamp or verified signed movement."
     },
     {
@@ -4910,6 +4910,66 @@
       "url": "https://www.reggae-vibes.com/charts/2026/12/jamaicas-reggae-chart-top-25-singles-dec-25-31-2026/",
       "h": false,
       "notes": "10 weeks on chart; last week #7."
+    },
+    {
+      "t": "notch",
+      "r": 40,
+      "s": "Apple Music",
+      "c": "Reggae Top Songs",
+      "l": "United Kingdom",
+      "date": "25 Dec 2026",
+      "d": null,
+      "url": "https://music.apple.com/gb/new/top-charts/songs/?genreId=24",
+      "h": false,
+      "notes": "Official UK Reggae Top 200; all 200 numbered rows inspected 25 Dec 2026 approximately 14:20–14:21 EST; exact 450 & Weekday credit; no upstream timestamp or signed movement."
+    },
+    {
+      "t": "wild",
+      "r": 141,
+      "s": "Apple Music",
+      "c": "Reggae Top Songs",
+      "l": "United Kingdom",
+      "date": "25 Dec 2026",
+      "d": null,
+      "url": "https://music.apple.com/gb/new/top-charts/songs/?genreId=24",
+      "h": false,
+      "notes": "Official UK Reggae Top 200; all 200 numbered rows inspected 25 Dec 2026 approximately 14:20–14:21 EST; exact 450 & Weekday credit; no upstream timestamp or signed movement."
+    },
+    {
+      "t": "notch",
+      "r": 48,
+      "s": "Apple Music",
+      "c": "Reggae Top Songs",
+      "l": "Canada",
+      "date": "25 Dec 2026",
+      "d": null,
+      "url": "https://music.apple.com/ca/new/top-charts/songs/?genreId=24",
+      "h": false,
+      "notes": "Official Canada Reggae Top 200; all 200 numbered rows inspected 25 Dec 2026 approximately 14:20–14:21 EST; exact 450 & Weekday credit; no upstream timestamp or signed movement."
+    },
+    {
+      "t": "wild",
+      "r": 152,
+      "s": "Apple Music",
+      "c": "Reggae Top Songs",
+      "l": "Canada",
+      "date": "25 Dec 2026",
+      "d": null,
+      "url": "https://music.apple.com/ca/new/top-charts/songs/?genreId=24",
+      "h": false,
+      "notes": "Official Canada Reggae Top 200; all 200 numbered rows inspected 25 Dec 2026 approximately 14:20–14:21 EST; exact 450 & Weekday credit; no upstream timestamp or signed movement."
+    },
+    {
+      "t": "notch",
+      "r": 45,
+      "s": "Shazam",
+      "c": "Reggae/Dancehall Top 50",
+      "l": "Global",
+      "date": "25 Dec 2026",
+      "d": null,
+      "url": "https://www.shazam.com/charts/genre/world/reggae-dancehall",
+      "h": false,
+      "notes": "Official global Shazam Reggae/Dancehall Top 50, all 50 ordered positions inspected 25 Dec 2026 approximately 14:20 EST; exact 450 & Weekday credit; no timestamp or signed movement."
     }
   ]
 }
