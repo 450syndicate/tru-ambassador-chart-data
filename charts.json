@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-25T21:07:03Z",
-  "summary": "25 Dec: live full Apple Top 200 US Reggae #53 Top Notch/#116 Wild n’ Rich; JM Reggae #29/overall #31 (Kworb #27 conflicts), US Reggae videos #79 Good Morning/#173 No Days Off/#195 Crawsis. Full US iTunes downloads #45 Mood/#63 Top Notch. Kworb both full Songs 15:50 EST; Florida full Top 20 #1 Good Morning confirmed by Observer. Reggae Vibes current week, Soundcharts JM/French Guiana, Shazam #45 and Audiomack US #2 corroborated via public listings; incomplete scans retained. Chartoo live security check blocked; indexed snapshots stale/conflicting. Spotify and YouTube official charts inaccessible; UK/CA and other national/genre/video, Audiomack, Shazam markets, Deezer, Amazon and Billboard not fully reverified; prior rows/dates kept.",
+  "checkedAt": "2026-12-25T22:11:59Z",
+  "summary": "25 Dec 17:11 EST: Reggae Vibes current weekly lists rechecked (#4 Good Morning, #7 No Days Off); Soundcharts public weekly airplay JM #60/French Guiana #34 and Observer Florida #1 confirmed. Browser connection unavailable; official Apple Top 200 not reverified. Retained last live US Reggae #53 Top Notch/#116 Wild n’ Rich, JM #29; US iTunes #45 Mood/#63 Top Notch. Kworb indexed Songs snapshots were older than 15:50 EST; Chartoo cached/ambiguous timestamps and PopVortex undated result not used to overwrite live ranks. Other national/genre/video, Spotify, YouTube, Shazam, Audiomack, Deezer, Amazon, Billboard not fully reverified; previous rows/dates retained.",
   "rows": [
     {
       "t": "notch",
@@ -4765,7 +4765,7 @@
       "d": null,
       "url": "https://soundcharts.com/en/charts/airplay/french-guiana",
       "h": false,
-      "notes": "Soundcharts week of 21 December 2026; all 100 public numbered chart rows rechecked live 25 Dec 2026; 22 radio plays; no source movement displayed. Exact credit Jamarii & 450 & Weekday."
+      "notes": "Soundcharts week of 21 December 2026; all 100 public numbered chart rows rechecked live 25 Dec 2026; 22 radio plays; no source movement displayed. Exact credit Jamarii & 450 & Weekday. Public indexed chart reconfirmed rank and credit 25 Dec 2026 (17:11 EST)."
     },
     {
       "t": "good",
@@ -4777,7 +4777,7 @@
       "d": null,
       "url": "https://www.soundcharts.com/en/charts/airplay/jamaica",
       "h": false,
-      "notes": "Soundcharts week of 21 December 2026; all 100 public numbered chart rows rechecked live 25 Dec 2026; 3 radio plays; no source movement displayed. Exact credit 450, Damian “Jr. Gong” Marley, Weekday."
+      "notes": "Soundcharts week of 21 December 2026; all 100 public numbered chart rows rechecked live 25 Dec 2026; 3 radio plays; no source movement displayed. Exact credit 450, Damian “Jr. Gong” Marley, Weekday. Public indexed chart reconfirmed rank and credit 25 Dec 2026 (17:11 EST)."
     },
     {
       "t": "notch",
@@ -4801,7 +4801,7 @@
       "d": -2,
       "url": "https://www.reggae-vibes.com/charts/2026/12/jamaicas-dancehall-chart-top-25-singles-dec-25-31-2026/",
       "h": false,
-      "notes": "19 weeks on chart, including two at #1; last week #5."
+      "notes": "19 weeks on chart, including two at #1; last week #5. Rechecked public weekly listing on 25 Dec 2026 (17:11 EST); rank unchanged."
     },
     {
       "t": "good",
@@ -4813,7 +4813,7 @@
       "d": 3,
       "url": "https://www.reggae-vibes.com/charts/2026/12/jamaicas-reggae-chart-top-25-singles-dec-25-31-2026/",
       "h": false,
-      "notes": "10 weeks on chart; last week #7."
+      "notes": "10 weeks on chart; last week #7. Rechecked public weekly listing on 25 Dec 2026 (17:11 EST); rank unchanged."
     },
     {
       "t": "notch",
