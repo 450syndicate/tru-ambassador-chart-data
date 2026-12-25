@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-25T00:08:33Z",
-  "summary": "24 Dec 2026: all 26 known public Spotify playlists fully inspected via authorized Spotify collection listings (all pages, exact artist IDs, counts matched). Alternate release IDs mapped by exact title, artist credits and duration; matching preview/artwork where available. CARLDE MAN Mix Top Notch #4 (was #6); mix order can vary. Five known Apple Music playlists not yet reverified; their old dates and positions retained. Playlist order, not chart ranks. No new public playlist placement independently confirmed.",
+  "checkedAt": "2026-12-25T00:12:00Z",
+  "summary": "24 Dec 2026: all 26 known public Spotify playlists fully inspected via authorized ordered collection listings (all pages and counts matched, exact artist IDs); all five known Apple Music playlists fully inspected (144, 98, 103, 99 and 100 ordered songs), placements unchanged. Alternate Spotify release IDs matched by exact title, artist credits and duration; preview/artwork when available. CARLDE MAN Mix Top Notch #4 (was #6); personalized order may vary. No new playlist placements independently confirmed. Playlist order, not chart ranks.",
   "playlists": [
     {
       "n": "Fever",
@@ -26,7 +26,7 @@
       "s": "Apple Music",
       "by": "Apple Music",
       "url": "https://music.apple.com/jm/playlist/all-reggae/pl.70e5370006504b09bff1119a281119f0",
-      "date": "22 Dec 2026",
+      "date": "24 Dec 2026",
       "entries": [
         [
           "notch",
@@ -455,7 +455,7 @@
       "s": "Apple Music",
       "by": "Apple Music",
       "url": "https://music.apple.com/hr/playlist/breaking-reggae/pl.93db219da1b547b6add3123f999a90ed",
-      "date": "22 Dec 2026",
+      "date": "24 Dec 2026",
       "entries": [
         [
           "codeswitch",
@@ -638,7 +638,7 @@
       "s": "Apple Music",
       "by": "Apple Music",
       "url": "https://music.apple.com/mx/playlist/worldwide-riddim/pl.6b5b097ae9904504ab9229a39b9e0062?l=en-GB",
-      "date": "22 Dec 2026",
+      "date": "24 Dec 2026",
       "entries": [
         [
           "notch",
@@ -985,7 +985,7 @@
       "s": "Apple Music",
       "by": "Apple Music Reggae",
       "url": "https://music.apple.com/mw/playlist/run-tings/pl.e75fb4f0f6f649a89f7c28ef4cc0442f",
-      "date": "22 Dec 2026",
+      "date": "24 Dec 2026",
       "entries": [
         [
           "notch",
@@ -1002,7 +1002,7 @@
       "s": "Apple Music",
       "by": "Apple Music",
       "url": "https://music.apple.com/es/playlist/pressure-drop/pl.863b5b8f54b947e5beee578e171bb27d?l=en-GB",
-      "date": "22 Dec 2026",
+      "date": "24 Dec 2026",
       "entries": [
         [
           "notch",
