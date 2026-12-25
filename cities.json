@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-25T00:14:50Z",
-  "summary": "24 Dec 2026: all 106 official Apple Music City Top 25 playlists discovered and fully inspected (2,650 sequential ordered songs; Miami rechecked). Only exact match: Top Notch #10 Kingston, Jamaica (450 & Weekday), down one from previous #9. No other cities contained exact 450/Jamarii artist matches. All 106 fully verified; prior #9 retained as history.",
+  "checkedAt": "2026-12-25T07:19:49Z",
+  "summary": "25 Dec 2026: discovered and fully inspected all 106 official Apple Music City Top 25 playlists (2,650 sequential ranked songs, exact artist credits). Only match: Top Notch by 450 & Weekday #10 Kingston, Jamaica, unchanged. No matching 450 or Jamarii tracks in the other 105 cities. Preserved earlier chart history.",
   "cityCheck": {
     "checked": [
       "Accra",
@@ -111,7 +111,7 @@
       "Wuhan",
       "Zürich"
     ],
-    "date": "24 Dec 2026",
+    "date": "25 Dec 2026",
     "url": "https://music.apple.com/us/new/top-charts/city-charts"
   },
   "rows": [
@@ -173,11 +173,11 @@
       "s": "Apple Music",
       "l": "Kingston, Jamaica",
       "c": "City Top 25",
-      "date": "24 Dec 2026",
-      "d": -1,
+      "date": "25 Dec 2026",
+      "d": null,
       "url": "https://music.apple.com/us/playlist/top-25-kingston/pl.66938025d1cf488093eeaee2b93b888b",
       "h": false,
-      "notes": "Official Apple Music Kingston complete 25 ordered songs inspected 24 Dec 2026, approximately 19:05 EST: #10, exact artist ID 1458532764 and 450, Weekday credit; one position lower than previous verified #9 on 22 Dec.",
+      "notes": "Official ordered 25-song Apple Music playlist fully inspected 25 Dec 2026; Top Notch by 450 & Weekday #10, unchanged from preceding scan; no signed source movement.",
       "city": "Kingston"
     }
   ],
@@ -187,7 +187,7 @@
       "s": "Apple Music",
       "by": "Apple Music",
       "url": "https://music.apple.com/us/playlist/top-25-kingston/pl.66938025d1cf488093eeaee2b93b888b",
-      "date": "24 Dec 2026",
+      "date": "25 Dec 2026",
       "entries": [
         [
           "notch",
