@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-25T07:21:21Z",
-  "summary": "25 Dec 2026: all 26 known Spotify playlists fully inspected via authorized ordered listings (every page and count matched, exact artist IDs). New public Blurbabyy Mix: Top Notch #2 of 50 in current connector view (indexed #5); Spotify personalized order varies. Alternate Imperfections ID matched by exact artist/title, artwork and identical preview. Five Apple Music playlists fully inspected (144, 98, 103, 99, 100 songs); positions unchanged. This Is 450, This Is Jamarii and This Is Nhance order changed; Make It #30. Playlist order is not chart rank.",
+  "checkedAt": "2026-12-25T19:22:31Z",
+  "summary": "25 Dec 2026: all 27 known Spotify playlists and 5 known Apple Music playlists fully inspected, every ordered page and count matched. Nine alternate Spotify track IDs matched exact title, verified artist IDs, duration and unchanged prior placement. Apple order unchanged. New: Reggae Tastemaker Good Morning #23; Clauby, Gidiona Balentina, DANNY_SZN and Bigode da Mooca Mixes feature Jamarii’s Applause (DANNY_SZN also Imperfections). Blurbabyy and CARLDE MAN Mix order changed; personalized Spotify mix order may vary. No new Apple placement confirmed. Playlist order is not a chart rank.",
   "playlists": [
     {
       "n": "Fever",
@@ -1215,7 +1215,7 @@
       "entries": [
         [
           "notch",
-          4
+          5
         ]
       ],
       "date": "25 Dec 2026"
@@ -1229,7 +1229,81 @@
       "entries": [
         [
           "notch",
+          3
+        ]
+      ],
+      "date": "25 Dec 2026"
+    },
+    {
+      "n": "Reggae Tastemaker",
+      "by": "Reggae Tastemaker",
+      "s": "Spotify",
+      "url": "https://open.spotify.com/playlist/489iVmxEvjdnCWNG1QmA32",
+      "img": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebbf2482f75ce02f2b3cf692177",
+      "entries": [
+        [
+          "good",
+          23
+        ]
+      ],
+      "date": "25 Dec 2026"
+    },
+    {
+      "n": "Clauby Mix",
+      "by": "Spotify",
+      "s": "Spotify",
+      "url": "https://open.spotify.com/playlist/37i9dQZF1EIXhdYpJtHjly",
+      "img": "https://pickasso.spotifycdn.com/image/ab67c0de0000deef/dt/v1/img/artistmix/0rm3ZyPK7l9qrei30W0Xq6/en",
+      "entries": [
+        [
+          "applause",
           2
+        ]
+      ],
+      "date": "25 Dec 2026"
+    },
+    {
+      "n": "Gidiona Balentina Mix",
+      "by": "Spotify",
+      "s": "Spotify",
+      "url": "https://open.spotify.com/playlist/37i9dQZF1EIYNtkcxb6B3b",
+      "img": "https://pickasso.spotifycdn.com/image/ab67c0de0000deef/dt/v1/img/artistmix/4s7ajUeSLAAdsBbCWUAhRM/en",
+      "entries": [
+        [
+          "applause",
+          5
+        ]
+      ],
+      "date": "25 Dec 2026"
+    },
+    {
+      "n": "DANNY_SZN Mix",
+      "by": "Spotify",
+      "s": "Spotify",
+      "url": "https://open.spotify.com/playlist/37i9dQZF1EIW3cDOmrF9gm",
+      "img": "https://pickasso.spotifycdn.com/image/ab67c0de0000deef/dt/v1/img/artistmix/1v5aQTAcoruuRpF5OMmivI/en",
+      "entries": [
+        [
+          "applause",
+          7
+        ],
+        [
+          "imperfections",
+          41
+        ]
+      ],
+      "date": "25 Dec 2026"
+    },
+    {
+      "n": "Bigode da Mooca Mix",
+      "by": "Spotify",
+      "s": "Spotify",
+      "url": "https://open.spotify.com/playlist/37i9dQZF1EIWGRvyujNmI5",
+      "img": "https://pickasso.spotifycdn.com/image/ab67c0de0000deef/dt/v1/img/artistmix/7faMp41mAWbCP11RQQqVlL/en",
+      "entries": [
+        [
+          "applause",
+          4
         ]
       ],
       "date": "25 Dec 2026"
