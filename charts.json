@@ -1,8 +1,20 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-25T04:14:39Z",
-  "summary": "24 Dec: official Apple Reggae Top 200 US/JM/UK/CA songs: Top Notch #52/28/39/43; Wild n’ Rich #124/—/133/148. US videos Good Morning #116, No Days Off #142, Tonight #182; JM videos 200 none; JM overall #29. Kworb complete Songs both 22:35 EST; JM first-party preferred. Audiomack JM/US 200/199 unchanged. PopVortex US 100 none. Florida official radio #1, Observer 23 Dec corroborates; Reggae Vibes and Soundcharts JM #60 unchanged. Chartoo live security verification; indexed Apple 17:02, iTunes Reggae 16:06 and Modern Dancehall 06:10 stale; prior retained. Spotify/YouTube direct, Shazam, Deezer, Amazon, Billboard, iTunes videos and other unverified charts retained.",
+  "checkedAt": "2026-12-25T04:16:29Z",
+  "summary": "24 Dec: official Apple Reggae Top 200 US/JM/UK/CA: Top Notch #52/28/39/43; Wild n’ Rich #124/—/133/148. US videos Good Morning #116, No Days Off #142, Tonight #182; JM videos 200 none; JM overall #29. Shazam Global Reggae/Dancehall Top 50: Top Notch #48; US all 200 none; JM unavailable. Kworb Songs both 22:35 EST; JM first-party preferred. Audiomack JM/US 200/199 unchanged. PopVortex US 100 none. Florida official radio #1, Observer 23 Dec corroborates; Reggae Vibes and Soundcharts JM #60 unchanged. Chartoo live security verification; indexed Apple 17:02, iTunes Reggae 16:06 and Modern Dancehall 06:10 stale; prior retained. Spotify/YouTube direct, Deezer, Amazon, Billboard, iTunes videos and other unverified charts retained.",
   "rows": [
+    {
+      "t": "notch",
+      "r": 48,
+      "s": "Shazam",
+      "c": "Reggae/Dancehall Top 50",
+      "l": "Global",
+      "date": "24 Dec 2026",
+      "d": null,
+      "url": "https://www.shazam.com/charts/genre/world/reggae-dancehall",
+      "h": false,
+      "notes": "Official Global Shazam Reggae/Dancehall genre chart: all 50 sequential displayed ranks inspected 24 Dec 2026 around 23:15–23:16 EST; #48 Top Notch, exact 450 & Weekday credit. No upstream timestamp or signed movement verified; chart presence is not marked New."
+    },
     {
       "t": "notch",
       "r": 67,
