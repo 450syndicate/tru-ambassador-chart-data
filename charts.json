@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-25T19:23:01Z",
-  "summary": "25 Dec: official full Apple Top 200 US Reggae #53 Top Notch/#116 Wild n’ Rich; JM #26 and overall #27; UK #40/#141, CA #48/#152; US Reggae videos #103 Good Morning/#163 No Days Off. Live PopVortex US iTunes Reggae #39 Mood/#57 Top Notch. Kworb full songs 450 13:35 EST, Jamarii 14:05 EST: BVI #101 No Days Off/#105 Mirror Mirror. Reggae Vibes 25–31 Dec #4 Good Morning/#7 No Days Off; Shazam global #45. Florida station 20 rows, rank column inaccessible; #1 confirmed by 23 Dec Observer, prior retained. Chartoo security verification; index stale. Other national, genre/video charts, Spotify, Audiomack, YouTube, Shazam markets, Deezer, Amazon, Billboard, Soundcharts not fully reverified; prior rows/dates retained.",
+  "checkedAt": "2026-12-25T20:07:22Z",
+  "summary": "25 Dec: official full Apple Top 200 US Reggae #53 Top Notch/#116 Wild n’ Rich; JM Reggae #29, overall #31; UK #41/#141; CA #48/#152; US Reggae videos #103 Good Morning/#163 No Days Off. PopVortex US iTunes Reggae #39 Mood/#57 Top Notch. Kworb full Songs 450/Jamarii 14:50 EST, incl. BVI #101 No Days Off/#105 Mirror Mirror. Shazam global #45. Reggae Vibes 25–31 Dec #4 Good Morning/#7 No Days Off retained. Florida station rank column blank; prior rank retained. Chartoo live security verification; indexed US sales/genre/video snapshots stale/incomplete. Other national/genre/video, Spotify, Audiomack, YouTube beyond Kworb, Shazam markets, Deezer, Amazon, Billboard and Soundcharts not fully reverified; prior verified rows/dates retained.",
   "rows": [
     {
       "t": "notch",
@@ -100,18 +100,6 @@
       "notes": "Kworb rendered 2026-12-25 03:50 EST; complete Songs listing, all markets/services, albums excluded. NE shown in 24h comparison."
     },
     {
-      "t": "good",
-      "r": 1,
-      "s": "Radio",
-      "c": "Florida Reggae & Dancehall Radio Singles Top 20",
-      "l": "United States",
-      "date": "25 Dec 2026",
-      "d": null,
-      "url": "https://voiceofthecaribbean.com/",
-      "h": false,
-      "notes": "Voice of the Caribbean Florida chart: 20 rows with CSS counter rank labels inspected 25 Dec 2026, 04:03–04:11 EST; Good Morning by 450 Ft. Damian “Jr. Gong” Marley. 23 Dec Jamaica Observer explicitly confirms #1. No upstream chart timestamp or numeric movement."
-    },
-    {
       "t": "notch",
       "r": 48,
       "s": "Shazam",
@@ -122,114 +110,6 @@
       "url": "https://www.shazam.com/charts/genre/world/reggae-dancehall",
       "h": true,
       "notes": "Official Global Shazam Reggae/Dancehall chart, all 50 numbered ranks inspected 25 Dec 2026, 04:03–04:11 EST; exact credit 450 & Weekday. No upstream timestamp or verified movement."
-    },
-    {
-      "t": "notch",
-      "r": 13,
-      "s": "Audiomack",
-      "c": "Caribbean Top Songs",
-      "l": "United States",
-      "date": "25 Dec 2026",
-      "d": null,
-      "url": "https://audiomack.com/top/songs/dancehall",
-      "h": false,
-      "notes": "Official US Caribbean chart, 199 sequential entries, no Load More remaining, inspected 25 Dec 2026, 04:08–04:11 EST; exact credit 450 & Weekday. No upstream timestamp or signed movement."
-    },
-    {
-      "t": "days",
-      "r": 103,
-      "s": "Audiomack",
-      "c": "Caribbean Top Songs",
-      "l": "United States",
-      "date": "25 Dec 2026",
-      "d": null,
-      "url": "https://audiomack.com/top/songs/dancehall",
-      "h": false,
-      "notes": "Official US Caribbean chart, 199 sequential entries, no Load More remaining, inspected 25 Dec 2026, 04:08–04:11 EST; exact credit Jamarii, 450 & Weekday. No upstream timestamp or signed movement."
-    },
-    {
-      "t": "notokay",
-      "r": 147,
-      "s": "Audiomack",
-      "c": "Caribbean Top Songs",
-      "l": "United States",
-      "date": "25 Dec 2026",
-      "d": null,
-      "url": "https://audiomack.com/top/songs/dancehall",
-      "h": false,
-      "notes": "Official US Caribbean chart, 199 sequential entries, no Load More remaining, inspected 25 Dec 2026, 04:08–04:11 EST; exact credit 450 & Weekday. No upstream timestamp or signed movement."
-    },
-    {
-      "t": "good",
-      "r": 182,
-      "s": "Audiomack",
-      "c": "Caribbean Top Songs",
-      "l": "United States",
-      "date": "25 Dec 2026",
-      "d": null,
-      "url": "https://audiomack.com/top/songs/dancehall",
-      "h": false,
-      "notes": "Official US Caribbean chart, 199 sequential entries, no Load More remaining, inspected 25 Dec 2026, 04:08–04:11 EST; exact credit 450 & Damian ‘Jr. Gong’ Marley & Weekday. No upstream timestamp or signed movement."
-    },
-    {
-      "t": "mirror",
-      "r": 198,
-      "s": "Audiomack",
-      "c": "Caribbean Top Songs",
-      "l": "United States",
-      "date": "25 Dec 2026",
-      "d": null,
-      "url": "https://audiomack.com/top/songs/dancehall",
-      "h": false,
-      "notes": "Official US Caribbean chart, 199 sequential entries, no Load More remaining, inspected 25 Dec 2026, 04:08–04:11 EST; exact credit Jamarii & Shakespeare. No upstream timestamp or signed movement."
-    },
-    {
-      "t": "notch",
-      "r": 67,
-      "s": "Audiomack",
-      "c": "Caribbean Top Songs",
-      "l": "Jamaica",
-      "date": "25 Dec 2026",
-      "d": null,
-      "url": "https://audiomack.com/top/songs/dancehall",
-      "h": false,
-      "notes": "Official Jamaica Caribbean chart, 200 sequential entries, no Load More remaining, inspected 25 Dec 2026, 04:08–04:11 EST; exact credit 450 & Weekday. No upstream timestamp or signed movement."
-    },
-    {
-      "t": "days",
-      "r": 108,
-      "s": "Audiomack",
-      "c": "Caribbean Top Songs",
-      "l": "Jamaica",
-      "date": "25 Dec 2026",
-      "d": null,
-      "url": "https://audiomack.com/top/songs/dancehall",
-      "h": false,
-      "notes": "Official Jamaica Caribbean chart, 200 sequential entries, no Load More remaining, inspected 25 Dec 2026, 04:08–04:11 EST; exact credit Jamarii, 450 & Weekday. No upstream timestamp or signed movement."
-    },
-    {
-      "t": "mirror",
-      "r": 179,
-      "s": "Audiomack",
-      "c": "Caribbean Top Songs",
-      "l": "Jamaica",
-      "date": "25 Dec 2026",
-      "d": null,
-      "url": "https://audiomack.com/top/songs/dancehall",
-      "h": false,
-      "notes": "Official Jamaica Caribbean chart, 200 sequential entries, no Load More remaining, inspected 25 Dec 2026, 04:08–04:11 EST; exact credit Jamarii & Shakespeare. No upstream timestamp or signed movement."
-    },
-    {
-      "t": "notokay",
-      "r": 195,
-      "s": "Audiomack",
-      "c": "Caribbean Top Songs",
-      "l": "Jamaica",
-      "date": "25 Dec 2026",
-      "d": null,
-      "url": "https://audiomack.com/top/songs/dancehall",
-      "h": false,
-      "notes": "Official Jamaica Caribbean chart, 200 sequential entries, no Load More remaining, inspected 25 Dec 2026, 04:08–04:11 EST; exact credit 450 & Weekday. No upstream timestamp or signed movement."
     },
     {
       "t": "good",
@@ -412,42 +292,6 @@
       "notes": "Kworb rendered snapshot 2026-12-24 23:20 EST; complete Songs listing inspected, all markets/services, albums excluded. Signed 24-hour movement as displayed."
     },
     {
-      "t": "badgyalremix",
-      "r": 185,
-      "s": "Apple Music",
-      "c": "Reggae Top Music Videos",
-      "l": "South Africa",
-      "date": "22 Dec 2026",
-      "d": null,
-      "url": "https://music.apple.com/za/new/top-charts/music-videos/?genreId=24",
-      "h": false,
-      "notes": "Official South Africa Reggae Top 200 Videos, all 200 ordered ranks inspected 22 Dec 2026, 09:18 EST; exact 450 & NLE Choppa credit. No upstream timestamp or verified movement. Earlier Chartoo displayed snapshot 2026-12-22 05:02:41 differs; official preferred."
-    },
-    {
-      "t": "days",
-      "r": 153,
-      "s": "Apple Music",
-      "c": "Reggae Top Music Videos",
-      "l": "South Africa",
-      "date": "22 Dec 2026",
-      "d": null,
-      "url": "https://music.apple.com/za/new/top-charts/music-videos/?genreId=24",
-      "h": false,
-      "notes": "Official South Africa Reggae Top 200 Videos, all 200 ordered ranks inspected 22 Dec 2026, 09:18 EST; exact Jamarii, 450 & Weekday credit. No upstream timestamp or verified movement. Earlier Chartoo displayed snapshot 2026-12-22 05:02:41 differs; official preferred."
-    },
-    {
-      "t": "good",
-      "r": 151,
-      "s": "Apple Music",
-      "c": "Reggae Top Music Videos",
-      "l": "South Africa",
-      "date": "22 Dec 2026",
-      "d": null,
-      "url": "https://music.apple.com/za/new/top-charts/music-videos/?genreId=24",
-      "h": false,
-      "notes": "Official South Africa Reggae Top 200 Videos, all 200 ordered ranks inspected 22 Dec 2026, 09:18 EST; exact 450, Damian \"Jr. Gong\" Marley & Weekday credit. No upstream timestamp or verified movement. Earlier Chartoo displayed snapshot 2026-12-22 05:02:41 differs; official preferred."
-    },
-    {
       "t": "days",
       "r": 5,
       "s": "Reggae Vibes",
@@ -470,42 +314,6 @@
       "url": "https://www.reggae-vibes.com/charts/2026/12/jamaicas-reggae-chart-top-25-singles-dec-18-24-2026/",
       "h": true,
       "notes": "Nine weeks on the chart."
-    },
-    {
-      "t": "days",
-      "r": 34,
-      "s": "Radio",
-      "c": "Airplay",
-      "l": "French Guiana",
-      "date": "21 Dec 2026",
-      "d": null,
-      "url": "https://soundcharts.com/en/charts/airplay/french-guiana",
-      "h": false,
-      "notes": "Soundcharts week of 21 December 2026: 22 radio plays; source does not display rank movement."
-    },
-    {
-      "t": "good",
-      "r": 60,
-      "s": "Radio",
-      "c": "Airplay",
-      "l": "Jamaica",
-      "date": "21 Dec 2026",
-      "d": null,
-      "url": "https://www.soundcharts.com/es/charts/airplay/jamaica",
-      "h": false,
-      "notes": "Soundcharts week of 21 December 2026: 3 radio plays; source does not display rank movement."
-    },
-    {
-      "t": "notch",
-      "r": 11,
-      "s": "iTunes",
-      "c": "Modern Dancehall Top Songs",
-      "l": "United States",
-      "date": "21 Dec 2026",
-      "d": -5,
-      "url": "https://www.chartoo.com/itunes/topsongs/reggae/moderndancehall",
-      "h": false,
-      "notes": "Chartoo rendered snapshot 2026-12-21 19:04:33 (as displayed); complete displayed Top 100, signed -5. Paid downloads."
     },
     {
       "t": "notch",
@@ -4529,54 +4337,6 @@
     },
     {
       "t": "notch",
-      "r": 53,
-      "s": "Apple Music",
-      "c": "Reggae Top Songs",
-      "l": "United States",
-      "date": "25 Dec 2026",
-      "d": null,
-      "url": "https://music.apple.com/us/new/top-charts/songs/?genreId=24",
-      "h": false,
-      "notes": "Official United States Reggae Top Songs: all 200 numbered entries inspected 25 Dec 2026, approximately 14:07–14:11 EST; exact credit 450 & Weekday. No upstream timestamp or verified signed movement."
-    },
-    {
-      "t": "wild",
-      "r": 116,
-      "s": "Apple Music",
-      "c": "Reggae Top Songs",
-      "l": "United States",
-      "date": "25 Dec 2026",
-      "d": null,
-      "url": "https://music.apple.com/us/new/top-charts/songs/?genreId=24",
-      "h": false,
-      "notes": "Official United States Reggae Top Songs: all 200 numbered entries inspected 25 Dec 2026, approximately 14:07–14:11 EST; exact credit 450 & Weekday. No upstream timestamp or verified signed movement."
-    },
-    {
-      "t": "good",
-      "r": 103,
-      "s": "Apple Music",
-      "c": "Reggae Top Music Videos",
-      "l": "United States",
-      "date": "25 Dec 2026",
-      "d": null,
-      "url": "https://music.apple.com/us/new/top-charts/music-videos/?genreId=24",
-      "h": false,
-      "notes": "Official United States Reggae Top Music Videos: all 200 numbered entries inspected 25 Dec 2026, approximately 14:07–14:11 EST; exact credit 450, Damian \"Jr. Gong\" Marley & Weekday. No upstream timestamp or verified signed movement."
-    },
-    {
-      "t": "days",
-      "r": 163,
-      "s": "Apple Music",
-      "c": "Reggae Top Music Videos",
-      "l": "United States",
-      "date": "25 Dec 2026",
-      "d": null,
-      "url": "https://music.apple.com/us/new/top-charts/music-videos/?genreId=24",
-      "h": false,
-      "notes": "Official United States Reggae Top Music Videos: all 200 numbered entries inspected 25 Dec 2026, approximately 14:07–14:11 EST; exact credit Jamarii, 450 & Weekday. No upstream timestamp or verified signed movement."
-    },
-    {
-      "t": "notch",
       "r": 26,
       "s": "Apple Music",
       "c": "Reggae Top Songs",
@@ -4584,7 +4344,7 @@
       "date": "25 Dec 2026",
       "d": null,
       "url": "https://music.apple.com/jm/new/top-charts/songs/?genreId=24",
-      "h": false,
+      "h": true,
       "notes": "Official Jamaica Reggae Top Songs: all 200 numbered entries inspected 25 Dec 2026, approximately 14:07–14:11 EST; exact credit 450, Weekday. No upstream timestamp or verified signed movement."
     },
     {
@@ -4596,7 +4356,7 @@
       "date": "25 Dec 2026",
       "d": null,
       "url": "https://music.apple.com/jm/new/top-charts/songs/",
-      "h": false,
+      "h": true,
       "notes": "Official Jamaica Top Songs: all 200 numbered entries inspected 25 Dec 2026, approximately 14:07–14:11 EST; exact credit 450, Weekday. No upstream timestamp or verified signed movement."
     },
     {
@@ -4608,7 +4368,7 @@
       "date": "25 Dec 2026",
       "d": -1,
       "url": "https://kworb.net/itunes/artist/450.html",
-      "h": false,
+      "h": true,
       "notes": "Kworb rendered 2026-12-25 13:35 EST; complete Songs listing, all markets/services; albums excluded. Signed 24-hour movement displayed."
     },
     {
@@ -4620,7 +4380,7 @@
       "date": "25 Dec 2026",
       "d": 105,
       "url": "https://kworb.net/itunes/artist/450.html",
-      "h": false,
+      "h": true,
       "notes": "Kworb rendered 2026-12-25 13:35 EST; complete Songs listing, all markets/services; albums excluded. Signed 24-hour movement displayed."
     },
     {
@@ -4632,7 +4392,7 @@
       "date": "25 Dec 2026",
       "d": -10,
       "url": "https://kworb.net/itunes/artist/450.html",
-      "h": false,
+      "h": true,
       "notes": "Kworb rendered 2026-12-25 13:35 EST; complete Songs listing, all markets/services; albums excluded. Signed 24-hour movement displayed."
     },
     {
@@ -4644,7 +4404,7 @@
       "date": "25 Dec 2026",
       "d": -19,
       "url": "https://kworb.net/itunes/artist/450.html",
-      "h": false,
+      "h": true,
       "notes": "Kworb rendered 2026-12-25 13:35 EST; complete Songs listing, all markets/services; albums excluded. Signed 24-hour movement displayed."
     },
     {
@@ -4656,19 +4416,7 @@
       "date": "25 Dec 2026",
       "d": -46,
       "url": "https://kworb.net/itunes/artist/450.html",
-      "h": false,
-      "notes": "Kworb rendered 2026-12-25 13:35 EST; complete Songs listing, all markets/services; albums excluded. Signed 24-hour movement displayed."
-    },
-    {
-      "t": "notch",
-      "r": 135,
-      "s": "Apple Music",
-      "c": "Top Songs",
-      "l": "Antigua & Barbuda",
-      "date": "25 Dec 2026",
-      "d": 7,
-      "url": "https://kworb.net/itunes/artist/450.html",
-      "h": false,
+      "h": true,
       "notes": "Kworb rendered 2026-12-25 13:35 EST; complete Songs listing, all markets/services; albums excluded. Signed 24-hour movement displayed."
     },
     {
@@ -4680,7 +4428,7 @@
       "date": "25 Dec 2026",
       "d": -15,
       "url": "https://kworb.net/itunes/artist/450.html",
-      "h": false,
+      "h": true,
       "notes": "Kworb rendered 2026-12-25 13:35 EST; complete Songs listing, all markets/services; albums excluded. Signed 24-hour movement displayed."
     },
     {
@@ -4692,7 +4440,7 @@
       "date": "25 Dec 2026",
       "d": 25,
       "url": "https://kworb.net/itunes/artist/450.html",
-      "h": false,
+      "h": true,
       "notes": "Kworb rendered 2026-12-25 13:35 EST; complete Songs listing, all markets/services; albums excluded. Signed 24-hour movement displayed."
     },
     {
@@ -4704,19 +4452,7 @@
       "date": "25 Dec 2026",
       "d": -47,
       "url": "https://kworb.net/itunes/artist/450.html",
-      "h": false,
-      "notes": "Kworb rendered 2026-12-25 13:35 EST; complete Songs listing, all markets/services; albums excluded. Signed 24-hour movement displayed."
-    },
-    {
-      "t": "notch",
-      "r": 8,
-      "s": "iTunes",
-      "c": "Top Songs",
-      "l": "Cayman Islands",
-      "date": "25 Dec 2026",
-      "d": -4,
-      "url": "https://kworb.net/itunes/artist/450.html",
-      "h": false,
+      "h": true,
       "notes": "Kworb rendered 2026-12-25 13:35 EST; complete Songs listing, all markets/services; albums excluded. Signed 24-hour movement displayed."
     },
     {
@@ -4728,56 +4464,8 @@
       "date": "25 Dec 2026",
       "d": -10,
       "url": "https://kworb.net/itunes/artist/450.html",
-      "h": false,
+      "h": true,
       "notes": "Kworb rendered 2026-12-25 13:35 EST; complete Songs listing, all markets/services; albums excluded. Signed 24-hour movement displayed."
-    },
-    {
-      "t": "notch",
-      "r": 44,
-      "s": "iTunes",
-      "c": "Top Songs",
-      "l": "Bahamas",
-      "date": "25 Dec 2026",
-      "d": -15,
-      "url": "https://kworb.net/itunes/artist/450.html",
-      "h": false,
-      "notes": "Kworb rendered 2026-12-25 13:35 EST; complete Songs listing, all markets/services; albums excluded. Signed 24-hour movement displayed."
-    },
-    {
-      "t": "notch",
-      "r": 88,
-      "s": "iTunes",
-      "c": "Top Songs",
-      "l": "Bermuda",
-      "date": "25 Dec 2026",
-      "d": -11,
-      "url": "https://kworb.net/itunes/artist/450.html",
-      "h": false,
-      "notes": "Kworb rendered 2026-12-25 13:35 EST; complete Songs listing, all markets/services; albums excluded. Signed 24-hour movement displayed."
-    },
-    {
-      "t": "good",
-      "r": 13,
-      "s": "YouTube",
-      "c": "Top Songs",
-      "l": "Belize",
-      "date": "25 Dec 2026",
-      "d": "New",
-      "url": "https://kworb.net/itunes/artist/450.html",
-      "h": false,
-      "notes": "Kworb rendered 2026-12-25 13:35 EST; complete Songs listing, all markets/services; albums excluded. NE displayed in 24h comparison."
-    },
-    {
-      "t": "good",
-      "r": 16,
-      "s": "YouTube",
-      "c": "Top Songs",
-      "l": "Guyana",
-      "date": "25 Dec 2026",
-      "d": "New",
-      "url": "https://kworb.net/itunes/artist/450.html",
-      "h": false,
-      "notes": "Kworb rendered 2026-12-25 13:35 EST; complete Songs listing, all markets/services; albums excluded. NE displayed in 24h comparison."
     },
     {
       "t": "good",
@@ -4788,7 +4476,7 @@
       "date": "25 Dec 2026",
       "d": -22,
       "url": "https://kworb.net/itunes/artist/450.html",
-      "h": false,
+      "h": true,
       "notes": "Kworb rendered 2026-12-25 13:35 EST; complete Songs listing, all markets/services; albums excluded. Signed 24-hour movement displayed."
     },
     {
@@ -4800,7 +4488,7 @@
       "date": "25 Dec 2026",
       "d": "New",
       "url": "https://kworb.net/itunes/artist/450.html",
-      "h": false,
+      "h": true,
       "notes": "Kworb rendered 2026-12-25 13:35 EST; complete Songs listing, all markets/services; albums excluded. NE displayed in 24h comparison."
     },
     {
@@ -4812,7 +4500,7 @@
       "date": "25 Dec 2026",
       "d": 95,
       "url": "https://kworb.net/itunes/artist/450.html",
-      "h": false,
+      "h": true,
       "notes": "Kworb rendered 2026-12-25 13:35 EST; complete Songs listing, all markets/services; albums excluded. Signed 24-hour movement displayed."
     },
     {
@@ -4824,68 +4512,212 @@
       "date": "25 Dec 2026",
       "d": "New",
       "url": "https://kworb.net/itunes/artist/450.html",
-      "h": false,
+      "h": true,
       "notes": "Kworb rendered 2026-12-25 13:35 EST; complete Songs listing, all markets/services; albums excluded. NE displayed in 24h comparison."
     },
     {
-      "t": "badgyal",
-      "r": 21,
-      "s": "iTunes",
-      "c": "Top Songs",
-      "l": "Bahamas",
-      "date": "25 Dec 2026",
-      "d": -14,
-      "url": "https://kworb.net/itunes/artist/450.html",
-      "h": false,
-      "notes": "Kworb rendered 2026-12-25 13:35 EST; complete Songs listing, all markets/services; albums excluded. Signed 24-hour movement displayed."
-    },
-    {
-      "t": "days",
-      "r": 101,
+      "t": "notch",
+      "r": 40,
       "s": "Apple Music",
-      "c": "Top Songs",
-      "l": "British Virgin Islands",
-      "date": "25 Dec 2026",
-      "d": 96,
-      "url": "https://kworb.net/itunes/artist/jamarii.html",
-      "h": false,
-      "notes": "Kworb rendered 2026-12-25 14:05 EST; complete Songs listing, all markets/services; albums excluded. Signed 24-hour movement displayed."
-    },
-    {
-      "t": "mirror",
-      "r": 105,
-      "s": "Apple Music",
-      "c": "Top Songs",
-      "l": "British Virgin Islands",
-      "date": "25 Dec 2026",
-      "d": 4,
-      "url": "https://kworb.net/itunes/artist/jamarii.html",
-      "h": false,
-      "notes": "Kworb rendered 2026-12-25 14:05 EST; complete Songs listing, all markets/services; albums excluded. Signed 24-hour movement displayed."
-    },
-    {
-      "t": "mood",
-      "r": 39,
-      "s": "iTunes",
       "c": "Reggae Top Songs",
+      "l": "United Kingdom",
+      "date": "25 Dec 2026",
+      "d": null,
+      "url": "https://music.apple.com/gb/new/top-charts/songs/?genreId=24",
+      "h": true,
+      "notes": "Official UK Reggae Top 200; all 200 numbered rows inspected 25 Dec 2026 approximately 14:20–14:21 EST; exact 450 & Weekday credit; no upstream timestamp or signed movement."
+    },
+    {
+      "t": "good",
+      "r": 1,
+      "s": "Radio",
+      "c": "Florida Reggae & Dancehall Radio Singles Top 20",
       "l": "United States",
       "date": "25 Dec 2026",
       "d": null,
-      "url": "https://www.popvortex.com/music/charts/top-reggae-songs.php",
+      "url": "https://voiceofthecaribbean.com/",
       "h": false,
-      "notes": "Rendered US iTunes Reggae paid-download Top 100, exact 450 & Weekday song and numbered rank observed 25 Dec 2026 around 14:10 EST. Source update-time field blank; no verified movement; search cache differs, live view preferred."
+      "notes": "Voice of the Caribbean Florida chart: 20 rows with CSS counter rank labels inspected 25 Dec 2026, 04:03–04:11 EST; Good Morning by 450 Ft. Damian “Jr. Gong” Marley. 23 Dec Jamaica Observer explicitly confirms #1. No upstream chart timestamp or numeric movement."
     },
     {
       "t": "notch",
-      "r": 57,
-      "s": "iTunes",
-      "c": "Reggae Top Songs",
+      "r": 13,
+      "s": "Audiomack",
+      "c": "Caribbean Top Songs",
       "l": "United States",
       "date": "25 Dec 2026",
       "d": null,
-      "url": "https://www.popvortex.com/music/charts/top-reggae-songs.php",
+      "url": "https://audiomack.com/top/songs/dancehall",
       "h": false,
-      "notes": "Rendered US iTunes Reggae paid-download Top 100, exact 450 & Weekday song and numbered rank observed 25 Dec 2026 around 14:10 EST. Source update-time field blank; no verified movement; search cache differs, live view preferred."
+      "notes": "Official US Caribbean chart, 199 sequential entries, no Load More remaining, inspected 25 Dec 2026, 04:08–04:11 EST; exact credit 450 & Weekday. No upstream timestamp or signed movement."
+    },
+    {
+      "t": "days",
+      "r": 103,
+      "s": "Audiomack",
+      "c": "Caribbean Top Songs",
+      "l": "United States",
+      "date": "25 Dec 2026",
+      "d": null,
+      "url": "https://audiomack.com/top/songs/dancehall",
+      "h": false,
+      "notes": "Official US Caribbean chart, 199 sequential entries, no Load More remaining, inspected 25 Dec 2026, 04:08–04:11 EST; exact credit Jamarii, 450 & Weekday. No upstream timestamp or signed movement."
+    },
+    {
+      "t": "notokay",
+      "r": 147,
+      "s": "Audiomack",
+      "c": "Caribbean Top Songs",
+      "l": "United States",
+      "date": "25 Dec 2026",
+      "d": null,
+      "url": "https://audiomack.com/top/songs/dancehall",
+      "h": false,
+      "notes": "Official US Caribbean chart, 199 sequential entries, no Load More remaining, inspected 25 Dec 2026, 04:08–04:11 EST; exact credit 450 & Weekday. No upstream timestamp or signed movement."
+    },
+    {
+      "t": "good",
+      "r": 182,
+      "s": "Audiomack",
+      "c": "Caribbean Top Songs",
+      "l": "United States",
+      "date": "25 Dec 2026",
+      "d": null,
+      "url": "https://audiomack.com/top/songs/dancehall",
+      "h": false,
+      "notes": "Official US Caribbean chart, 199 sequential entries, no Load More remaining, inspected 25 Dec 2026, 04:08–04:11 EST; exact credit 450 & Damian ‘Jr. Gong’ Marley & Weekday. No upstream timestamp or signed movement."
+    },
+    {
+      "t": "mirror",
+      "r": 198,
+      "s": "Audiomack",
+      "c": "Caribbean Top Songs",
+      "l": "United States",
+      "date": "25 Dec 2026",
+      "d": null,
+      "url": "https://audiomack.com/top/songs/dancehall",
+      "h": false,
+      "notes": "Official US Caribbean chart, 199 sequential entries, no Load More remaining, inspected 25 Dec 2026, 04:08–04:11 EST; exact credit Jamarii & Shakespeare. No upstream timestamp or signed movement."
+    },
+    {
+      "t": "notch",
+      "r": 67,
+      "s": "Audiomack",
+      "c": "Caribbean Top Songs",
+      "l": "Jamaica",
+      "date": "25 Dec 2026",
+      "d": null,
+      "url": "https://audiomack.com/top/songs/dancehall",
+      "h": false,
+      "notes": "Official Jamaica Caribbean chart, 200 sequential entries, no Load More remaining, inspected 25 Dec 2026, 04:08–04:11 EST; exact credit 450 & Weekday. No upstream timestamp or signed movement."
+    },
+    {
+      "t": "days",
+      "r": 108,
+      "s": "Audiomack",
+      "c": "Caribbean Top Songs",
+      "l": "Jamaica",
+      "date": "25 Dec 2026",
+      "d": null,
+      "url": "https://audiomack.com/top/songs/dancehall",
+      "h": false,
+      "notes": "Official Jamaica Caribbean chart, 200 sequential entries, no Load More remaining, inspected 25 Dec 2026, 04:08–04:11 EST; exact credit Jamarii, 450 & Weekday. No upstream timestamp or signed movement."
+    },
+    {
+      "t": "mirror",
+      "r": 179,
+      "s": "Audiomack",
+      "c": "Caribbean Top Songs",
+      "l": "Jamaica",
+      "date": "25 Dec 2026",
+      "d": null,
+      "url": "https://audiomack.com/top/songs/dancehall",
+      "h": false,
+      "notes": "Official Jamaica Caribbean chart, 200 sequential entries, no Load More remaining, inspected 25 Dec 2026, 04:08–04:11 EST; exact credit Jamarii & Shakespeare. No upstream timestamp or signed movement."
+    },
+    {
+      "t": "notokay",
+      "r": 195,
+      "s": "Audiomack",
+      "c": "Caribbean Top Songs",
+      "l": "Jamaica",
+      "date": "25 Dec 2026",
+      "d": null,
+      "url": "https://audiomack.com/top/songs/dancehall",
+      "h": false,
+      "notes": "Official Jamaica Caribbean chart, 200 sequential entries, no Load More remaining, inspected 25 Dec 2026, 04:08–04:11 EST; exact credit 450 & Weekday. No upstream timestamp or signed movement."
+    },
+    {
+      "t": "badgyalremix",
+      "r": 185,
+      "s": "Apple Music",
+      "c": "Reggae Top Music Videos",
+      "l": "South Africa",
+      "date": "22 Dec 2026",
+      "d": null,
+      "url": "https://music.apple.com/za/new/top-charts/music-videos/?genreId=24",
+      "h": false,
+      "notes": "Official South Africa Reggae Top 200 Videos, all 200 ordered ranks inspected 22 Dec 2026, 09:18 EST; exact 450 & NLE Choppa credit. No upstream timestamp or verified movement. Earlier Chartoo displayed snapshot 2026-12-22 05:02:41 differs; official preferred."
+    },
+    {
+      "t": "days",
+      "r": 153,
+      "s": "Apple Music",
+      "c": "Reggae Top Music Videos",
+      "l": "South Africa",
+      "date": "22 Dec 2026",
+      "d": null,
+      "url": "https://music.apple.com/za/new/top-charts/music-videos/?genreId=24",
+      "h": false,
+      "notes": "Official South Africa Reggae Top 200 Videos, all 200 ordered ranks inspected 22 Dec 2026, 09:18 EST; exact Jamarii, 450 & Weekday credit. No upstream timestamp or verified movement. Earlier Chartoo displayed snapshot 2026-12-22 05:02:41 differs; official preferred."
+    },
+    {
+      "t": "good",
+      "r": 151,
+      "s": "Apple Music",
+      "c": "Reggae Top Music Videos",
+      "l": "South Africa",
+      "date": "22 Dec 2026",
+      "d": null,
+      "url": "https://music.apple.com/za/new/top-charts/music-videos/?genreId=24",
+      "h": false,
+      "notes": "Official South Africa Reggae Top 200 Videos, all 200 ordered ranks inspected 22 Dec 2026, 09:18 EST; exact 450, Damian \"Jr. Gong\" Marley & Weekday credit. No upstream timestamp or verified movement. Earlier Chartoo displayed snapshot 2026-12-22 05:02:41 differs; official preferred."
+    },
+    {
+      "t": "days",
+      "r": 34,
+      "s": "Radio",
+      "c": "Airplay",
+      "l": "French Guiana",
+      "date": "21 Dec 2026",
+      "d": null,
+      "url": "https://soundcharts.com/en/charts/airplay/french-guiana",
+      "h": false,
+      "notes": "Soundcharts week of 21 December 2026: 22 radio plays; source does not display rank movement."
+    },
+    {
+      "t": "good",
+      "r": 60,
+      "s": "Radio",
+      "c": "Airplay",
+      "l": "Jamaica",
+      "date": "21 Dec 2026",
+      "d": null,
+      "url": "https://www.soundcharts.com/es/charts/airplay/jamaica",
+      "h": false,
+      "notes": "Soundcharts week of 21 December 2026: 3 radio plays; source does not display rank movement."
+    },
+    {
+      "t": "notch",
+      "r": 11,
+      "s": "iTunes",
+      "c": "Modern Dancehall Top Songs",
+      "l": "United States",
+      "date": "21 Dec 2026",
+      "d": -5,
+      "url": "https://www.chartoo.com/itunes/topsongs/reggae/moderndancehall",
+      "h": false,
+      "notes": "Chartoo rendered snapshot 2026-12-21 19:04:33 (as displayed); complete displayed Top 100, signed -5. Paid downloads."
     },
     {
       "t": "days",
@@ -4913,7 +4745,55 @@
     },
     {
       "t": "notch",
-      "r": 40,
+      "r": 53,
+      "s": "Apple Music",
+      "c": "Reggae Top Songs",
+      "l": "United States",
+      "date": "25 Dec 2026",
+      "d": null,
+      "url": "https://music.apple.com/us/new/top-charts/songs/?genreId=24",
+      "h": false,
+      "notes": "Official United States Reggae Top Songs: all 200 numbered entries inspected 25 Dec 2026, approximately 15:00–15:01 EST; exact credit 450 & Weekday. No upstream timestamp or independently verified signed movement."
+    },
+    {
+      "t": "wild",
+      "r": 116,
+      "s": "Apple Music",
+      "c": "Reggae Top Songs",
+      "l": "United States",
+      "date": "25 Dec 2026",
+      "d": null,
+      "url": "https://music.apple.com/us/new/top-charts/songs/?genreId=24",
+      "h": false,
+      "notes": "Official United States Reggae Top Songs: all 200 numbered entries inspected 25 Dec 2026, approximately 15:00–15:01 EST; exact credit 450 & Weekday. No upstream timestamp or independently verified signed movement."
+    },
+    {
+      "t": "notch",
+      "r": 29,
+      "s": "Apple Music",
+      "c": "Reggae Top Songs",
+      "l": "Jamaica",
+      "date": "25 Dec 2026",
+      "d": null,
+      "url": "https://music.apple.com/jm/new/top-charts/songs/?genreId=24",
+      "h": false,
+      "notes": "Official Jamaica Reggae Top Songs: all 200 numbered entries inspected 25 Dec 2026, approximately 15:02–15:03 EST; exact credit 450, Weekday. No upstream timestamp or independently verified signed movement."
+    },
+    {
+      "t": "notch",
+      "r": 31,
+      "s": "Apple Music",
+      "c": "Top Songs",
+      "l": "Jamaica",
+      "date": "25 Dec 2026",
+      "d": null,
+      "url": "https://music.apple.com/jm/new/top-charts/songs/",
+      "h": false,
+      "notes": "Official Jamaica Top Songs: all 200 numbered entries inspected 25 Dec 2026, approximately 15:03 EST; exact credit 450, Weekday. No upstream timestamp or independently verified signed movement."
+    },
+    {
+      "t": "notch",
+      "r": 41,
       "s": "Apple Music",
       "c": "Reggae Top Songs",
       "l": "United Kingdom",
@@ -4921,7 +4801,7 @@
       "d": null,
       "url": "https://music.apple.com/gb/new/top-charts/songs/?genreId=24",
       "h": false,
-      "notes": "Official UK Reggae Top 200; all 200 numbered rows inspected 25 Dec 2026 approximately 14:20–14:21 EST; exact 450 & Weekday credit; no upstream timestamp or signed movement."
+      "notes": "Official United Kingdom Reggae Top Songs: all 200 numbered entries inspected 25 Dec 2026, approximately 15:03–15:04 EST; exact credit 450, Weekday. No upstream timestamp or independently verified signed movement."
     },
     {
       "t": "wild",
@@ -4933,7 +4813,7 @@
       "d": null,
       "url": "https://music.apple.com/gb/new/top-charts/songs/?genreId=24",
       "h": false,
-      "notes": "Official UK Reggae Top 200; all 200 numbered rows inspected 25 Dec 2026 approximately 14:20–14:21 EST; exact 450 & Weekday credit; no upstream timestamp or signed movement."
+      "notes": "Official United Kingdom Reggae Top Songs: all 200 numbered entries inspected 25 Dec 2026, approximately 15:03–15:04 EST; exact credit 450 & Weekday. No upstream timestamp or independently verified signed movement."
     },
     {
       "t": "notch",
@@ -4945,7 +4825,7 @@
       "d": null,
       "url": "https://music.apple.com/ca/new/top-charts/songs/?genreId=24",
       "h": false,
-      "notes": "Official Canada Reggae Top 200; all 200 numbered rows inspected 25 Dec 2026 approximately 14:20–14:21 EST; exact 450 & Weekday credit; no upstream timestamp or signed movement."
+      "notes": "Official Canada Reggae Top Songs: all 200 numbered entries inspected 25 Dec 2026, approximately 15:04–15:05 EST; exact credit 450, Weekday. No upstream timestamp or independently verified signed movement."
     },
     {
       "t": "wild",
@@ -4957,7 +4837,403 @@
       "d": null,
       "url": "https://music.apple.com/ca/new/top-charts/songs/?genreId=24",
       "h": false,
-      "notes": "Official Canada Reggae Top 200; all 200 numbered rows inspected 25 Dec 2026 approximately 14:20–14:21 EST; exact 450 & Weekday credit; no upstream timestamp or signed movement."
+      "notes": "Official Canada Reggae Top Songs: all 200 numbered entries inspected 25 Dec 2026, approximately 15:04–15:05 EST; exact credit 450 & Weekday. No upstream timestamp or independently verified signed movement."
+    },
+    {
+      "t": "good",
+      "r": 103,
+      "s": "Apple Music",
+      "c": "Reggae Top Music Videos",
+      "l": "United States",
+      "date": "25 Dec 2026",
+      "d": null,
+      "url": "https://music.apple.com/us/new/top-charts/music-videos/?genreId=24",
+      "h": false,
+      "notes": "Official United States Reggae Top Music Videos: all 200 numbered entries inspected 25 Dec 2026, approximately 15:05–15:06 EST; exact credit 450, Damian \"Jr. Gong\" Marley & Weekday. No upstream timestamp or independently verified signed movement."
+    },
+    {
+      "t": "days",
+      "r": 163,
+      "s": "Apple Music",
+      "c": "Reggae Top Music Videos",
+      "l": "United States",
+      "date": "25 Dec 2026",
+      "d": null,
+      "url": "https://music.apple.com/us/new/top-charts/music-videos/?genreId=24",
+      "h": false,
+      "notes": "Official United States Reggae Top Music Videos: all 200 numbered entries inspected 25 Dec 2026, approximately 15:05–15:06 EST; exact credit Jamarii, 450 & Weekday. No upstream timestamp or independently verified signed movement."
+    },
+    {
+      "t": "mood",
+      "r": 39,
+      "s": "iTunes",
+      "c": "Reggae Top Songs",
+      "l": "United States",
+      "date": "25 Dec 2026",
+      "d": null,
+      "url": "https://www.popvortex.com/music/charts/top-reggae-songs.php",
+      "h": false,
+      "notes": "Rendered US iTunes Reggae paid-download Top 100, all 100 ordered ranks inspected 25 Dec 2026 approximately 15:02 EST; exact 450 & Weekday credit. Source update-time field blank, no verified signed movement."
+    },
+    {
+      "t": "notch",
+      "r": 57,
+      "s": "iTunes",
+      "c": "Reggae Top Songs",
+      "l": "United States",
+      "date": "25 Dec 2026",
+      "d": null,
+      "url": "https://www.popvortex.com/music/charts/top-reggae-songs.php",
+      "h": false,
+      "notes": "Rendered US iTunes Reggae paid-download Top 100, all 100 ordered ranks inspected 25 Dec 2026 approximately 15:02 EST; exact 450 & Weekday credit. Source update-time field blank, no verified signed movement."
+    },
+    {
+      "t": "notch",
+      "r": 27,
+      "s": "Apple Music",
+      "c": "Top Songs",
+      "l": "Turks & Caicos",
+      "date": "25 Dec 2026",
+      "d": -17,
+      "url": "https://kworb.net/itunes/artist/450.html",
+      "h": false,
+      "notes": "Kworb rendered 2026-12-25 14:50 EST; complete artist Songs listing, all markets/services; albums excluded. Signed 24-hour movement displayed."
+    },
+    {
+      "t": "notch",
+      "r": 37,
+      "s": "Apple Music",
+      "c": "Top Songs",
+      "l": "Guyana",
+      "date": "25 Dec 2026",
+      "d": 9,
+      "url": "https://kworb.net/itunes/artist/450.html",
+      "h": false,
+      "notes": "Kworb rendered 2026-12-25 14:50 EST; complete artist Songs listing, all markets/services; albums excluded. Signed 24-hour movement displayed."
+    },
+    {
+      "t": "notch",
+      "r": 40,
+      "s": "Apple Music",
+      "c": "Top Songs",
+      "l": "Cayman Islands",
+      "date": "25 Dec 2026",
+      "d": -4,
+      "url": "https://kworb.net/itunes/artist/450.html",
+      "h": false,
+      "notes": "Kworb rendered 2026-12-25 14:50 EST; complete artist Songs listing, all markets/services; albums excluded. Signed 24-hour movement displayed."
+    },
+    {
+      "t": "notch",
+      "r": 41,
+      "s": "Apple Music",
+      "c": "Top Songs",
+      "l": "Bermuda",
+      "date": "25 Dec 2026",
+      "d": -6,
+      "url": "https://kworb.net/itunes/artist/450.html",
+      "h": false,
+      "notes": "Kworb rendered 2026-12-25 14:50 EST; complete artist Songs listing, all markets/services; albums excluded. Signed 24-hour movement displayed."
+    },
+    {
+      "t": "notch",
+      "r": 119,
+      "s": "Apple Music",
+      "c": "Top Songs",
+      "l": "St. Vincent and The Grenadines",
+      "date": "25 Dec 2026",
+      "d": "New",
+      "url": "https://kworb.net/itunes/artist/450.html",
+      "h": false,
+      "notes": "Kworb rendered 2026-12-25 14:50 EST; complete artist Songs listing, all markets/services; albums excluded. NE displayed in 24-hour comparison (not necessarily all-time debut)."
+    },
+    {
+      "t": "notch",
+      "r": 135,
+      "s": "Apple Music",
+      "c": "Top Songs",
+      "l": "Antigua & Barbuda",
+      "date": "25 Dec 2026",
+      "d": 0,
+      "url": "https://kworb.net/itunes/artist/450.html",
+      "h": false,
+      "notes": "Kworb rendered 2026-12-25 14:50 EST; complete artist Songs listing, all markets/services; albums excluded. Signed 24-hour movement displayed."
+    },
+    {
+      "t": "notch",
+      "r": 139,
+      "s": "Apple Music",
+      "c": "Top Songs",
+      "l": "Grenada",
+      "date": "25 Dec 2026",
+      "d": 9,
+      "url": "https://kworb.net/itunes/artist/450.html",
+      "h": false,
+      "notes": "Kworb rendered 2026-12-25 14:50 EST; complete artist Songs listing, all markets/services; albums excluded. Signed 24-hour movement displayed."
+    },
+    {
+      "t": "notch",
+      "r": 178,
+      "s": "Apple Music",
+      "c": "Top Songs",
+      "l": "Trinidad & Tobago",
+      "date": "25 Dec 2026",
+      "d": -23,
+      "url": "https://kworb.net/itunes/artist/450.html",
+      "h": false,
+      "notes": "Kworb rendered 2026-12-25 14:50 EST; complete artist Songs listing, all markets/services; albums excluded. Signed 24-hour movement displayed."
+    },
+    {
+      "t": "notch",
+      "r": 193,
+      "s": "Apple Music",
+      "c": "Top Songs",
+      "l": "Bahamas",
+      "date": "25 Dec 2026",
+      "d": -20,
+      "url": "https://kworb.net/itunes/artist/450.html",
+      "h": false,
+      "notes": "Kworb rendered 2026-12-25 14:50 EST; complete artist Songs listing, all markets/services; albums excluded. Signed 24-hour movement displayed."
+    },
+    {
+      "t": "notch",
+      "r": 8,
+      "s": "iTunes",
+      "c": "Top Songs",
+      "l": "Cayman Islands",
+      "date": "25 Dec 2026",
+      "d": -4,
+      "url": "https://kworb.net/itunes/artist/450.html",
+      "h": false,
+      "notes": "Kworb rendered 2026-12-25 14:50 EST; complete artist Songs listing, all markets/services; albums excluded. Signed 24-hour movement displayed."
+    },
+    {
+      "t": "notch",
+      "r": 27,
+      "s": "iTunes",
+      "c": "Top Songs",
+      "l": "Grenada",
+      "date": "25 Dec 2026",
+      "d": -8,
+      "url": "https://kworb.net/itunes/artist/450.html",
+      "h": false,
+      "notes": "Kworb rendered 2026-12-25 14:50 EST; complete artist Songs listing, all markets/services; albums excluded. Signed 24-hour movement displayed."
+    },
+    {
+      "t": "notch",
+      "r": 44,
+      "s": "iTunes",
+      "c": "Top Songs",
+      "l": "Bahamas",
+      "date": "25 Dec 2026",
+      "d": -14,
+      "url": "https://kworb.net/itunes/artist/450.html",
+      "h": false,
+      "notes": "Kworb rendered 2026-12-25 14:50 EST; complete artist Songs listing, all markets/services; albums excluded. Signed 24-hour movement displayed."
+    },
+    {
+      "t": "notch",
+      "r": 88,
+      "s": "iTunes",
+      "c": "Top Songs",
+      "l": "Bermuda",
+      "date": "25 Dec 2026",
+      "d": -3,
+      "url": "https://kworb.net/itunes/artist/450.html",
+      "h": false,
+      "notes": "Kworb rendered 2026-12-25 14:50 EST; complete artist Songs listing, all markets/services; albums excluded. Signed 24-hour movement displayed."
+    },
+    {
+      "t": "good",
+      "r": 13,
+      "s": "YouTube",
+      "c": "Top Songs",
+      "l": "Belize",
+      "date": "25 Dec 2026",
+      "d": "New",
+      "url": "https://kworb.net/itunes/artist/450.html",
+      "h": false,
+      "notes": "Kworb rendered 2026-12-25 14:50 EST; complete artist Songs listing, all markets/services; albums excluded. NE displayed in 24-hour comparison (not necessarily all-time debut)."
+    },
+    {
+      "t": "good",
+      "r": 16,
+      "s": "YouTube",
+      "c": "Top Songs",
+      "l": "Guyana",
+      "date": "25 Dec 2026",
+      "d": "New",
+      "url": "https://kworb.net/itunes/artist/450.html",
+      "h": false,
+      "notes": "Kworb rendered 2026-12-25 14:50 EST; complete artist Songs listing, all markets/services; albums excluded. NE displayed in 24-hour comparison (not necessarily all-time debut)."
+    },
+    {
+      "t": "good",
+      "r": 48,
+      "s": "iTunes",
+      "c": "Top Songs",
+      "l": "Trinidad & Tobago",
+      "date": "25 Dec 2026",
+      "d": -24,
+      "url": "https://kworb.net/itunes/artist/450.html",
+      "h": false,
+      "notes": "Kworb rendered 2026-12-25 14:50 EST; complete artist Songs listing, all markets/services; albums excluded. Signed 24-hour movement displayed."
+    },
+    {
+      "t": "journey",
+      "r": 58,
+      "s": "Apple Music",
+      "c": "Top Songs",
+      "l": "Dominica",
+      "date": "25 Dec 2026",
+      "d": 30,
+      "url": "https://kworb.net/itunes/artist/450.html",
+      "h": false,
+      "notes": "Kworb rendered 2026-12-25 14:50 EST; complete artist Songs listing, all markets/services; albums excluded. Signed 24-hour movement displayed."
+    },
+    {
+      "t": "journey",
+      "r": 185,
+      "s": "Apple Music",
+      "c": "Top Songs",
+      "l": "Anguilla",
+      "date": "25 Dec 2026",
+      "d": 5,
+      "url": "https://kworb.net/itunes/artist/450.html",
+      "h": false,
+      "notes": "Kworb rendered 2026-12-25 14:50 EST; complete artist Songs listing, all markets/services; albums excluded. Signed 24-hour movement displayed."
+    },
+    {
+      "t": "livenlearn",
+      "r": 50,
+      "s": "Apple Music",
+      "c": "Top Songs",
+      "l": "British Virgin Islands",
+      "date": "25 Dec 2026",
+      "d": "New",
+      "url": "https://kworb.net/itunes/artist/450.html",
+      "h": false,
+      "notes": "Kworb rendered 2026-12-25 14:50 EST; complete artist Songs listing, all markets/services; albums excluded. NE displayed in 24-hour comparison (not necessarily all-time debut)."
+    },
+    {
+      "t": "badgyal",
+      "r": 21,
+      "s": "iTunes",
+      "c": "Top Songs",
+      "l": "Bahamas",
+      "date": "25 Dec 2026",
+      "d": -13,
+      "url": "https://kworb.net/itunes/artist/450.html",
+      "h": false,
+      "notes": "Kworb rendered 2026-12-25 14:50 EST; complete artist Songs listing, all markets/services; albums excluded. Signed 24-hour movement displayed."
+    },
+    {
+      "t": "days",
+      "r": 101,
+      "s": "Apple Music",
+      "c": "Top Songs",
+      "l": "British Virgin Islands",
+      "date": "25 Dec 2026",
+      "d": 96,
+      "url": "https://kworb.net/itunes/artist/jamarii.html",
+      "h": false,
+      "notes": "Kworb rendered 2026-12-25 14:50 EST; complete artist Songs listing, all markets/services; albums excluded. Signed 24-hour movement displayed."
+    },
+    {
+      "t": "crawsis",
+      "r": 102,
+      "s": "Apple Music",
+      "c": "Top Songs",
+      "l": "Anguilla",
+      "date": "25 Dec 2026",
+      "d": "New",
+      "url": "https://kworb.net/itunes/artist/450.html",
+      "h": false,
+      "notes": "Kworb rendered 2026-12-25 14:50 EST; complete artist Songs listing, all markets/services; albums excluded. NE displayed in 24-hour comparison (not necessarily all-time debut)."
+    },
+    {
+      "t": "wild",
+      "r": 110,
+      "s": "Apple Music",
+      "c": "Top Songs",
+      "l": "Anguilla",
+      "date": "25 Dec 2026",
+      "d": "New",
+      "url": "https://kworb.net/itunes/artist/450.html",
+      "h": false,
+      "notes": "Kworb rendered 2026-12-25 14:50 EST; complete artist Songs listing, all markets/services; albums excluded. NE displayed in 24-hour comparison (not necessarily all-time debut)."
+    },
+    {
+      "t": "mood",
+      "r": 41,
+      "s": "iTunes",
+      "c": "Top Songs",
+      "l": "Bahamas",
+      "date": "25 Dec 2026",
+      "d": "New",
+      "url": "https://kworb.net/itunes/artist/450.html",
+      "h": false,
+      "notes": "Kworb rendered 2026-12-25 14:50 EST; complete artist Songs listing, all markets/services; albums excluded. NE displayed in 24-hour comparison (not necessarily all-time debut)."
+    },
+    {
+      "t": "selfworth",
+      "r": 121,
+      "s": "Apple Music",
+      "c": "Top Songs",
+      "l": "British Virgin Islands",
+      "date": "25 Dec 2026",
+      "d": "New",
+      "url": "https://kworb.net/itunes/artist/450.html",
+      "h": false,
+      "notes": "Kworb rendered 2026-12-25 14:50 EST; complete artist Songs listing, all markets/services; albums excluded. NE displayed in 24-hour comparison (not necessarily all-time debut)."
+    },
+    {
+      "t": "gyalthief",
+      "r": 134,
+      "s": "Apple Music",
+      "c": "Top Songs",
+      "l": "Turks & Caicos",
+      "date": "25 Dec 2026",
+      "d": "New",
+      "url": "https://kworb.net/itunes/artist/450.html",
+      "h": false,
+      "notes": "Kworb rendered 2026-12-25 14:50 EST; complete artist Songs listing, all markets/services; albums excluded. NE displayed in 24-hour comparison (not necessarily all-time debut)."
+    },
+    {
+      "t": "behonest",
+      "r": 155,
+      "s": "Apple Music",
+      "c": "Top Songs",
+      "l": "British Virgin Islands",
+      "date": "25 Dec 2026",
+      "d": "New",
+      "url": "https://kworb.net/itunes/artist/450.html",
+      "h": false,
+      "notes": "Kworb rendered 2026-12-25 14:50 EST; complete artist Songs listing, all markets/services; albums excluded. NE displayed in 24-hour comparison (not necessarily all-time debut)."
+    },
+    {
+      "t": "roses",
+      "r": 189,
+      "s": "Apple Music",
+      "c": "Top Songs",
+      "l": "Turks & Caicos",
+      "date": "25 Dec 2026",
+      "d": "New",
+      "url": "https://kworb.net/itunes/artist/450.html",
+      "h": false,
+      "notes": "Kworb rendered 2026-12-25 14:50 EST; complete artist Songs listing, all markets/services; albums excluded. NE displayed in 24-hour comparison (not necessarily all-time debut)."
+    },
+    {
+      "t": "mirror",
+      "r": 105,
+      "s": "Apple Music",
+      "c": "Top Songs",
+      "l": "British Virgin Islands",
+      "date": "25 Dec 2026",
+      "d": 4,
+      "url": "https://kworb.net/itunes/artist/jamarii.html",
+      "h": false,
+      "notes": "Kworb rendered 2026-12-25 14:50 EST; complete artist Songs listing, all markets/services; albums excluded. Signed 24-hour movement displayed."
     },
     {
       "t": "notch",
@@ -4969,7 +5245,7 @@
       "d": null,
       "url": "https://www.shazam.com/charts/genre/world/reggae-dancehall",
       "h": false,
-      "notes": "Official global Shazam Reggae/Dancehall Top 50, all 50 ordered positions inspected 25 Dec 2026 approximately 14:20 EST; exact 450 & Weekday credit; no timestamp or signed movement."
+      "notes": "Official Global Shazam Reggae/Dancehall Top 50; all 50 ordered ranks inspected 25 Dec 2026 approximately 15:06 EST; exact 450 & Weekday credit. No upstream timestamp or signed movement."
     }
   ]
 }
