@@ -1,18 +1,18 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-25T00:06:23Z",
-  "summary": "24 Dec 2026: verified existing recording Cold Streets Pt.2 (450), linked from its official Apple Music song/video page and Spotify track metadata; 4:31, artwork, preview URL and 30 May 2025 release. Historical listeners and song plays retained with their original dates; fresh public counts and complete release listings not yet verified.",
+  "checkedAt": "2026-12-25T00:12:00Z",
+  "summary": "24 Dec 2026: official public Spotify artist profiles show 450 483,683 and Jamarii 118,650 monthly listeners; all 10 popular rows per artist checked, 19 distinct exact track counts (No Days Off shared). Official Spotify and Apple Music artist listings still show Top Notch (27 Nov) and Applause (13 Dec) as latest releases. Added existing Cold Streets Pt.2 for its US video chart appearance with official metadata, 4:31, artwork and preview link; no fabricated plays. Other metrics retained with actual dates.",
   "artists": [
     {
       "n": "Jamarii",
-      "audience": "115,887",
-      "audienceDate": "21 Dec 2026",
+      "audience": "118,650",
+      "audienceDate": "24 Dec 2026",
       "source": "https://open.spotify.com/artist/1EsaNWMktk5Be7vqbK51dm"
     },
     {
       "n": "450",
-      "audience": "478,427",
-      "audienceDate": "21 Dec 2026",
+      "audience": "483,683",
+      "audienceDate": "24 Dec 2026",
       "source": "https://open.spotify.com/artist/2v6V75NbousiJwy2HV44VL"
     }
   ],
@@ -24,8 +24,8 @@
       "url": "https://open.spotify.com/track/0HXUt1RlyZPwbmjn2qOz84",
       "preview": "https://p.scdn.co/mp3-preview/b6e7ea41fc48b5f7e01cc2c0116a253b902d4239.mp3",
       "secs": 177,
-      "plays": "435,222",
-      "playsDate": "21 Dec 2026"
+      "plays": "457,125",
+      "playsDate": "24 Dec 2026"
     },
     "days": {
       "n": "No Days Off",
@@ -34,8 +34,8 @@
       "url": "https://open.spotify.com/track/2OdWjAkhTUtIlj9RgT2fz8",
       "preview": "https://p.scdn.co/mp3-preview/fe0ad76c22a8db1959202948c3b52fa814bc12cb.mp3",
       "secs": 187,
-      "plays": "452,634",
-      "playsDate": "21 Dec 2026"
+      "plays": "462,010",
+      "playsDate": "24 Dec 2026"
     },
     "prettygirlsaffirmation": {
       "n": "Pretty Girls Affirmation",
@@ -44,8 +44,8 @@
       "url": "https://open.spotify.com/track/4RFRo9OINM8CqYWaenUDk8",
       "preview": "https://p.scdn.co/mp3-preview/7b609b8adc51e412cdb5748c6e49c61ee7413018.mp3",
       "secs": 136,
-      "plays": "76,753",
-      "playsDate": "21 Dec 2026"
+      "plays": "80,697",
+      "playsDate": "24 Dec 2026"
     },
     "clean": {
       "n": "Clean Heart",
@@ -54,8 +54,8 @@
       "url": "https://open.spotify.com/track/4L3hSS6b8mdH4zACITNLP8",
       "preview": "https://p.scdn.co/mp3-preview/08df679c708ca88352401199b2b799f2d3d1d543.mp3",
       "secs": 161,
-      "plays": "165,657",
-      "playsDate": "21 Dec 2026"
+      "plays": "168,727",
+      "playsDate": "24 Dec 2026"
     },
     "staytonight": {
       "n": "Stay Tonight",
@@ -64,8 +64,8 @@
       "url": "https://open.spotify.com/track/7jzbnKis3stpluELgJK09m",
       "preview": "https://p.scdn.co/mp3-preview/f939c882debc265e4ad1f3448cb643c52516c34d.mp3",
       "secs": 190,
-      "plays": "325,771",
-      "playsDate": "21 Dec 2026"
+      "plays": "328,120",
+      "playsDate": "24 Dec 2026"
     },
     "suppose": {
       "n": "Suppose",
@@ -74,8 +74,8 @@
       "url": "https://open.spotify.com/track/0DHePey6fYTADx6dzXn4Pi",
       "preview": "https://p.scdn.co/mp3-preview/199790fabc4f17682cd4ccfe017fbdb6eb24caba.mp3",
       "secs": 181,
-      "plays": "118,413",
-      "playsDate": "21 Dec 2026"
+      "plays": "120,898",
+      "playsDate": "24 Dec 2026"
     },
     "guestlist": {
       "n": "Guestlist",
@@ -85,8 +85,8 @@
       "preview": "https://p.scdn.co/mp3-preview/47c30f380965c0c9e8597033e9997134725e0c23.mp3",
       "secs": 145,
       "apple": "https://music.apple.com/hr/song/guestlist/6822430968",
-      "plays": "39,681",
-      "playsDate": "21 Dec 2026"
+      "plays": "42,024",
+      "playsDate": "24 Dec 2026"
     },
     "makeit": {
       "n": "Make It",
@@ -119,8 +119,8 @@
       "url": "https://open.spotify.com/track/33ZmEXF7kRx2pxUhAawD98",
       "preview": "https://p.scdn.co/mp3-preview/c48672a53e2b5f3e7150e5f01df3e03ea6f8d80a.mp3",
       "secs": 121,
-      "plays": "8,226",
-      "playsDate": "21 Dec 2026"
+      "plays": "9,163",
+      "playsDate": "24 Dec 2026"
     },
     "burymiheart": {
       "n": "Bury Mi Heart",
@@ -138,8 +138,8 @@
       "preview": "https://p.scdn.co/mp3-preview/a8bc2add67cf0a8dd60f498d62e041a84c0caba3.mp3",
       "secs": 145,
       "releaseDate": "2026-12-13",
-      "plays": "4,240",
-      "playsDate": "21 Dec 2026"
+      "plays": "9,236",
+      "playsDate": "24 Dec 2026"
     },
     "yttb": {
       "n": "YTTB",
@@ -420,8 +420,8 @@
       "url": "https://open.spotify.com/track/1sEx6IRjKR0Jir2armzuLR",
       "preview": "https://p.scdn.co/mp3-preview/6de3aabc88a1b1a2c57c1a60ae284cf20d768130.mp3",
       "secs": 168,
-      "plays": "22,457,398",
-      "playsDate": "21 Dec 2026"
+      "plays": "22,505,238",
+      "playsDate": "24 Dec 2026"
     },
     "good": {
       "n": "Good Morning",
@@ -430,8 +430,8 @@
       "url": "https://open.spotify.com/track/6RcqkNnsyQqRLdzzG7kUa6",
       "preview": "https://p.scdn.co/mp3-preview/ff1efc5596762cc63410c6744b29008fe6f2e585.mp3",
       "secs": 206,
-      "plays": "833,665",
-      "playsDate": "21 Dec 2026",
+      "plays": "864,027",
+      "playsDate": "24 Dec 2026",
       "apple": "https://music.apple.com/jm/song/good-morning/6815885883"
     },
     "journey": {
@@ -441,8 +441,8 @@
       "url": "https://open.spotify.com/track/4a7McmduzNphrhwcExeKI3",
       "preview": "https://p.scdn.co/mp3-preview/87ec04ca520cd39e0c3ceb7d8d0c6eb7fc75cf15.mp3",
       "secs": 189,
-      "plays": "12,720,319",
-      "playsDate": "21 Dec 2026"
+      "plays": "12,744,101",
+      "playsDate": "24 Dec 2026"
     },
     "notch": {
       "n": "Top Notch",
@@ -451,9 +451,9 @@
       "url": "https://open.spotify.com/track/3U2p9wZxDvoGpqorVTNf7M",
       "preview": "https://p.scdn.co/mp3-preview/7207fa55d642daa6a418da3910ec44dea96ef20e.mp3",
       "secs": 185,
-      "plays": "171,509",
+      "plays": "225,265",
       "apple": "https://music.apple.com/us/song/top-notch/6835633581",
-      "playsDate": "21 Dec 2026",
+      "playsDate": "24 Dec 2026",
       "releaseDate": "2026-11-27"
     },
     "rbfeatshenseea450": {
@@ -471,8 +471,8 @@
       "url": "https://open.spotify.com/track/7y2objQGolQmRyiV4trWID",
       "preview": "https://p.scdn.co/mp3-preview/4034494bfc9e10fd097f1955ff55f73f4ef54ecf.mp3",
       "secs": 199,
-      "plays": "696,968",
-      "playsDate": "21 Dec 2026"
+      "plays": "710,330",
+      "playsDate": "24 Dec 2026"
     },
     "faith": {
       "n": "Faith",
@@ -481,8 +481,8 @@
       "url": "https://open.spotify.com/track/7qUs5JgGw2CT2vuW205i1l",
       "preview": "https://p.scdn.co/mp3-preview/fac86578ced83701727191ab386e61461779e791.mp3",
       "secs": 221,
-      "plays": "2,697,882",
-      "playsDate": "21 Dec 2026"
+      "plays": "2,708,196",
+      "playsDate": "24 Dec 2026"
     },
     "demongyal": {
       "n": "Demon Gyal",
@@ -491,8 +491,8 @@
       "url": "https://open.spotify.com/track/6po3OE5nb6S7tjh7QUS5R2",
       "preview": "https://p.scdn.co/mp3-preview/25267ab46efb5a35b49a8d47c39fcc3b8ede993a.mp3",
       "secs": 132,
-      "plays": "3,556,958",
-      "playsDate": "21 Dec 2026"
+      "plays": "3,580,428",
+      "playsDate": "24 Dec 2026"
     },
     "badgyal": {
       "n": "Bad Gyal",
@@ -501,8 +501,8 @@
       "url": "https://open.spotify.com/track/1cTU8d5IbfxcHD2EXQZPOb",
       "preview": "https://p.scdn.co/mp3-preview/519610e8c5bf9a0e56a26d3598d238bd746fb101.mp3",
       "secs": 164,
-      "plays": "7,849,348",
-      "playsDate": "21 Dec 2026"
+      "plays": "7,862,977",
+      "playsDate": "24 Dec 2026"
     },
     "selfworth": {
       "n": "Self Worth",
@@ -520,8 +520,8 @@
       "url": "https://open.spotify.com/track/3iwkcjb4IUx9hHuiKhgfBk",
       "preview": "https://p.scdn.co/mp3-preview/841e9ede6e0160dc8f9155b3b0d95611a5cafaad.mp3",
       "secs": 176,
-      "plays": "2,652,636",
-      "playsDate": "21 Dec 2026"
+      "plays": "2,663,089",
+      "playsDate": "24 Dec 2026"
     },
     "knowwehyado": {
       "n": "Know Weh Ya Do",
@@ -834,8 +834,8 @@
       "url": "https://open.spotify.com/track/7mkb23Co5udxU23KQ6OI6V",
       "preview": "https://p.scdn.co/mp3-preview/316404dfaf8292713d1483f0895ef5059248ba7b.mp3",
       "secs": 178,
-      "plays": "129,815",
-      "playsDate": "21 Dec 2026"
+      "plays": "137,822",
+      "playsDate": "24 Dec 2026"
     },
     "beastmode": {
       "n": "Beast Mode",
