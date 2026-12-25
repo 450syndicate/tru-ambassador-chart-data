@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-25T07:20:14Z",
-  "summary": "25 Dec 2026: all 26 known Spotify playlists fully inspected via authorized ordered collection listings (every page and total matched, exact artist IDs). Alternate Imperfections recording ID matched by same artist/title, artwork and identical preview URL. All five known Apple Music playlists fully inspected (144, 98, 103, 99, 100 songs); positions unchanged. Spotify order changed in This Is 450, This Is Jamarii and This Is Nhance; Make It #30. No new playlist placements independently confirmed. Personalized order may vary; playlist order is not chart rank.",
+  "checkedAt": "2026-12-25T07:21:21Z",
+  "summary": "25 Dec 2026: all 26 known Spotify playlists fully inspected via authorized ordered listings (every page and count matched, exact artist IDs). New public Blurbabyy Mix: Top Notch #2 of 50 in current connector view (indexed #5); Spotify personalized order varies. Alternate Imperfections ID matched by exact artist/title, artwork and identical preview. Five Apple Music playlists fully inspected (144, 98, 103, 99, 100 songs); positions unchanged. This Is 450, This Is Jamarii and This Is Nhance order changed; Make It #30. Playlist order is not chart rank.",
   "playlists": [
     {
       "n": "Fever",
@@ -1216,6 +1216,20 @@
         [
           "notch",
           4
+        ]
+      ],
+      "date": "25 Dec 2026"
+    },
+    {
+      "n": "Blurbabyy Mix",
+      "s": "Spotify",
+      "by": "Spotify",
+      "url": "https://open.spotify.com/playlist/37i9dQZF1EIXbPolGODdW9",
+      "img": "https://pickasso.spotifycdn.com/image/ab67c0de0000deef/dt/v1/img/artistmix/1dxPZ08tu9eSe5nLNiWUgQ/en",
+      "entries": [
+        [
+          "notch",
+          2
         ]
       ],
       "date": "25 Dec 2026"
