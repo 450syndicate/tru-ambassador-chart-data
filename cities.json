@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-25T07:19:49Z",
-  "summary": "25 Dec 2026: discovered and fully inspected all 106 official Apple Music City Top 25 playlists (2,650 sequential ranked songs, exact artist credits). Only match: Top Notch by 450 & Weekday #10 Kingston, Jamaica, unchanged. No matching 450 or Jamarii tracks in the other 105 cities. Preserved earlier chart history.",
+  "checkedAt": "2026-12-25T19:22:02Z",
+  "summary": "25 Dec 2026: discovered and fully inspected all 106 official Apple Music City Top 25 playlists (2,650 sequential songs, exact artist credits). Only match: Top Notch by 450 & Weekday #8 Kingston, Jamaica (prior #10). No matching 450 or Jamarii tracks in the other 105 cities. Earlier ranks preserved as history.",
   "cityCheck": {
     "checked": [
       "Accra",
@@ -176,8 +176,21 @@
       "date": "25 Dec 2026",
       "d": null,
       "url": "https://music.apple.com/us/playlist/top-25-kingston/pl.66938025d1cf488093eeaee2b93b888b",
-      "h": false,
+      "h": true,
       "notes": "Official ordered 25-song Apple Music playlist fully inspected 25 Dec 2026; Top Notch by 450 & Weekday #10, unchanged from preceding scan; no signed source movement.",
+      "city": "Kingston"
+    },
+    {
+      "t": "notch",
+      "r": 8,
+      "s": "Apple Music",
+      "l": "Kingston, Jamaica",
+      "c": "City Top 25",
+      "date": "25 Dec 2026",
+      "d": null,
+      "url": "https://music.apple.com/us/playlist/top-25-kingston/pl.66938025d1cf488093eeaee2b93b888b",
+      "h": false,
+      "notes": "Official ordered 25-song Apple Music Kingston playlist fully inspected 25 Dec 2026 during 14:11–14:20 EST city scan; Top Notch #8 by 450 & Weekday, artist ID 1458532764 verified. Prior #10 preserved in history; no signed source movement.",
       "city": "Kingston"
     }
   ],
@@ -191,7 +204,7 @@
       "entries": [
         [
           "notch",
-          10
+          8
         ]
       ],
       "city": "Kingston"
