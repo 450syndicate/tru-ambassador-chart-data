@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-22T10:13:16Z",
-  "summary": "22 Dec 2026: all 25 known public Spotify playlists fully inspected via official ordered listings. Faith #10 in This Is Valiant (was #9); others unchanged. New public CARLDE MAN Mix: Top Notch #6 of 50, exact artist credit verified in signed-out public player and Spotify listing; algorithmic mix order may vary. All five known Apple Music playlists fully inspected, unchanged. Alternate Imperfections ID mapped using identical preview/artwork, exact title and credits. Positions are playlist order, not chart ranks.",
+  "checkedAt": "2026-12-25T00:08:33Z",
+  "summary": "24 Dec 2026: all 26 known public Spotify playlists fully inspected via authorized Spotify collection listings (all pages, exact artist IDs, counts matched). Alternate release IDs mapped by exact title, artist credits and duration; matching preview/artwork where available. CARLDE MAN Mix Top Notch #4 (was #6); mix order can vary. Five known Apple Music playlists not yet reverified; their old dates and positions retained. Playlist order, not chart ranks. No new public playlist placement independently confirmed.",
   "playlists": [
     {
       "n": "Fever",
@@ -19,7 +19,7 @@
           60
         ]
       ],
-      "date": "22 Dec 2026"
+      "date": "24 Dec 2026"
     },
     {
       "n": "All Reggae",
@@ -82,11 +82,11 @@
           8
         ],
         [
-          "makeit",
+          "passmeby",
           9
         ],
         [
-          "passmeby",
+          "makeit",
           10
         ],
         [
@@ -142,51 +142,51 @@
           23
         ],
         [
-          "nuclear",
+          "anothertime",
           24
         ],
         [
-          "tiny",
+          "moonlight",
           25
         ],
         [
-          "anothertime",
+          "people",
           26
         ],
         [
-          "teef",
+          "nuclear",
           27
         ],
         [
-          "people",
+          "keeptry",
           28
         ],
         [
-          "realestate",
+          "teef",
           29
         ],
         [
-          "moonlight",
+          "shalalah",
           30
         ],
         [
-          "keeptry",
+          "tiny",
           31
         ],
         [
-          "purpose",
+          "somedays",
           32
         ],
         [
-          "shalalah",
+          "realestate",
           33
         ],
         [
-          "somedays",
+          "style",
           34
         ],
         [
-          "style",
+          "purpose",
           35
         ],
         [
@@ -194,19 +194,19 @@
           36
         ],
         [
-          "fight",
+          "daadaadee",
           37
         ],
         [
-          "daadaadee",
+          "fight",
           38
         ],
         [
-          "everyday",
+          "fvckrystart",
           39
         ],
         [
-          "fvckrystart",
+          "fuckponhim",
           40
         ],
         [
@@ -222,15 +222,15 @@
           43
         ],
         [
-          "fuckponhim",
+          "everyday",
           44
         ],
         [
-          "evablessgyal",
+          "mytype",
           45
         ],
         [
-          "mytype",
+          "evablessgyal",
           46
         ],
         [
@@ -238,7 +238,7 @@
           47
         ]
       ],
-      "date": "22 Dec 2026"
+      "date": "24 Dec 2026"
     },
     {
       "n": "This Is 450",
@@ -308,15 +308,15 @@
           15
         ],
         [
-          "wellnessbench",
+          "imperfections",
           16
         ],
         [
-          "tonight",
+          "wellnessbench",
           17
         ],
         [
-          "imperfections",
+          "tonight",
           18
         ],
         [
@@ -340,11 +340,11 @@
           23
         ],
         [
-          "savemelife",
+          "goodole",
           24
         ],
         [
-          "goodole",
+          "savemelife",
           25
         ],
         [
@@ -360,11 +360,11 @@
           28
         ],
         [
-          "coldstreetspt1",
+          "whatif",
           29
         ],
         [
-          "whatif",
+          "coldstreetspt1",
           30
         ],
         [
@@ -376,11 +376,11 @@
           32
         ],
         [
-          "overwhelming",
+          "milesoff",
           33
         ],
         [
-          "milesoff",
+          "overwhelming",
           34
         ],
         [
@@ -424,11 +424,11 @@
           44
         ],
         [
-          "millions",
+          "payfimyfvck",
           45
         ],
         [
-          "payfimyfvck",
+          "millions",
           46
         ],
         [
@@ -448,7 +448,7 @@
           50
         ]
       ],
-      "date": "22 Dec 2026"
+      "date": "24 Dec 2026"
     },
     {
       "n": "Breaking Reggae",
@@ -556,7 +556,7 @@
         ],
         [
           "delulu",
-          27
+          26
         ],
         [
           "gta",
@@ -568,10 +568,10 @@
         ],
         [
           "beastmode",
-          50
+          48
         ]
       ],
-      "date": "22 Dec 2026"
+      "date": "24 Dec 2026"
     },
     {
       "n": "New Dancehall 2026 🇯🇲 Official",
@@ -586,18 +586,18 @@
         ],
         [
           "days",
-          30
+          29
         ],
         [
           "nopatience",
-          61
+          60
         ],
         [
           "wild",
-          90
+          89
         ]
       ],
-      "date": "22 Dec 2026"
+      "date": "24 Dec 2026"
     },
     {
       "n": "New Dancehall 2026 🇯🇲 — Latest Songs & Riddims",
@@ -608,30 +608,30 @@
       "entries": [
         [
           "days",
-          38
+          39
         ],
         [
           "good",
-          43
+          44
         ],
         [
           "remix",
-          93
+          94
         ],
         [
           "selfworth",
-          126
+          127
         ],
         [
           "rbfeatshenseea450",
-          138
+          139
         ],
         [
           "notch",
-          149
+          150
         ]
       ],
-      "date": "22 Dec 2026"
+      "date": "24 Dec 2026"
     },
     {
       "n": "Worldwide Riddim",
@@ -658,7 +658,7 @@
           20
         ]
       ],
-      "date": "22 Dec 2026"
+      "date": "24 Dec 2026"
     },
     {
       "n": "This Is Nhance",
@@ -669,10 +669,10 @@
       "entries": [
         [
           "makeit",
-          27
+          28
         ]
       ],
-      "date": "22 Dec 2026"
+      "date": "24 Dec 2026"
     },
     {
       "n": "This Is Shakespeare",
@@ -686,7 +686,7 @@
           1
         ]
       ],
-      "date": "22 Dec 2026"
+      "date": "24 Dec 2026"
     },
     {
       "n": "R&B Connect",
@@ -697,10 +697,10 @@
       "entries": [
         [
           "good",
-          79
+          80
         ]
       ],
-      "date": "22 Dec 2026"
+      "date": "24 Dec 2026"
     },
     {
       "n": "This Is Valiant",
@@ -714,7 +714,7 @@
           10
         ]
       ],
-      "date": "22 Dec 2026"
+      "date": "24 Dec 2026"
     },
     {
       "n": "This Is Shaneil Muir",
@@ -728,7 +728,7 @@
           5
         ]
       ],
-      "date": "22 Dec 2026"
+      "date": "24 Dec 2026"
     },
     {
       "n": "New Reggae 2026 🇯🇲 — Latest Songs & Riddims",
@@ -742,7 +742,7 @@
           2
         ]
       ],
-      "date": "22 Dec 2026"
+      "date": "24 Dec 2026"
     },
     {
       "n": "Top 100 Weekly: Jamaica",
@@ -760,7 +760,7 @@
           94
         ]
       ],
-      "date": "22 Dec 2026"
+      "date": "24 Dec 2026"
     },
     {
       "n": "JAMAICAN DANCEHALL TRENDING HITS 2026🎵🔥",
@@ -782,7 +782,7 @@
           204
         ]
       ],
-      "date": "22 Dec 2026"
+      "date": "24 Dec 2026"
     },
     {
       "n": "New 2026 Dancehall 🇯🇲 [Ex]",
@@ -790,7 +790,7 @@
       "s": "Spotify",
       "url": "https://open.spotify.com/playlist/77PHsWeaTxJKa2WVJgTuv9",
       "img": "https://mosaic.scdn.co/1280/ab67616d0000b273093bb154f78bdb7492fb87b0ab67616d0000b27313c0b382c47133789ffeeda0ab67616d0000b2738d56bb5bae13e95b4c595584ab67616d0000b273bec2feaae57190409e77da16",
-      "date": "22 Dec 2026",
+      "date": "24 Dec 2026",
       "entries": [
         [
           "notokay",
@@ -868,7 +868,7 @@
       "s": "Spotify",
       "url": "https://open.spotify.com/playlist/3p1Iaf0a1C5VYthG52nUpP",
       "img": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebbccfd57151e33ef2ffc99412c",
-      "date": "22 Dec 2026",
+      "date": "24 Dec 2026",
       "entries": [
         [
           "notch",
@@ -929,10 +929,10 @@
       "entries": [
         [
           "badgyal",
-          126
+          130
         ]
       ],
-      "date": "22 Dec 2026"
+      "date": "24 Dec 2026"
     },
     {
       "n": "2026 Dancehall Bedroom Mix💦🛏️",
@@ -946,7 +946,7 @@
           4
         ]
       ],
-      "date": "22 Dec 2026"
+      "date": "24 Dec 2026"
     },
     {
       "n": "2026 Soca & Dancehall Mix",
@@ -964,7 +964,7 @@
           165
         ]
       ],
-      "date": "22 Dec 2026"
+      "date": "24 Dec 2026"
     },
     {
       "n": "Bedroom Dancehall 😏💦",
@@ -978,7 +978,7 @@
           133
         ]
       ],
-      "date": "22 Dec 2026"
+      "date": "24 Dec 2026"
     },
     {
       "n": "Run Tings",
@@ -1019,70 +1019,70 @@
       "entries": [
         [
           "lifeline",
-          22
+          25
         ],
         [
           "wild",
-          55
+          58
         ],
         [
           "imperfections",
-          67
+          70
         ],
         [
           "knowwehyado",
-          76
+          79
         ],
         [
           "levels",
-          121
+          124
         ],
         [
           "addicted",
-          179
+          182
         ],
         [
           "timefiyou",
-          204
+          207
         ],
         [
           "highway",
-          209
+          212
         ],
         [
           "badgyal",
-          273
+          276
         ],
         [
           "nakupenda",
-          492
+          495
         ],
         [
           "whatif",
-          571
+          574
         ],
         [
           "gyalthief",
-          657
+          660
         ],
         [
           "crawsis",
-          712
+          715
         ],
         [
           "rumours",
-          732
+          735
         ],
         [
           "iloveyou",
-          739
+          742
         ],
         [
           "good",
-          779
+          782
         ]
       ],
-      "date": "22 Dec 2026"
+      "date": "24 Dec 2026"
     },
     {
       "n": "2026 Dancehall Top 100  **Updated Weekly**",
@@ -1104,7 +1104,7 @@
           99
         ]
       ],
-      "date": "22 Dec 2026"
+      "date": "24 Dec 2026"
     },
     {
       "n": "🇯🇲 New 2026 Clean Dancehall Playlist  Mix🔥Updated weekly,  Positive Jamaican music, Best Songs only!!",
@@ -1134,7 +1134,7 @@
           697
         ]
       ],
-      "date": "22 Dec 2026"
+      "date": "24 Dec 2026"
     },
     {
       "n": "🇯🇲 2026 Dancehall Mix Fresh Finds - New Dancehall Hits🔥 Top Trending Dancehall Official/Reggae Weekly",
@@ -1145,66 +1145,66 @@
       "entries": [
         [
           "rumours",
-          85
+          90
         ],
         [
           "selfworth",
-          108
+          113
         ],
         [
           "lifeline",
-          120
+          125
         ],
         [
           "overwhelming",
-          353
+          358
         ],
         [
           "addicted",
-          370
+          375
         ],
         [
           "demongyal",
-          384
+          389
         ],
         [
           "levels",
-          405
+          410
         ],
         [
           "waterfall",
-          487
+          492
         ],
         [
           "coldstreetspt1_falconn",
-          529
+          534
         ],
         [
           "whatif",
-          542
+          547
         ],
         [
           "badgyal",
-          573
+          578
         ],
         [
           "gyalthief",
-          756
+          761
         ],
         [
           "timefiyou",
-          836
+          841
         ],
         [
           "iloveyou",
-          891
+          896
         ],
         [
           "good",
-          981
+          986
         ]
       ],
-      "date": "22 Dec 2026"
+      "date": "24 Dec 2026"
     },
     {
       "n": "CARLDE MAN Mix",
@@ -1215,10 +1215,10 @@
       "entries": [
         [
           "notch",
-          6
+          4
         ]
       ],
-      "date": "22 Dec 2026"
+      "date": "24 Dec 2026"
     }
   ]
 }
