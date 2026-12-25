@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-25T00:12:00Z",
-  "summary": "24 Dec 2026: official public Spotify artist profiles show 450 483,683 and Jamarii 118,650 monthly listeners; all 10 popular rows per artist checked, 19 distinct exact track counts (No Days Off shared). Official Spotify and Apple Music artist listings still show Top Notch (27 Nov) and Applause (13 Dec) as latest releases. Added existing Cold Streets Pt.2 for its US video chart appearance with official metadata, 4:31, artwork and preview link; no fabricated plays. Other metrics retained with actual dates.",
+  "checkedAt": "2026-12-25T08:06:44Z",
+  "summary": "25 Dec 2026: added newly released Mood by 450 & Weekday (release date confirmed by official Apple Music, track/artist IDs, artwork, duration and preview verified on Spotify). No stream count yet. Last full metrics check 24 Dec: Spotify public artist profiles 450 483,683 and Jamarii 118,650 monthly listeners; 19 distinct popular-track counts checked. Jamarii latest verified release Applause (13 Dec). Existing metrics/dates and catalog keys retained; no daily metrics recheck on this release-only update.",
   "artists": [
     {
       "n": "Jamarii",
@@ -913,6 +913,16 @@
       "secs": 271,
       "apple": "https://music.apple.com/us/song/1812923111",
       "releaseDate": "2025-05-30"
+    },
+    "mood": {
+      "n": "Mood",
+      "a": "450, Weekday",
+      "img": "https://i.scdn.co/image/ab67616d0000b273fb50937b8d853c4f74a87321",
+      "url": "https://open.spotify.com/track/6rWnyy0Xkz7X7eEjAbD6oY",
+      "preview": "https://p.scdn.co/mp3-preview/5c9f46ef7143d922651f4b68115b03f4b1b70377.mp3",
+      "secs": 132,
+      "apple": "",
+      "releaseDate": "2026-12-25"
     }
   }
 }
