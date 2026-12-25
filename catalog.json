@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-21T23:09:39Z",
-  "summary": "21 Dec 2026: added verified existing recording Bad Gyal Remix (450, NLE Choppa), Spotify official single track, artwork, 2:43 duration, release 14 Jun 2024; Apple song also confirmed. Preview and plays unavailable. Earlier official Spotify artist and stream checks: 450 478,427, Jamarii 115,887 monthly listeners; 19 distinct popular track counts, all preserved with their actual dates. Latest verified releases Top Notch (27 Nov) and Applause (13 Dec). No further daily metrics check due; previous catalog entries retained.",
+  "checkedAt": "2026-12-25T00:06:23Z",
+  "summary": "24 Dec 2026: verified existing recording Cold Streets Pt.2 (450), linked from its official Apple Music song/video page and Spotify track metadata; 4:31, artwork, preview URL and 30 May 2025 release. Historical listeners and song plays retained with their original dates; fresh public counts and complete release listings not yet verified.",
   "artists": [
     {
       "n": "Jamarii",
@@ -903,6 +903,16 @@
       "secs": 163,
       "apple": "https://music.apple.com/us/song/1751836182",
       "releaseDate": "2024-06-14"
+    },
+    "coldstreetspt2": {
+      "n": "Cold Streets Pt.2",
+      "a": "450",
+      "img": "https://i.scdn.co/image/ab67616d0000b273381917501191be18743d9590",
+      "url": "https://open.spotify.com/track/5U69tp6hNikO2reryhQB63",
+      "preview": "https://p.scdn.co/mp3-preview/a90c8d73cbfa372f0200a9004ace65194ff95f85.mp3",
+      "secs": 271,
+      "apple": "https://music.apple.com/us/song/1812923111",
+      "releaseDate": "2025-05-30"
     }
   }
 }
