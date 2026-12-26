@@ -1,18 +1,12 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-26T16:23:34Z",
-  "summary": "26 Dec 2026 late morning: official Apple Music directory lists 106 City Top 25 playlists; fully inspected 22 (550 individually numbered songs), including Kingston, major US/UK/Canadian and selected African, Asian and European cities. Sole verified match: Top Notch by 450 & Weekday #9 Kingston, unchanged. 84 cities not fully verified this scan (browser timeouts, incomplete row details or not reached); their prior verified positions and dates retained. No unsupported removals.",
+  "checkedAt": "2026-12-26T23:23:36Z",
+  "summary": "26 Dec 2026 evening: official Apple Music directory fully loaded 106 listed city playlists; fully inspected 15 (375 individually numbered songs) including Kingston, leading US/UK/Canadian, Caribbean and African cities. Sole verified match Top Notch by 450 & Weekday #9 Kingston, unchanged. 91 cities not fully inspected this scan; previous verified entries and dates retained, no unsupported removals.",
   "cityCheck": {
     "checked": [
       "Accra",
       "Atlanta",
-      "Beijing",
-      "Berlin",
       "Birmingham",
-      "Budapest",
-      "Busan",
-      "Cape Town",
-      "Cologne",
       "Kingston",
       "Lagos",
       "London",
@@ -20,7 +14,6 @@
       "Manchester",
       "Miami",
       "Nairobi",
-      "Nashville",
       "New York City",
       "San Juan",
       "Santo Domingo",
@@ -119,7 +112,7 @@
       "d": null,
       "url": "https://music.apple.com/us/playlist/top-25-kingston/pl.66938025d1cf488093eeaee2b93b888b",
       "h": false,
-      "notes": "Official Apple Music City Top 25 Kingston: all 25 individually numbered rows verified 26 Dec 2026 late morning EST; #9, Top Notch by 450 & Weekday (artist ID 1458532764). No source movement supplied.",
+      "notes": "Official Apple Music Kingston City Top 25: all 25 numbered songs inspected 26 Dec 2026 evening EST; exact Top Notch by 450 & Weekday, artist ID 1458532764, #9; unchanged; no signed source movement.",
       "city": "Kingston"
     }
   ],
