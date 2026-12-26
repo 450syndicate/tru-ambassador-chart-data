@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-26T09:19:33Z",
-  "summary": "26 Dec 2026 morning: all 32 known Spotify playlists (authorized public catalog collection reads, complete paginated counts) and all 5 known Apple Music playlists (complete ordered rows) verified. 4 known playlists changed order; 18 alternate Spotify IDs matched title, exact artist credits and duration or prior position. New-release playlist searches found no additional verified matches; one new Apple Music candidate inaccessible. No placements removed based on incomplete data; personalized mixes may vary. Playlist order is not chart rank.",
+  "checkedAt": "2026-12-26T16:19:36Z",
+  "summary": "26 Dec 2026 late morning: 29 of 32 known Spotify playlists fully verified through authorized ordered public catalog reads; 3 changed order. Three long Spotify playlists were partially checked before rate limiting; unverified entries retained. Apple Music All Reggae verified all 144 ordered songs, placements unchanged; four other known Apple Music playlists incomplete due browser timeouts, prior dates retained. Spotify new-placement search returned candidates but no additional verified placements before rate limiting. Playlist order is not chart rank; personalized mixes may vary.",
   "playlists": [
     {
       "n": "Fever",
@@ -1215,7 +1215,7 @@
       "entries": [
         [
           "notch",
-          5
+          4
         ]
       ],
       "date": "26 Dec 2026"
@@ -1285,11 +1285,11 @@
       "entries": [
         [
           "applause",
-          7
+          8
         ],
         [
           "imperfections",
-          41
+          37
         ]
       ],
       "date": "26 Dec 2026"
@@ -1303,7 +1303,7 @@
       "entries": [
         [
           "applause",
-          4
+          8
         ]
       ],
       "date": "26 Dec 2026"
