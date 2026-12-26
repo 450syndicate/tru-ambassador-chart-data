@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-26T12:15:57Z",
-  "summary": "26 Dec 2026: official Apple 200 each: US Reggae Songs #46/#116, videos #42/#98/#185; JM Reggae #18/#189, overall #21, videos #75; CA #49/#152, UK #47/#152. Kworb complete Songs both 07:05 EST; PopVortex Mood #43 (timestamp blank). Audiomack JM 200: Mood #139/Not Okay #196; US 199: Top Notch #1/Mood #102; incomplete US retained unconfirmed rows. Shazam 50, Florida #1, Reggae Vibes and French Guiana airplay reconfirmed. Chartoo live security verification; indexed genre snapshots older. Spotify, YouTube national, Amazon, current Deezer/Billboard, iTunes videos, Jamaica airplay and other genre markets not fully verified; prior rows/dates retained.",
+  "checkedAt": "2026-12-26T12:19:36Z",
+  "summary": "26 Dec 2026: official Apple full 200 each: US Reggae Songs #46/#116, videos #42/#98/#185; JM Reggae #18/#189, overall #21, videos #75; CA #49/#152, UK #47/#152. ZA videos 199/200; old rows retained. Kworb complete Songs both 07:05 EST; PopVortex Mood #43 (timestamp blank). Audiomack JM 200: Mood #139/Not Okay #196; US 199: Top Notch #1/Mood #102; unconfirmed US rows retained. Shazam 50, Florida #1, Reggae Vibes and Soundcharts JM/French Guiana verified. Chartoo live security verification; indexed genre snapshots older. Spotify national login required; YouTube US 100 (11–17 Dec) no matches, Jamaica not offered. Amazon, current Deezer/Billboard, iTunes videos and other markets not fully verified; prior dates retained.",
   "rows": [
     {
       "t": "notch",
@@ -5929,7 +5929,7 @@
       "d": null,
       "url": "https://www.soundcharts.com/en/charts/airplay/jamaica",
       "h": false,
-      "notes": "Soundcharts week of 21 Dec 2026; rank and exact credit 450, Damian “Jr. Gong” Marley, Weekday reconfirmed in dated public listing 26 Dec 2026; 3 radio plays, no movement provided."
+      "notes": "Soundcharts week of 21 Dec 2026; #60 and exact 450, Damian “Jr. Gong” Marley, Weekday credit reconfirmed in rendered public chart 26 Dec 2026, 07:16–07:19 EST; 3 radio plays, movement unavailable."
     },
     {
       "t": "days",
