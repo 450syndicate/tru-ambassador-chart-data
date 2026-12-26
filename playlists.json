@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-26T16:19:36Z",
-  "summary": "26 Dec 2026 late morning: 29 of 32 known Spotify playlists fully verified through authorized ordered public catalog reads; 3 changed order. Three long Spotify playlists were partially checked before rate limiting; unverified entries retained. Apple Music All Reggae verified all 144 ordered songs, placements unchanged; four other known Apple Music playlists incomplete due browser timeouts, prior dates retained. Spotify new-placement search returned candidates but no additional verified placements before rate limiting. Playlist order is not chart rank; personalized mixes may vary.",
+  "checkedAt": "2026-12-26T23:23:36Z",
+  "summary": "26 Dec 2026 evening: 24/32 known Spotify playlists fully verified via authorized ordered catalog reads; 4 changed positions (This Is Jamarii, 450, Weekday and Nhance). Mood #36 This Is Weekday. Eight Spotify lists incomplete or unscanned (long playlists or alternate unmapped track IDs); previous entries/dates retained. All five known Apple Music playlists fully inspected (144,98,103,99,100 songs), placements unchanged. Three new Spotify candidates fully checked, no artist matches. Order is playlist placement, not chart rank; personalized mixes may vary.",
   "playlists": [
     {
       "n": "Fever",
@@ -150,39 +150,39 @@
           25
         ],
         [
-          "keeptry",
+          "shalalah",
           26
         ],
         [
-          "nuclear",
+          "somedays",
           27
         ],
         [
-          "tiny",
+          "keeptry",
           28
         ],
         [
-          "shalalah",
+          "people",
           29
         ],
         [
-          "teef",
+          "tiny",
           30
         ],
         [
-          "somedays",
+          "teef",
           31
         ],
         [
-          "realestate",
+          "nuclear",
           32
         ],
         [
-          "people",
+          "style",
           33
         ],
         [
-          "style",
+          "realestate",
           34
         ],
         [
@@ -194,35 +194,35 @@
           36
         ],
         [
-          "fight",
+          "daadaadee",
           37
         ],
         [
-          "daadaadee",
+          "fight",
           38
         ],
         [
-          "foreverevil",
+          "gwaan",
           39
         ],
         [
-          "bounce",
+          "foreverevil",
           40
         ],
         [
-          "everyday",
+          "fuckponhim",
           41
         ],
         [
-          "gwaan",
+          "fvckrystart",
           42
         ],
         [
-          "fvckrystart",
+          "everyday",
           43
         ],
         [
-          "fuckponhim",
+          "bounce",
           44
         ],
         [
@@ -272,11 +272,11 @@
           6
         ],
         [
-          "faith",
+          "demongyal",
           7
         ],
         [
-          "demongyal",
+          "faith",
           8
         ],
         [
@@ -324,19 +324,19 @@
           19
         ],
         [
-          "bounce30",
+          "livenlearn",
           20
         ],
         [
-          "livenlearn",
+          "bounce30",
           21
         ],
         [
-          "nopatience",
+          "dozeoff",
           22
         ],
         [
-          "dozeoff",
+          "nopatience",
           23
         ],
         [
@@ -348,11 +348,11 @@
           25
         ],
         [
-          "levels",
+          "sprinkler",
           26
         ],
         [
-          "sprinkler",
+          "levels",
           27
         ],
         [
@@ -360,11 +360,11 @@
           28
         ],
         [
-          "whatif",
+          "coldstreetspt1",
           29
         ],
         [
-          "coldstreetspt1",
+          "whatif",
           30
         ],
         [
@@ -380,11 +380,11 @@
           33
         ],
         [
-          "overwhelming",
+          "roses",
           34
         ],
         [
-          "roses",
+          "overwhelming",
           35
         ],
         [
@@ -408,11 +408,11 @@
           40
         ],
         [
-          "pleasure",
+          "rumours",
           41
         ],
         [
-          "rumours",
+          "pleasure",
           42
         ],
         [
@@ -480,7 +480,7 @@
         ],
         [
           "good",
-          3
+          2
         ],
         [
           "notch",
@@ -560,15 +560,19 @@
         ],
         [
           "gta",
-          32
+          31
         ],
         [
           "yttb",
           35
         ],
         [
+          "mood",
+          36
+        ],
+        [
           "beastmode",
-          48
+          50
         ]
       ],
       "date": "26 Dec 2026"
@@ -600,7 +604,7 @@
       "date": "26 Dec 2026"
     },
     {
-      "n": "New Dancehall 2026 🇯🇲 — Latest Songs & Riddims",
+      "n": "New Dancehall 2027 🇯🇲 — Latest Songs & Riddims",
       "by": "DJ Fabi Benz",
       "s": "Spotify",
       "url": "https://open.spotify.com/playlist/1AKuDAKQOUSbQ8KKJkrlMi",
@@ -669,7 +673,7 @@
       "entries": [
         [
           "makeit",
-          30
+          31
         ]
       ],
       "date": "26 Dec 2026"
@@ -731,7 +735,7 @@
       "date": "26 Dec 2026"
     },
     {
-      "n": "New Reggae 2026 🇯🇲 — Latest Songs & Riddims",
+      "n": "New Reggae 2027 🇯🇲 — Latest Songs & Riddims",
       "by": "DJ Fabi Benz",
       "s": "Spotify",
       "url": "https://open.spotify.com/playlist/3dPbfev3bJD2GeIwzZZE84",
