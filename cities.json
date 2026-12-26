@@ -1,12 +1,18 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-26T16:19:36Z",
-  "summary": "26 Dec 2026 late morning: official global directory lists 106 City Top 25 playlists. Fully inspected 14 (350 numbered tracks): Kingston, New York City, Miami, London, Toronto, Los Angeles, Atlanta, San Juan, Accra, Birmingham, Lagos, Manchester, Nairobi and Santo Domingo. Sole match: Top Notch by 450 & Weekday #9 Kingston, unchanged. Montréal incomplete; remaining 92 city charts not fully verified this scan. Prior unverified rows and dates retained; no unsupported removals.",
+  "checkedAt": "2026-12-26T16:23:34Z",
+  "summary": "26 Dec 2026 late morning: official Apple Music directory lists 106 City Top 25 playlists; fully inspected 22 (550 individually numbered songs), including Kingston, major US/UK/Canadian and selected African, Asian and European cities. Sole verified match: Top Notch by 450 & Weekday #9 Kingston, unchanged. 84 cities not fully verified this scan (browser timeouts, incomplete row details or not reached); their prior verified positions and dates retained. No unsupported removals.",
   "cityCheck": {
     "checked": [
       "Accra",
       "Atlanta",
+      "Beijing",
+      "Berlin",
       "Birmingham",
+      "Budapest",
+      "Busan",
+      "Cape Town",
+      "Cologne",
       "Kingston",
       "Lagos",
       "London",
@@ -14,10 +20,12 @@
       "Manchester",
       "Miami",
       "Nairobi",
+      "Nashville",
       "New York City",
       "San Juan",
       "Santo Domingo",
-      "Toronto"
+      "Toronto",
+      "Washington, D.C."
     ],
     "date": "26 Dec 2026",
     "url": "https://music.apple.com/us/new/top-charts/city-charts"
