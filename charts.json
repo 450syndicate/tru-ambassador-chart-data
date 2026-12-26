@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-26T16:13:20Z",
-  "summary": "26 Dec 2026: official US and Jamaica Reggae Top Songs full 200 each: Top Notch #46 US/#15 JM, Wild n’ Rich #118 US, No Days Off #165 JM. Kworb complete Songs 10:50 EST (450), 11:05 (Jamarii), unchanged. PopVortex full US iTunes Reggae #50 Mood; Florida radio #1 Good Morning. Chartoo live security verification unresolved; indexed snapshots dated 25 Dec older, prior Modern Dancehall retained. Dated Reggae Vibes/Soundcharts reports still current week; prior dates retained. Other markets, videos, Audiomack, Shazam, Spotify, YouTube, Deezer, Amazon and Billboard not newly fully verified; prior rows/dates retained.",
+  "checkedAt": "2026-12-26T16:20:37Z",
+  "summary": "26 Dec 2026: official US/JM Reggae Top Songs full 200 each: Top Notch #46 US/#15 JM, Wild n’ Rich #118 US, No Days Off #165 JM. Kworb complete Songs 10:50 EST (450), 11:05 (Jamarii), unchanged. PopVortex US iTunes Reggae #50 Mood; Florida radio #1 Good Morning (Observer 23 Dec agrees). Current Reggae Vibes weekly, Soundcharts airplay and Shazam #45 reconfirmed. Chartoo live security check unresolved; indexed US genre/sales/video snapshots older. Other Apple markets/videos not fully reverified; Spotify, YouTube, Audiomack, Deezer, Amazon, Billboard and iTunes videos lacked newer verified complete results. Prior rows and source dates retained.",
   "rows": [
     {
       "t": "notch",
@@ -6685,7 +6685,7 @@
       "d": null,
       "url": "https://www.shazam.com/charts/genre/world/reggae-dancehall",
       "h": false,
-      "notes": "Official global Shazam Reggae/Dancehall chart, all 50 numbered ranks inspected 26 Dec 2026, 10:05–10:16 EST; exact 450 & Weekday credit. No upstream timestamp or verified movement."
+      "notes": "Official global Shazam Reggae/Dancehall chart, all 50 numbered ranks inspected 26 Dec 2026, 10:05–10:16 EST; exact 450 & Weekday credit. No upstream timestamp or verified movement. Indexed official chart crawled 26 Dec also confirms #45; no upstream snapshot timestamp."
     },
     {
       "t": "good",
