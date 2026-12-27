@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-27T19:13:13Z",
-  "summary": "27 Dec: live official Apple US/JM Reggae Songs, US Reggae Videos, JM all-genre Songs each 200/200. Top Notch US #57/JM #21 reggae, JM #23 overall; Wild n' Rich US #124. Good Morning US video #166; No Days Off departed. Live Kworb complete Songs both 14:05 EST: 31 non-JM placements, including Top Notch Bermuda #20, Turks & Caicos #13; albums excluded. Chartoo live security verification incomplete; indexed US Apple charts older, iTunes reggae partial, Modern Dancehall stale; PopVortex partial. Weekly Reggae Vibes and French Guiana airplay reconfirmed; Florida rank column blank, Observer #1 (23 Dec). Other UK/CA, Audiomack, Shazam, Spotify, YouTube, Deezer, Amazon, Billboard, iTunes video rows not fully reverified; retained. 499 history/63 current.",
+  "checkedAt": "2026-12-27T19:16:57Z",
+  "summary": "27 Dec: official Apple US/JM/UK/CA Reggae Songs, US Reggae Videos, JM all-genre Songs each 200/200. Top Notch US #57/JM #21/UK #52/CA #49 reggae, JM #23 overall; Wild n' Rich US #124. Good Morning US video #166; No Days Off departed. Live Kworb complete Songs both 14:05 EST: 31 non-JM placements, Top Notch Bermuda #20, Turks & Caicos #13; albums excluded. Chartoo live security verification incomplete; indexed Apple older, iTunes reggae partial, Modern Dancehall stale; PopVortex partial. Weekly Reggae Vibes and French Guiana airplay reconfirmed; Florida rank column blank, Observer #1 (23 Dec). Audiomack, Shazam, Spotify, YouTube, Deezer, Amazon, Billboard, other radio/iTunes video checks incomplete; prior rows retained. 499 history/63 current.",
   "rows": [
     {
       "t": "good",
@@ -4529,18 +4529,6 @@
     },
     {
       "t": "notch",
-      "r": 90,
-      "s": "iTunes",
-      "c": "Reggae Top Songs",
-      "l": "United States",
-      "date": "21 Dec 2026",
-      "d": null,
-      "url": "https://www.popvortex.com/music/charts/top-reggae-songs.php",
-      "h": true,
-      "notes": "PopVortex rendered US iTunes Reggae Top 100 fully inspected 21 Dec 2026, 19:10–19:16 EST: Top Notch, 450 & Weekday, #90 unchanged. No displayed upstream timestamp or verified movement. Paid downloads."
-    },
-    {
-      "t": "notch",
       "r": 83,
       "s": "iTunes",
       "c": "Reggae Top Songs",
@@ -5992,6 +5980,18 @@
       "notes": "Official United States Reggae Top Music Videos: 200/200 consecutive ranks inspected 27 Dec 2026, 13:09–13:10 EST. Exact credit: Jamarii, 450 & Weekday. No upstream timestamp or verified signed movement. Chartoo indexed 2026-12-27 05:02:22 (timezone unspecified) conflicts (#127); official source preferred, live security verification incomplete."
     },
     {
+      "t": "notch",
+      "r": 50,
+      "s": "Apple Music",
+      "c": "Reggae Top Songs",
+      "l": "Canada",
+      "date": "27 Dec 2026",
+      "d": null,
+      "url": "https://music.apple.com/ca/new/top-charts/songs/?genreId=24",
+      "h": true,
+      "notes": "Official Canada Reggae Top Songs: 200/200 consecutive ranks inspected 27 Dec 2026, 13:13 EST. Exact credit: 450 and Weekday. No upstream timestamp or verified signed movement."
+    },
+    {
       "t": "badgyalremix",
       "r": 185,
       "s": "Apple Music",
@@ -6181,7 +6181,7 @@
       "d": null,
       "url": "https://music.apple.com/gb/new/top-charts/songs/?genreId=24",
       "h": false,
-      "notes": "Official United Kingdom Reggae Top Songs: 200/200 consecutive ranks inspected 27 Dec 2026, 13:12–13:13 EST. Exact credit: 450 & Weekday. No upstream timestamp or verified signed movement."
+      "notes": "Official United Kingdom Reggae Top Songs: all 200 consecutive ranks inspected 27 Dec 2026 during 14:14–14:16 EST scan. Exact credit: 450 & Weekday. Observation interval only; no upstream timestamp or verified signed movement."
     },
     {
       "t": "wild",
@@ -6193,11 +6193,11 @@
       "d": null,
       "url": "https://music.apple.com/gb/new/top-charts/songs/?genreId=24",
       "h": false,
-      "notes": "Official United Kingdom Reggae Top Songs: 200/200 consecutive ranks inspected 27 Dec 2026, 13:12–13:13 EST. Exact credit: 450 & Weekday. No upstream timestamp or verified signed movement."
+      "notes": "Official United Kingdom Reggae Top Songs: all 200 consecutive ranks inspected 27 Dec 2026 during 14:14–14:16 EST scan. Exact credit: 450 & Weekday. Observation interval only; no upstream timestamp or verified signed movement."
     },
     {
       "t": "notch",
-      "r": 50,
+      "r": 49,
       "s": "Apple Music",
       "c": "Reggae Top Songs",
       "l": "Canada",
@@ -6205,7 +6205,7 @@
       "d": null,
       "url": "https://music.apple.com/ca/new/top-charts/songs/?genreId=24",
       "h": false,
-      "notes": "Official Canada Reggae Top Songs: 200/200 consecutive ranks inspected 27 Dec 2026, 13:13 EST. Exact credit: 450 and Weekday. No upstream timestamp or verified signed movement."
+      "notes": "Official Canada Reggae Top Songs: all 200 consecutive ranks inspected 27 Dec 2026 during 14:14–14:16 EST scan. Exact credit: 450 and Weekday. Observation interval only; no upstream timestamp or verified signed movement."
     },
     {
       "t": "wild",
@@ -6217,7 +6217,7 @@
       "d": null,
       "url": "https://music.apple.com/ca/new/top-charts/songs/?genreId=24",
       "h": false,
-      "notes": "Official Canada Reggae Top Songs: 200/200 consecutive ranks inspected 27 Dec 2026, 13:13 EST. Exact credit: 450 & Weekday. No upstream timestamp or verified signed movement."
+      "notes": "Official Canada Reggae Top Songs: all 200 consecutive ranks inspected 27 Dec 2026 during 14:14–14:16 EST scan. Exact credit: 450 & Weekday. Observation interval only; no upstream timestamp or verified signed movement."
     },
     {
       "t": "notch",
