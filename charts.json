@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-27T13:16:13Z",
-  "summary": "27 Dec 2026: official Apple US/JM Reggae and JM all-genre 200/200 each; Top Notch #56 US, #21 JM, #23 JM all-genre; Wild n' Rich #127 US. Kworb live complete Songs both 08:05 EST: 27 non-JM placements, five iTunes ranks changed; official JM preferred. Chartoo live verification incomplete, indexed older; PopVortex security check; US Reggae/Modern Dancehall sales/video data retained. Soundcharts weekly airplay and Reggae Vibes reconfirmed; Florida listing unnumbered, Observer 23 Dec #1. Shazam indexed #46 vs prior live #45 (unverified freshness). UK/CA genres, Apple videos, Spotify, YouTube, Audiomack, Deezer, Amazon, Billboard, other markets not fully reverified; old dates retained. 475 history/61 current.",
+  "checkedAt": "2026-12-27T13:22:52Z",
+  "summary": "27 Dec 2026: Apple US/JM Reggae and JM all-genre 200/200; Top Notch #56 US, #21 JM, #23 JM all-genre; Wild n' Rich #127 US. US Reggae videos 200/200: No Days Off #161. Kworb complete Songs both 08:05 EST: 27 non-JM placements, five iTunes changes; official JM preferred. Shazam global 50/50: Top Notch #46. US PopVortex Reggae sales 100/100 no matches. Florida station #1 Good Morning; Observer 23 Dec corroborates. Soundcharts and Reggae Vibes reconfirmed. Chartoo live verification incomplete, indexed older; prior sales/video dates retained where unavailable. UK/CA genres, other Apple videos, Spotify, YouTube, Audiomack, Deezer, Amazon, Billboard, other markets not fully reverified; prior dates retained. 477 history/61 current.",
   "rows": [
     {
       "t": "good",
@@ -5797,11 +5797,11 @@
       "d": null,
       "url": "https://voiceofthecaribbean.com/",
       "h": false,
-      "notes": "Station's complete 20 sequential numbered rows inspected 27 Dec 2026, 05:09–05:10 EST; exact Good Morning, 450 Ft. Damian “Jr. Gong” Marley. Jamaica Observer 23 Dec 2026 corroborates. No upstream timestamp or verified movement."
+      "notes": "Station's ranked #1 Good Morning, 450 Ft. Damian Marley, reconfirmed live 27 Dec 2026 (previous complete 20 ranked rows inspected 05:09–05:10 EST); Jamaica Observer 23 Dec corroborates. No upstream timestamp or verified movement."
     },
     {
       "t": "notch",
-      "r": 45,
+      "r": 46,
       "s": "Shazam",
       "c": "Reggae/Dancehall Top 50",
       "l": "Global",
@@ -5809,7 +5809,7 @@
       "d": null,
       "url": "https://www.shazam.com/charts/genre/world/reggae-dancehall",
       "h": false,
-      "notes": "Official global Reggae/Dancehall Top 50; all 50 consecutive entries inspected 27 Dec 2026 during 07:03–07:14 EST check. Exact credit: 450 & Weekday. No upstream timestamp or verified movement."
+      "notes": "Official global Reggae/Dancehall Top 50; all 50 consecutive ranks inspected 27 Dec 2026, approximately 08:18–08:19 EST; exact 450 & Weekday credit. No upstream timestamp or verified movement."
     },
     {
       "t": "notch",
@@ -6017,7 +6017,7 @@
     },
     {
       "t": "days",
-      "r": 127,
+      "r": 161,
       "s": "Apple Music",
       "c": "Reggae Top Music Videos",
       "l": "United States",
@@ -6025,7 +6025,7 @@
       "d": null,
       "url": "https://music.apple.com/us/new/top-charts/music-videos/?genreId=24",
       "h": false,
-      "notes": "Official United States Reggae Top Music Videos; all 200 consecutive numbered entries inspected 27 Dec 2026 during 07:03–07:14 EST check. Exact credit: Jamarii, 450 & Weekday. Observation interval only; no upstream timestamp or independently verified movement. Chartoo live verification loop; indexed snapshot 2026-12-27 05:02:22 lacks consistent corroboration, so no movement used."
+      "notes": "Official United States Reggae Top Music Videos; all 200 numbered entries inspected 27 Dec 2026, 08:20–08:22 EST; exact Jamarii, 450 & Weekday credit. No upstream timestamp or independently verified movement; earlier indexed Chartoo snapshot not used."
     },
     {
       "t": "days",
@@ -6434,6 +6434,30 @@
       "url": "https://kworb.net/itunes/artist/450.html",
       "h": true,
       "notes": "Kworb rendered 450 2026-12-27 06:50 EST; complete Songs listing, all services and markets, albums excluded. Signed 24-hour movement displayed."
+    },
+    {
+      "t": "notch",
+      "r": 45,
+      "s": "Shazam",
+      "c": "Reggae/Dancehall Top 50",
+      "l": "Global",
+      "date": "27 Dec 2026",
+      "d": null,
+      "url": "https://www.shazam.com/charts/genre/world/reggae-dancehall",
+      "h": true,
+      "notes": "Official global Reggae/Dancehall Top 50; all 50 consecutive entries inspected 27 Dec 2026 during 07:03–07:14 EST check. Exact credit: 450 & Weekday. No upstream timestamp or verified movement."
+    },
+    {
+      "t": "days",
+      "r": 127,
+      "s": "Apple Music",
+      "c": "Reggae Top Music Videos",
+      "l": "United States",
+      "date": "27 Dec 2026",
+      "d": null,
+      "url": "https://music.apple.com/us/new/top-charts/music-videos/?genreId=24",
+      "h": true,
+      "notes": "Official United States Reggae Top Music Videos; all 200 consecutive numbered entries inspected 27 Dec 2026 during 07:03–07:14 EST check. Exact credit: Jamarii, 450 & Weekday. Observation interval only; no upstream timestamp or independently verified movement. Chartoo live verification loop; indexed snapshot 2026-12-27 05:02:22 lacks consistent corroboration, so no movement used."
     }
   ]
 }
