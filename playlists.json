@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-27T13:17:25Z",
-  "summary": "27 Dec 2026: authorized Spotify ordered reads fully mapped 25/32 known playlists; four personalized Mix orders changed. Seven lists had alternate unmapped track IDs, retained prior entries/dates. All 5 known Apple Music playlists fully inspected (144, 98, 103, 99, 100 songs), order unchanged. Checked 10 additional public Spotify candidates: 7 complete, 3 partial; added 2 with exact catalog matches (15 ordered placements on one, 3 confirmed with null order on the filtered list). Unmapped tracks excluded; no new Apple placement verified. Personalized mixes may vary. Playlist order is not chart rank.",
+  "checkedAt": "2026-12-27T20:19:38Z",
+  "summary": "27 Dec 2026: authorized Spotify ordered reads: 25/34 known playlists fully mapped, 9 retained with previous dates because of artist-track IDs not mapped to catalog or availability filtering. Checked all 5 Apple Music playlists, full ordered counts 144/98/103/99/100; placements unchanged. 4 known playlist order changes. 8 additional Spotify discovery candidates fully checked, no exact catalog matches; public Apple search surfaced existing playlist IDs only. No new placements published without verification. Playlist order is not chart rank; personalized Mix orders can vary.",
   "playlists": [
     {
       "n": "Fever",
@@ -70,11 +70,11 @@
           5
         ],
         [
-          "staytonight",
+          "guestlist",
           6
         ],
         [
-          "guestlist",
+          "staytonight",
           7
         ],
         [
@@ -86,11 +86,11 @@
           9
         ],
         [
-          "makeit",
+          "gta",
           10
         ],
         [
-          "gta",
+          "makeit",
           11
         ],
         [
@@ -102,11 +102,11 @@
           13
         ],
         [
-          "yttb",
+          "noescape",
           14
         ],
         [
-          "noescape",
+          "yttb",
           15
         ],
         [
@@ -154,11 +154,11 @@
           26
         ],
         [
-          "somedays",
+          "keeptry",
           27
         ],
         [
-          "keeptry",
+          "somedays",
           28
         ],
         [
@@ -166,15 +166,15 @@
           29
         ],
         [
-          "tiny",
+          "nuclear",
           30
         ],
         [
-          "teef",
+          "tiny",
           31
         ],
         [
-          "nuclear",
+          "teef",
           32
         ],
         [
@@ -186,11 +186,11 @@
           34
         ],
         [
-          "solidasarock",
+          "purpose",
           35
         ],
         [
-          "purpose",
+          "solidasarock",
           36
         ],
         [
@@ -198,19 +198,19 @@
           37
         ],
         [
-          "fight",
+          "gwaan",
           38
         ],
         [
-          "gwaan",
+          "fight",
           39
         ],
         [
-          "foreverevil",
+          "fuckponhim",
           40
         ],
         [
-          "fuckponhim",
+          "foreverevil",
           41
         ],
         [
@@ -218,7 +218,7 @@
           42
         ],
         [
-          "everyday",
+          "mytype",
           43
         ],
         [
@@ -226,7 +226,7 @@
           44
         ],
         [
-          "mytype",
+          "everyday",
           45
         ],
         [
@@ -484,7 +484,7 @@
         ],
         [
           "notch",
-          5
+          4
         ],
         [
           "world",
@@ -559,20 +559,20 @@
           26
         ],
         [
+          "mood",
+          27
+        ],
+        [
           "gta",
-          31
+          32
         ],
         [
           "yttb",
-          35
-        ],
-        [
-          "mood",
           36
         ],
         [
           "beastmode",
-          50
+          49
         ]
       ],
       "date": "27 Dec 2026"
@@ -612,27 +612,27 @@
       "entries": [
         [
           "days",
-          39
+          40
         ],
         [
           "good",
-          44
+          45
         ],
         [
           "remix",
-          94
+          98
         ],
         [
           "selfworth",
-          127
+          131
         ],
         [
           "rbfeatshenseea450",
-          139
+          143
         ],
         [
           "notch",
-          150
+          154
         ]
       ],
       "date": "27 Dec 2026"
@@ -673,7 +673,7 @@
       "entries": [
         [
           "makeit",
-          31
+          30
         ]
       ],
       "date": "27 Dec 2026"
