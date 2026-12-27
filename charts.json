@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-27T07:16:12Z",
-  "summary": "27 Dec 2026: official Apple US/JM Reggae songs/videos each 200/200. US Top Notch #56, Wild n' Rich #126; JM Top Notch #18, No Days Off #198. Kworb complete Songs 450 01:50 EST/Jamarii 01:35: 29 positions, updated signed movement. Audiomack JM 200/200, US 199/200; Top Notch US #1. Shazam 50/50 #45; Florida radio 20/20 #1 Good Morning; dated Reggae Vibes/Soundcharts reconfirmed. PopVortex 100/100 no matches. Chartoo security check incomplete; conflicting indexed snapshots (Modern Dancehall #7 Mood at 17:42:13 Dec 26 partial), prior complete ranks retained. UK/CA, Spotify/YouTube standalone, Deezer, Amazon, Billboard and iTunes videos not fully verified; prior rows/dates retained. 442 history/64 current.",
+  "checkedAt": "2026-12-27T07:21:36Z",
+  "summary": "27 Dec 2026: Apple official Reggae songs US/JM/UK/CA and videos US/JM all 200/200; Top Notch #56 US, #18 JM, #49 UK/CA. National songs US/JM 200/200: Top Notch #20 JM, no US matches. Kworb both complete Songs 01:50/01:35 EST, 29 positions; newer official JM supersedes. Audiomack JM 200/200, US 199/200 (Top Notch #1 US). Shazam 50/50 #45; Florida radio 20/20 #1 Good Morning; weekly Reggae Vibes/Soundcharts reconfirmed. PopVortex US iTunes 100/100 no matches. Chartoo verification incomplete, indexed snapshots inconsistent/partial; prior complete ranks retained. Standalone Spotify/YouTube, Deezer, Amazon, Billboard, iTunes videos and other markets incomplete; prior rows/dates retained. 445 history/64 current.",
   "rows": [
     {
       "t": "good",
@@ -5308,6 +5308,42 @@
       "notes": "Official Jamaica Reggae Top 200 songs: all 200 consecutive numbered entries inspected 27 Dec 2026, 01:07–01:11 EST; exact credit: 450 and Weekday. Observation interval only; no upstream timestamp or verified signed movement."
     },
     {
+      "t": "notch",
+      "r": 48,
+      "s": "Apple Music",
+      "c": "Reggae Top Songs",
+      "l": "Canada",
+      "date": "27 Dec 2026",
+      "d": null,
+      "url": "https://music.apple.com/ca/new/top-charts/songs/?genreId=24",
+      "h": true,
+      "notes": "Official Canada Reggae Top 200 songs: all 200 ordered ranks inspected 27 Dec 2026, 00:06–00:14 EST; exact credit: 450 and Weekday. Observation interval only; no upstream timestamp or verified signed movement."
+    },
+    {
+      "t": "notch",
+      "r": 17,
+      "s": "Apple Music",
+      "c": "Top Songs",
+      "l": "Jamaica",
+      "date": "27 Dec 2026",
+      "d": 10,
+      "url": "https://kworb.net/itunes/artist/450.html",
+      "h": true,
+      "notes": "Kworb rendered 450 2026-12-27 01:50 EST; complete Songs listing, all services and markets; albums excluded. Signed 24-hour movement displayed."
+    },
+    {
+      "t": "days",
+      "r": 152,
+      "s": "Apple Music",
+      "c": "Top Songs",
+      "l": "Jamaica",
+      "date": "27 Dec 2026",
+      "d": null,
+      "url": "https://kworb.net/itunes/artist/450.html",
+      "h": true,
+      "notes": "Kworb rendered 450 2026-12-27 01:50 EST (Jamarii 2026-12-27 01:35 EST corroborates); complete Songs listing, all services and markets; albums excluded. NE in 24-hour comparison; not confirmed debut."
+    },
+    {
       "t": "badgyalremix",
       "r": 185,
       "s": "Apple Music",
@@ -5593,11 +5629,11 @@
       "d": null,
       "url": "https://music.apple.com/gb/new/top-charts/songs/?genreId=24",
       "h": false,
-      "notes": "Official United Kingdom Reggae Top 200 songs: all 200 ordered ranks inspected 27 Dec 2026, 00:06–00:14 EST; exact credit: 450 & Weekday. Observation interval only; no upstream timestamp or verified signed movement."
+      "notes": "Official United Kingdom Reggae Top 200 songs: all 200 consecutive numbered entries inspected 27 Dec 2026, 02:17–02:21 EST; exact credit: 450 & Weekday. No upstream timestamp or verified signed movement."
     },
     {
       "t": "notch",
-      "r": 48,
+      "r": 49,
       "s": "Apple Music",
       "c": "Reggae Top Songs",
       "l": "Canada",
@@ -5605,7 +5641,7 @@
       "d": null,
       "url": "https://music.apple.com/ca/new/top-charts/songs/?genreId=24",
       "h": false,
-      "notes": "Official Canada Reggae Top 200 songs: all 200 ordered ranks inspected 27 Dec 2026, 00:06–00:14 EST; exact credit: 450 and Weekday. Observation interval only; no upstream timestamp or verified signed movement."
+      "notes": "Official Canada Reggae Top 200 songs: all 200 consecutive numbered entries inspected 27 Dec 2026, 02:17–02:21 EST; exact credit: 450 and Weekday. No upstream timestamp or verified signed movement."
     },
     {
       "t": "wild",
@@ -5617,7 +5653,7 @@
       "d": null,
       "url": "https://music.apple.com/ca/new/top-charts/songs/?genreId=24",
       "h": false,
-      "notes": "Official Canada Reggae Top 200 songs: all 200 ordered ranks inspected 27 Dec 2026, 00:06–00:14 EST; exact credit: 450 & Weekday. Observation interval only; no upstream timestamp or verified signed movement."
+      "notes": "Official Canada Reggae Top 200 songs: all 200 consecutive numbered entries inspected 27 Dec 2026, 02:17–02:21 EST; exact credit: 450 & Weekday. No upstream timestamp or verified signed movement."
     },
     {
       "t": "good",
@@ -5729,15 +5765,15 @@
     },
     {
       "t": "notch",
-      "r": 17,
+      "r": 20,
       "s": "Apple Music",
       "c": "Top Songs",
       "l": "Jamaica",
       "date": "27 Dec 2026",
-      "d": 10,
-      "url": "https://kworb.net/itunes/artist/450.html",
+      "d": null,
+      "url": "https://music.apple.com/jm/new/top-charts/songs/",
       "h": false,
-      "notes": "Kworb rendered 450 2026-12-27 01:50 EST; complete Songs listing, all services and markets; albums excluded. Signed 24-hour movement displayed."
+      "notes": "Official Jamaica all-genre Top 200 songs: all 200 consecutive numbered entries inspected 27 Dec 2026, 02:17–02:21 EST; exact credit 450 and Weekday. Official observed ranking supersedes Kworb 01:50 EST #17; no upstream timestamp or separately verified movement."
     },
     {
       "t": "notch",
@@ -5956,18 +5992,6 @@
       "notes": "Kworb rendered 450 2026-12-27 01:50 EST (Jamarii 2026-12-27 01:35 EST corroborates); complete Songs listing, all services and markets; albums excluded. Signed 24-hour movement displayed."
     },
     {
-      "t": "days",
-      "r": 152,
-      "s": "Apple Music",
-      "c": "Top Songs",
-      "l": "Jamaica",
-      "date": "27 Dec 2026",
-      "d": null,
-      "url": "https://kworb.net/itunes/artist/450.html",
-      "h": false,
-      "notes": "Kworb rendered 450 2026-12-27 01:50 EST (Jamarii 2026-12-27 01:35 EST corroborates); complete Songs listing, all services and markets; albums excluded. NE in 24-hour comparison; not confirmed debut."
-    },
-    {
       "t": "journey",
       "r": 67,
       "s": "Apple Music",
@@ -6074,6 +6098,18 @@
       "url": "https://kworb.net/itunes/artist/450.html",
       "h": false,
       "notes": "Kworb rendered 450 2026-12-27 01:50 EST; complete Songs listing, all services and markets; albums excluded. NE in 24-hour comparison; not confirmed debut."
+    },
+    {
+      "t": "notch",
+      "r": 49,
+      "s": "Apple Music",
+      "c": "Reggae Top Songs",
+      "l": "United Kingdom",
+      "date": "27 Dec 2026",
+      "d": null,
+      "url": "https://music.apple.com/gb/new/top-charts/songs/?genreId=24",
+      "h": false,
+      "notes": "Official United Kingdom Reggae Top 200 songs: all 200 consecutive numbered entries inspected 27 Dec 2026, 02:17–02:21 EST; exact credit: 450 and Weekday. No upstream timestamp or verified signed movement."
     }
   ]
 }
