@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-27T13:22:52Z",
-  "summary": "27 Dec 2026: Apple US/JM Reggae and JM all-genre 200/200; Top Notch #56 US, #21 JM, #23 JM all-genre; Wild n' Rich #127 US. US Reggae videos 200/200: No Days Off #161. Kworb complete Songs both 08:05 EST: 27 non-JM placements, five iTunes changes; official JM preferred. Shazam global 50/50: Top Notch #46. US PopVortex Reggae sales 100/100 no matches. Florida station #1 Good Morning; Observer 23 Dec corroborates. Soundcharts and Reggae Vibes reconfirmed. Chartoo live verification incomplete, indexed older; prior sales/video dates retained where unavailable. UK/CA genres, other Apple videos, Spotify, YouTube, Audiomack, Deezer, Amazon, Billboard, other markets not fully reverified; prior dates retained. 477 history/61 current.",
+  "checkedAt": "2026-12-27T14:17:37Z",
+  "summary": "27 Dec 2026: official US/JM Reggae songs 200/200: Top Notch #57 US, #21 JM; Wild n' Rich #125 US. US Reggae videos 199/200 (#122 uncaptured): No Days Off #161. Kworb complete Songs 450 08:50, Jamarii 08:05 EST: 27 non-JM placements unchanged. PopVortex US Reggae sales 100/100 no matches. Florida radio #1 Good Morning; Observer 23 Dec, Soundcharts and Reggae Vibes corroborated. Chartoo live security check incomplete; indexed US songs/videos, iTunes Reggae/Modern Dancehall and CA older, not substituted. Jamaica all-genre scan incomplete; retained earlier official rows. Shazam indexed snapshot uncertain; UK/CA, other videos, Spotify, YouTube, Audiomack, Deezer, Amazon, Billboard unverified; prior dates retained. 479 history/61 current.",
   "rows": [
     {
       "t": "good",
@@ -5797,7 +5797,7 @@
       "d": null,
       "url": "https://voiceofthecaribbean.com/",
       "h": false,
-      "notes": "Station's ranked #1 Good Morning, 450 Ft. Damian Marley, reconfirmed live 27 Dec 2026 (previous complete 20 ranked rows inspected 05:09–05:10 EST); Jamaica Observer 23 Dec corroborates. No upstream timestamp or verified movement."
+      "notes": "Station's complete 20 ranked rows inspected 27 Dec 2026, approximately 09:15 EST: #1 Good Morning, 450 Ft. Damian “Jr. Gong” Marley; Jamaica Observer 23 Dec corroborates. No upstream timestamp or verified movement."
     },
     {
       "t": "notch",
@@ -5940,7 +5940,7 @@
       "date": "27 Dec 2026",
       "d": null,
       "url": "https://music.apple.com/us/new/top-charts/songs/?genreId=24",
-      "h": false,
+      "h": true,
       "notes": "Official United States Reggae Top Songs; all 200 consecutive ordered entries inspected 27 Dec 2026 during 08:04–08:06 EST. Exact credit: 450 & Weekday. Observation interval only; no upstream timestamp or independently verified movement. Chartoo live security verification incomplete; indexed 2026-12-26 05:02:08/20:29:40 snapshots older."
     },
     {
@@ -5952,7 +5952,7 @@
       "date": "27 Dec 2026",
       "d": null,
       "url": "https://music.apple.com/us/new/top-charts/songs/?genreId=24",
-      "h": false,
+      "h": true,
       "notes": "Official United States Reggae Top Songs; all 200 consecutive ordered entries inspected 27 Dec 2026 during 08:04–08:06 EST. Exact credit: 450 & Weekday. Observation interval only; no upstream timestamp or independently verified movement. Chartoo live security verification incomplete; indexed 2026-12-26 05:02:08/20:29:40 snapshots older."
     },
     {
@@ -5965,7 +5965,7 @@
       "d": null,
       "url": "https://music.apple.com/jm/new/top-charts/songs/?genreId=24",
       "h": false,
-      "notes": "Official Jamaica Reggae Top Songs; all 200 consecutive ordered entries inspected 27 Dec 2026 during 08:13–08:15 EST. Exact credit: 450 & Weekday. Observation interval only; no upstream timestamp or independently verified movement."
+      "notes": "Official Jamaica Reggae Top Songs, all 200 consecutive ranked songs inspected 27 Dec 2026 approximately 09:14 EST. Exact credit 450 and Weekday. Observation only; no upstream timestamp or verified signed movement."
     },
     {
       "t": "notch",
@@ -6025,7 +6025,7 @@
       "d": null,
       "url": "https://music.apple.com/us/new/top-charts/music-videos/?genreId=24",
       "h": false,
-      "notes": "Official United States Reggae Top Music Videos; all 200 numbered entries inspected 27 Dec 2026, 08:20–08:22 EST; exact Jamarii, 450 & Weekday credit. No upstream timestamp or independently verified movement; earlier indexed Chartoo snapshot not used."
+      "notes": "Official United States Reggae video chart, 199/200 ranked entries inspected 27 Dec 2026 approximately 09:12–09:14 EST (rank 122 not captured). Exact credit Jamarii, 450 & Weekday. No upstream timestamp or verified signed movement; Chartoo indexed 26 Dec 17:02:34 is older."
     },
     {
       "t": "days",
@@ -6061,7 +6061,7 @@
       "d": 9,
       "url": "https://kworb.net/itunes/artist/450.html",
       "h": false,
-      "notes": "Kworb rendered 450 snapshot 2026-12-27 08:05 EST; complete Songs listing, all services and markets; albums excluded. Signed 24-hour movement displayed."
+      "notes": "Kworb rendered 450 snapshot 2026-12-27 08:50 EST; complete rendered Songs listing, all services and markets; albums excluded. Signed 24-hour movement displayed."
     },
     {
       "t": "notch",
@@ -6073,7 +6073,7 @@
       "d": -4,
       "url": "https://kworb.net/itunes/artist/450.html",
       "h": false,
-      "notes": "Kworb rendered 450 snapshot 2026-12-27 08:05 EST; complete Songs listing, all services and markets; albums excluded. Signed 24-hour movement displayed."
+      "notes": "Kworb rendered 450 snapshot 2026-12-27 08:50 EST; complete rendered Songs listing, all services and markets; albums excluded. Signed 24-hour movement displayed."
     },
     {
       "t": "notch",
@@ -6085,7 +6085,7 @@
       "d": -6,
       "url": "https://kworb.net/itunes/artist/450.html",
       "h": false,
-      "notes": "Kworb rendered 450 snapshot 2026-12-27 08:05 EST; complete Songs listing, all services and markets; albums excluded. Signed 24-hour movement displayed."
+      "notes": "Kworb rendered 450 snapshot 2026-12-27 08:50 EST; complete rendered Songs listing, all services and markets; albums excluded. Signed 24-hour movement displayed."
     },
     {
       "t": "notch",
@@ -6097,7 +6097,7 @@
       "d": -50,
       "url": "https://kworb.net/itunes/artist/450.html",
       "h": false,
-      "notes": "Kworb rendered 450 snapshot 2026-12-27 08:05 EST; complete Songs listing, all services and markets; albums excluded. Signed 24-hour movement displayed."
+      "notes": "Kworb rendered 450 snapshot 2026-12-27 08:50 EST; complete rendered Songs listing, all services and markets; albums excluded. Signed 24-hour movement displayed."
     },
     {
       "t": "notch",
@@ -6109,7 +6109,7 @@
       "d": 23,
       "url": "https://kworb.net/itunes/artist/450.html",
       "h": false,
-      "notes": "Kworb rendered 450 snapshot 2026-12-27 08:05 EST; complete Songs listing, all services and markets; albums excluded. Signed 24-hour movement displayed."
+      "notes": "Kworb rendered 450 snapshot 2026-12-27 08:50 EST; complete rendered Songs listing, all services and markets; albums excluded. Signed 24-hour movement displayed."
     },
     {
       "t": "notch",
@@ -6121,7 +6121,7 @@
       "d": 65,
       "url": "https://kworb.net/itunes/artist/450.html",
       "h": false,
-      "notes": "Kworb rendered 450 snapshot 2026-12-27 08:05 EST; complete Songs listing, all services and markets; albums excluded. Signed 24-hour movement displayed."
+      "notes": "Kworb rendered 450 snapshot 2026-12-27 08:50 EST; complete rendered Songs listing, all services and markets; albums excluded. Signed 24-hour movement displayed."
     },
     {
       "t": "notch",
@@ -6133,7 +6133,7 @@
       "d": 5,
       "url": "https://kworb.net/itunes/artist/450.html",
       "h": false,
-      "notes": "Kworb rendered 450 snapshot 2026-12-27 08:05 EST; complete Songs listing, all services and markets; albums excluded. Signed 24-hour movement displayed."
+      "notes": "Kworb rendered 450 snapshot 2026-12-27 08:50 EST; complete rendered Songs listing, all services and markets; albums excluded. Signed 24-hour movement displayed."
     },
     {
       "t": "notch",
@@ -6145,7 +6145,7 @@
       "d": null,
       "url": "https://kworb.net/itunes/artist/450.html",
       "h": false,
-      "notes": "Kworb rendered 450 snapshot 2026-12-27 08:05 EST; complete Songs listing, all services and markets; albums excluded. NE in 24-hour comparison, not confirmed chart debut."
+      "notes": "Kworb rendered 450 snapshot 2026-12-27 08:50 EST; complete rendered Songs listing, all services and markets; albums excluded. NE in 24-hour comparison, not confirmed chart debut."
     },
     {
       "t": "notch",
@@ -6157,7 +6157,7 @@
       "d": null,
       "url": "https://kworb.net/itunes/artist/450.html",
       "h": false,
-      "notes": "Kworb rendered 450 snapshot 2026-12-27 08:05 EST; complete Songs listing, all services and markets; albums excluded. NE in 24-hour comparison, not confirmed chart debut."
+      "notes": "Kworb rendered 450 snapshot 2026-12-27 08:50 EST; complete rendered Songs listing, all services and markets; albums excluded. NE in 24-hour comparison, not confirmed chart debut."
     },
     {
       "t": "notch",
@@ -6169,7 +6169,7 @@
       "d": 20,
       "url": "https://kworb.net/itunes/artist/450.html",
       "h": false,
-      "notes": "Kworb rendered 450 snapshot 2026-12-27 08:05 EST; complete Songs listing, all services and markets; albums excluded. Signed 24-hour movement displayed."
+      "notes": "Kworb rendered 450 snapshot 2026-12-27 08:50 EST; complete rendered Songs listing, all services and markets; albums excluded. Signed 24-hour movement displayed."
     },
     {
       "t": "notch",
@@ -6181,7 +6181,7 @@
       "d": -6,
       "url": "https://kworb.net/itunes/artist/450.html",
       "h": false,
-      "notes": "Kworb rendered 450 snapshot 2026-12-27 08:05 EST; complete Songs listing, all services and markets; albums excluded. Signed 24-hour movement displayed."
+      "notes": "Kworb rendered 450 snapshot 2026-12-27 08:50 EST; complete rendered Songs listing, all services and markets; albums excluded. Signed 24-hour movement displayed."
     },
     {
       "t": "notch",
@@ -6193,7 +6193,7 @@
       "d": -8,
       "url": "https://kworb.net/itunes/artist/450.html",
       "h": false,
-      "notes": "Kworb rendered 450 snapshot 2026-12-27 08:05 EST; complete Songs listing, all services and markets; albums excluded. Signed 24-hour movement displayed."
+      "notes": "Kworb rendered 450 snapshot 2026-12-27 08:50 EST; complete rendered Songs listing, all services and markets; albums excluded. Signed 24-hour movement displayed."
     },
     {
       "t": "notch",
@@ -6205,7 +6205,7 @@
       "d": -8,
       "url": "https://kworb.net/itunes/artist/450.html",
       "h": false,
-      "notes": "Kworb rendered 450 snapshot 2026-12-27 08:05 EST; complete Songs listing, all services and markets; albums excluded. Signed 24-hour movement displayed."
+      "notes": "Kworb rendered 450 snapshot 2026-12-27 08:50 EST; complete rendered Songs listing, all services and markets; albums excluded. Signed 24-hour movement displayed."
     },
     {
       "t": "notch",
@@ -6217,7 +6217,7 @@
       "d": -26,
       "url": "https://kworb.net/itunes/artist/450.html",
       "h": false,
-      "notes": "Kworb rendered 450 snapshot 2026-12-27 08:05 EST; complete Songs listing, all services and markets; albums excluded. Signed 24-hour movement displayed."
+      "notes": "Kworb rendered 450 snapshot 2026-12-27 08:50 EST; complete rendered Songs listing, all services and markets; albums excluded. Signed 24-hour movement displayed."
     },
     {
       "t": "good",
@@ -6229,7 +6229,7 @@
       "d": null,
       "url": "https://kworb.net/itunes/artist/450.html",
       "h": false,
-      "notes": "Kworb rendered 450 snapshot 2026-12-27 08:05 EST; complete Songs listing, all services and markets; albums excluded. NE in 24-hour comparison, not confirmed chart debut."
+      "notes": "Kworb rendered 450 snapshot 2026-12-27 08:50 EST; complete rendered Songs listing, all services and markets; albums excluded. NE in 24-hour comparison, not confirmed chart debut."
     },
     {
       "t": "good",
@@ -6241,7 +6241,7 @@
       "d": null,
       "url": "https://kworb.net/itunes/artist/450.html",
       "h": false,
-      "notes": "Kworb rendered 450 snapshot 2026-12-27 08:05 EST; complete Songs listing, all services and markets; albums excluded. NE in 24-hour comparison, not confirmed chart debut."
+      "notes": "Kworb rendered 450 snapshot 2026-12-27 08:50 EST; complete rendered Songs listing, all services and markets; albums excluded. NE in 24-hour comparison, not confirmed chart debut."
     },
     {
       "t": "good",
@@ -6253,7 +6253,7 @@
       "d": -28,
       "url": "https://kworb.net/itunes/artist/450.html",
       "h": false,
-      "notes": "Kworb rendered 450 snapshot 2026-12-27 08:05 EST; complete Songs listing, all services and markets; albums excluded. Signed 24-hour movement displayed."
+      "notes": "Kworb rendered 450 snapshot 2026-12-27 08:50 EST; complete rendered Songs listing, all services and markets; albums excluded. Signed 24-hour movement displayed."
     },
     {
       "t": "days",
@@ -6265,7 +6265,7 @@
       "d": 62,
       "url": "https://kworb.net/itunes/artist/450.html",
       "h": false,
-      "notes": "Kworb rendered 450 snapshot 2026-12-27 08:05 EST (Jamarii 08:05 EST corroborates); complete Songs listing, all services and markets; albums excluded. Signed 24-hour movement displayed."
+      "notes": "Kworb rendered 450 snapshot 2026-12-27 08:50 EST (Jamarii 08:05 EST corroborates); complete rendered Songs listing, all services and markets; albums excluded. Signed 24-hour movement displayed."
     },
     {
       "t": "journey",
@@ -6277,7 +6277,7 @@
       "d": -9,
       "url": "https://kworb.net/itunes/artist/450.html",
       "h": false,
-      "notes": "Kworb rendered 450 snapshot 2026-12-27 08:05 EST; complete Songs listing, all services and markets; albums excluded. Signed 24-hour movement displayed."
+      "notes": "Kworb rendered 450 snapshot 2026-12-27 08:50 EST; complete rendered Songs listing, all services and markets; albums excluded. Signed 24-hour movement displayed."
     },
     {
       "t": "journey",
@@ -6289,7 +6289,7 @@
       "d": null,
       "url": "https://kworb.net/itunes/artist/450.html",
       "h": false,
-      "notes": "Kworb rendered 450 snapshot 2026-12-27 08:05 EST; complete Songs listing, all services and markets; albums excluded. NE in 24-hour comparison, not confirmed chart debut."
+      "notes": "Kworb rendered 450 snapshot 2026-12-27 08:50 EST; complete rendered Songs listing, all services and markets; albums excluded. NE in 24-hour comparison, not confirmed chart debut."
     },
     {
       "t": "journey",
@@ -6301,7 +6301,7 @@
       "d": null,
       "url": "https://kworb.net/itunes/artist/450.html",
       "h": false,
-      "notes": "Kworb rendered 450 snapshot 2026-12-27 08:05 EST; complete Songs listing, all services and markets; albums excluded. NE in 24-hour comparison, not confirmed chart debut."
+      "notes": "Kworb rendered 450 snapshot 2026-12-27 08:50 EST; complete rendered Songs listing, all services and markets; albums excluded. NE in 24-hour comparison, not confirmed chart debut."
     },
     {
       "t": "mood",
@@ -6313,7 +6313,7 @@
       "d": -6,
       "url": "https://kworb.net/itunes/artist/450.html",
       "h": false,
-      "notes": "Kworb rendered 450 snapshot 2026-12-27 08:05 EST; complete Songs listing, all services and markets; albums excluded. Signed 24-hour movement displayed."
+      "notes": "Kworb rendered 450 snapshot 2026-12-27 08:50 EST; complete rendered Songs listing, all services and markets; albums excluded. Signed 24-hour movement displayed."
     },
     {
       "t": "mood",
@@ -6325,7 +6325,7 @@
       "d": -26,
       "url": "https://kworb.net/itunes/artist/450.html",
       "h": false,
-      "notes": "Kworb rendered 450 snapshot 2026-12-27 08:05 EST; complete Songs listing, all services and markets; albums excluded. Signed 24-hour movement displayed."
+      "notes": "Kworb rendered 450 snapshot 2026-12-27 08:50 EST; complete rendered Songs listing, all services and markets; albums excluded. Signed 24-hour movement displayed."
     },
     {
       "t": "badgyal",
@@ -6337,7 +6337,7 @@
       "d": null,
       "url": "https://kworb.net/itunes/artist/450.html",
       "h": false,
-      "notes": "Kworb rendered 450 snapshot 2026-12-27 08:05 EST; complete Songs listing, all services and markets; albums excluded. NE in 24-hour comparison, not confirmed chart debut."
+      "notes": "Kworb rendered 450 snapshot 2026-12-27 08:50 EST; complete rendered Songs listing, all services and markets; albums excluded. NE in 24-hour comparison, not confirmed chart debut."
     },
     {
       "t": "badgyal",
@@ -6349,7 +6349,7 @@
       "d": null,
       "url": "https://kworb.net/itunes/artist/450.html",
       "h": false,
-      "notes": "Kworb rendered 450 snapshot 2026-12-27 08:05 EST; complete Songs listing, all services and markets; albums excluded. NE in 24-hour comparison, not confirmed chart debut."
+      "notes": "Kworb rendered 450 snapshot 2026-12-27 08:50 EST; complete rendered Songs listing, all services and markets; albums excluded. NE in 24-hour comparison, not confirmed chart debut."
     },
     {
       "t": "badgyal",
@@ -6361,7 +6361,7 @@
       "d": -26,
       "url": "https://kworb.net/itunes/artist/450.html",
       "h": false,
-      "notes": "Kworb rendered 450 snapshot 2026-12-27 08:05 EST; complete Songs listing, all services and markets; albums excluded. Signed 24-hour movement displayed."
+      "notes": "Kworb rendered 450 snapshot 2026-12-27 08:50 EST; complete rendered Songs listing, all services and markets; albums excluded. Signed 24-hour movement displayed."
     },
     {
       "t": "wild",
@@ -6373,7 +6373,7 @@
       "d": null,
       "url": "https://kworb.net/itunes/artist/450.html",
       "h": false,
-      "notes": "Kworb rendered 450 snapshot 2026-12-27 08:05 EST; complete Songs listing, all services and markets; albums excluded. NE in 24-hour comparison, not confirmed chart debut."
+      "notes": "Kworb rendered 450 snapshot 2026-12-27 08:50 EST; complete rendered Songs listing, all services and markets; albums excluded. NE in 24-hour comparison, not confirmed chart debut."
     },
     {
       "t": "notch",
@@ -6458,6 +6458,30 @@
       "url": "https://music.apple.com/us/new/top-charts/music-videos/?genreId=24",
       "h": true,
       "notes": "Official United States Reggae Top Music Videos; all 200 consecutive numbered entries inspected 27 Dec 2026 during 07:03–07:14 EST check. Exact credit: Jamarii, 450 & Weekday. Observation interval only; no upstream timestamp or independently verified movement. Chartoo live verification loop; indexed snapshot 2026-12-27 05:02:22 lacks consistent corroboration, so no movement used."
+    },
+    {
+      "t": "notch",
+      "r": 57,
+      "s": "Apple Music",
+      "c": "Reggae Top Songs",
+      "l": "United States",
+      "date": "27 Dec 2026",
+      "d": null,
+      "url": "https://music.apple.com/us/new/top-charts/songs/?genreId=24",
+      "h": false,
+      "notes": "Official United States Reggae Top Songs, all 200 consecutive ranked songs inspected 27 Dec 2026, approximately 09:09–09:11 EST. Exact credit 450 & Weekday. Observation time only; no upstream timestamp or verified signed movement. Chartoo live security check did not complete; indexed 26 Dec 17:02:22 snapshot is older and not used."
+    },
+    {
+      "t": "wild",
+      "r": 125,
+      "s": "Apple Music",
+      "c": "Reggae Top Songs",
+      "l": "United States",
+      "date": "27 Dec 2026",
+      "d": null,
+      "url": "https://music.apple.com/us/new/top-charts/songs/?genreId=24",
+      "h": false,
+      "notes": "Official United States Reggae Top Songs, all 200 consecutive ranked songs inspected 27 Dec 2026, approximately 09:09–09:11 EST. Exact credit 450 & Weekday. Observation time only; no upstream timestamp or verified signed movement. Chartoo live security check did not complete; indexed 26 Dec 17:02:22 snapshot is older and not used."
     }
   ]
 }
