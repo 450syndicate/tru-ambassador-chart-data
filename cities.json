@@ -1,12 +1,17 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-27T06:14:52Z",
-  "summary": "27 Dec 2026: official Apple Music global directory loaded all 106 listed cities. Fully inspected 3 (75 consecutive numbered songs): Accra, Kingston and Lagos. Kingston Top Notch by 450 & Weekday #9 unchanged; no other matches in those scans. Eight further city playlists opened but their ordered song lists did not fully render; 103 cities not fully verified this scan. Earlier verified entries and dates from unverified cities retained.",
+  "checkedAt": "2026-12-27T13:17:25Z",
+  "summary": "27 Dec 2026: Apple Music official global directory rendered all 106 listed cities; fully inspected 8 ordered 25-song city charts (200 songs): Accra, Atlanta, Auckland, Birmingham, Kingston, Miami, New York City and San Juan. Kingston Top Notch by 450 & Weekday #9 unchanged; no other confirmed matches. Remaining 98 cities not fully inspected; earlier rows and playlist dates retained where unverified.",
   "cityCheck": {
     "checked": [
       "Accra",
+      "Atlanta",
+      "Auckland",
+      "Birmingham",
       "Kingston",
-      "Lagos"
+      "Miami",
+      "New York City",
+      "San Juan"
     ],
     "date": "27 Dec 2026",
     "url": "https://music.apple.com/us/new/top-charts/city-charts"
@@ -100,7 +105,7 @@
       "d": null,
       "url": "https://music.apple.com/us/playlist/top-25-kingston/pl.66938025d1cf488093eeaee2b93b888b",
       "h": false,
-      "notes": "Official Apple Music Kingston City Top 25: all 25 consecutive numbered songs inspected 27 Dec 2026; exact Top Notch, 450 & Weekday, verified artist ID 1458532764, #9 unchanged. No signed source movement.",
+      "notes": "Official Apple Music Kingston City Top 25: all 25 ordered numbered songs inspected 27 Dec 2026, 08:10–08:12 EST; exact Top Notch by 450 & Weekday, artist ID 1458532764, #9 unchanged. No upstream timestamp or signed source movement.",
       "city": "Kingston"
     }
   ],
