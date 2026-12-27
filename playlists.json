@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-27T06:18:01Z",
-  "summary": "27 Dec 2026: 24/32 known Spotify playlists fully verified by authorized ordered catalog reads, placements unchanged. Eight incomplete (long lists or unmapped alternate track IDs), prior entries/dates retained. All five known Apple Music playlists fully inspected (144, 98, 103, 99, 100 songs); positions unchanged. 10/11 new Spotify playlist candidates fully examined, no matching tracks; one incomplete. No new Apple Music placement independently verified. Playlist order is not chart rank; personalized mixes may vary.",
+  "checkedAt": "2026-12-27T13:17:25Z",
+  "summary": "27 Dec 2026: authorized Spotify ordered reads fully mapped 25/32 known playlists; four personalized Mix orders changed. Seven lists had alternate unmapped track IDs, retained prior entries/dates. All 5 known Apple Music playlists fully inspected (144, 98, 103, 99, 100 songs), order unchanged. Checked 10 additional public Spotify candidates: 7 complete, 3 partial; added 2 with exact catalog matches (15 ordered placements on one, 3 confirmed with null order on the filtered list). Unmapped tracks excluded; no new Apple placement verified. Personalized mixes may vary. Playlist order is not chart rank.",
   "playlists": [
     {
       "n": "Fever",
@@ -1250,7 +1250,7 @@
           23
         ]
       ],
-      "date": "26 Dec 2026"
+      "date": "27 Dec 2026"
     },
     {
       "n": "Clauby Mix",
@@ -1261,7 +1261,7 @@
       "entries": [
         [
           "applause",
-          2
+          4
         ]
       ],
       "date": "27 Dec 2026"
@@ -1275,7 +1275,7 @@
       "entries": [
         [
           "applause",
-          5
+          6
         ]
       ],
       "date": "27 Dec 2026"
@@ -1289,11 +1289,11 @@
       "entries": [
         [
           "applause",
-          8
+          10
         ],
         [
           "imperfections",
-          37
+          41
         ]
       ],
       "date": "27 Dec 2026"
@@ -1307,7 +1307,99 @@
       "entries": [
         [
           "applause",
+          4
+        ]
+      ],
+      "date": "27 Dec 2026"
+    },
+    {
+      "n": "Jamarii, 450 - No Days Off ( Official Music Video )",
+      "by": "Gio",
+      "s": "Spotify",
+      "url": "https://open.spotify.com/playlist/4wZJF1XyF1gWTbl0G7JrLq",
+      "img": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000bebb0317ad677b3db2795b93a650",
+      "entries": [
+        [
+          "days",
+          1
+        ],
+        [
+          "wild",
+          2
+        ],
+        [
+          "yttb",
+          3
+        ],
+        [
+          "journey",
+          4
+        ],
+        [
+          "demongyal",
+          5
+        ],
+        [
+          "passmeby",
+          6
+        ],
+        [
+          "badgyal",
+          7
+        ],
+        [
+          "staytonight",
           8
+        ],
+        [
+          "faith",
+          9
+        ],
+        [
+          "bounce30",
+          10
+        ],
+        [
+          "crawsis",
+          11
+        ],
+        [
+          "noattachment",
+          12
+        ],
+        [
+          "world",
+          14
+        ],
+        [
+          "suppose",
+          15
+        ],
+        [
+          "chattychatty",
+          16
+        ]
+      ],
+      "date": "27 Dec 2026"
+    },
+    {
+      "n": "Gyal Tunes Bruk Out",
+      "by": "Chelz Trix",
+      "s": "Spotify",
+      "url": "https://open.spotify.com/playlist/6oe8G0YbXsNLNG8N48LOb2",
+      "img": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebba804740a91bb72d77b54763a",
+      "entries": [
+        [
+          "badgyal",
+          null
+        ],
+        [
+          "crawsis",
+          null
+        ],
+        [
+          "demongyal",
+          null
         ]
       ],
       "date": "27 Dec 2026"
