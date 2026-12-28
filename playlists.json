@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-27T20:19:38Z",
-  "summary": "27 Dec 2026: authorized Spotify ordered reads: 25/34 known playlists fully mapped, 9 retained with previous dates because of artist-track IDs not mapped to catalog or availability filtering. Checked all 5 Apple Music playlists, full ordered counts 144/98/103/99/100; placements unchanged. 4 known playlist order changes. 8 additional Spotify discovery candidates fully checked, no exact catalog matches; public Apple search surfaced existing playlist IDs only. No new placements published without verification. Playlist order is not chart rank; personalized Mix orders can vary.",
+  "checkedAt": "2026-12-28T03:15:56Z",
+  "summary": "27 Dec 2026: Spotify authorized ordered reads: 25/34 known playlists fully mapped; 9 retained with original dates due to unmatched track IDs or incomplete pagination. All five known Apple Music playlists fully inspected (144/98/103/99/100 ordered tracks), placements unchanged. 1 known Spotify playlist order change. 11 new Spotify candidates checked, 10 complete and no matches; 1 availability-filtered. Apple Music search surfaced only existing playlist IDs. Playlist order is not chart rank; personalized Mix order can vary.",
   "playlists": [
     {
       "n": "Fever",
@@ -308,11 +308,11 @@
           15
         ],
         [
-          "wellnessbench",
+          "tonight",
           16
         ],
         [
-          "tonight",
+          "wellnessbench",
           17
         ],
         [
