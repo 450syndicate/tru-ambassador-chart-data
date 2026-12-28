@@ -1,44 +1,8 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-28T04:12:14Z",
-  "summary": "27 Dec EST: official Apple US/JM/CA/UK Reggae Songs 200/200; US videos 200/200. Kworb both full Songs 23:05 EST. PopVortex US sales Good Morning #85; Shazam Top Notch #46; Florida radio rank column blank, Observer 23 Dec confirms #1. Chartoo live security check; indexed US streaming/videos older/conflicting, US Reggae sales no match; Modern Dancehall same timestamp; CA sales newer. Reggae Vibes & Soundcharts dated listings checked (Jamaica airplay conflict retained). Audiomack, other Apple charts, Spotify, YouTube, Deezer, Amazon, Billboard and iTunes videos not fully verified; prior observations retained. 499 history/64 current.",
+  "checkedAt": "2026-12-28T04:16:41Z",
+  "summary": "27 Dec EST: Apple US/JM/CA/UK Reggae Songs and JM all-genres 200/200; US videos 200/200, JM videos 199/200. Kworb both full Songs 23:05 EST. Audiomack JM 200/200, US 199/200, unverified rows retained. PopVortex US Good Morning #85; Shazam #46; Florida radio rank column blank, Observer 23 Dec confirms #1. Soundcharts live new week of 28 Dec: Jamaica #94, French Guiana #26 (partial public listings). Reggae Vibes dated charts checked. Chartoo live security check; indexed US streaming/video conflicts, US sales no match, Modern Dancehall same timestamp, CA sales newer. Other Spotify, YouTube, Deezer, Amazon, Billboard, iTunes videos not fully verified; prior observations retained. 499 history/64 current.",
   "rows": [
-    {
-      "t": "wellnessbench",
-      "r": 36,
-      "s": "Apple Music",
-      "c": "Top Songs",
-      "l": "British Virgin Islands",
-      "date": "22 Dec 2026",
-      "d": 145,
-      "url": "https://kworb.net/itunes/artist/450.html",
-      "h": true,
-      "notes": "Kworb rendered snapshot 2026-12-22 09:05 EST; complete artist Songs section, all services and markets, albums excluded; 24-hour movement as displayed."
-    },
-    {
-      "t": "journey",
-      "r": 188,
-      "s": "Apple Music",
-      "c": "Top Songs",
-      "l": "Turks & Caicos",
-      "date": "22 Dec 2026",
-      "d": "New",
-      "url": "https://kworb.net/itunes/artist/450.html",
-      "h": true,
-      "notes": "Kworb rendered snapshot 2026-12-22 09:05 EST; complete artist Songs section, all services and markets, albums excluded; 24-hour movement as displayed. NE (new in 24-hour comparison)."
-    },
-    {
-      "t": "journey",
-      "r": 178,
-      "s": "Apple Music",
-      "c": "Top Songs",
-      "l": "St. Lucia",
-      "date": "22 Dec 2026",
-      "d": "New",
-      "url": "https://kworb.net/itunes/artist/450.html",
-      "h": true,
-      "notes": "Kworb rendered snapshot 2026-12-22 09:05 EST; complete artist Songs section, all services and markets, albums excluded; 24-hour movement as displayed. NE (new in 24-hour comparison)."
-    },
     {
       "t": "journey",
       "r": 165,
@@ -6000,7 +5964,7 @@
       "date": "21 Dec 2026",
       "d": null,
       "url": "https://soundcharts.com/en/charts/airplay/french-guiana",
-      "h": false,
+      "h": true,
       "notes": "Soundcharts week of 21 Dec 2026; dated public listing reconfirmed 27 Dec 2026. Exact #34, Jamarii & 450 & Weekday; 22 radio plays. Movement unavailable."
     },
     {
@@ -6012,8 +5976,20 @@
       "date": "21 Dec 2026",
       "d": null,
       "url": "https://www.soundcharts.com/en/charts/airplay/jamaica",
-      "h": false,
+      "h": true,
       "notes": "Soundcharts week of 21 Dec 2026; dated public listing reconfirmed 27 Dec 2026. Exact #60, 450, Damian “Jr. Gong” Marley, Weekday; 3 radio plays. Movement unavailable."
+    },
+    {
+      "t": "days",
+      "r": 74,
+      "s": "Apple Music",
+      "c": "Reggae Top Music Videos",
+      "l": "Jamaica",
+      "date": "27 Dec 2026",
+      "d": null,
+      "url": "https://music.apple.com/jm/new/top-charts/music-videos/?genreId=24",
+      "h": true,
+      "notes": "Official Jamaica Reggae Top Music Videos: 199/200 numbered ranks, 200 unavailable; inspected 27 Dec 2026, 20:04–20:11 EST. Storefront and Reggae chart verified. Exact credit: Jamarii, 450 & Weekday. No upstream timestamp displayed. No independently verified signed movement."
     },
     {
       "t": "days",
@@ -6157,19 +6133,7 @@
       "d": -6,
       "url": "https://music.apple.com/jm/new/top-charts/songs/",
       "h": false,
-      "notes": "Official Jamaica Top Songs earlier #23; Kworb rendered 450 snapshot 2026-12-27 23:05 EST; complete Songs listing, all services and markets, albums excluded; signed 24h movement as displayed."
-    },
-    {
-      "t": "days",
-      "r": 74,
-      "s": "Apple Music",
-      "c": "Reggae Top Music Videos",
-      "l": "Jamaica",
-      "date": "27 Dec 2026",
-      "d": null,
-      "url": "https://music.apple.com/jm/new/top-charts/music-videos/?genreId=24",
-      "h": false,
-      "notes": "Official Jamaica Reggae Top Music Videos: 199/200 numbered ranks, 200 unavailable; inspected 27 Dec 2026, 20:04–20:11 EST. Storefront and Reggae chart verified. Exact credit: Jamarii, 450 & Weekday. No upstream timestamp displayed. No independently verified signed movement."
+      "notes": "Official Jamaica all-genres 200/200 Top Songs verified 27 Dec 2026, 23:13–23:16 EST, exact #23 450 & Weekday; Kworb rendered 2026-12-27 23:05 EST agrees, signed 24h movement -6."
     },
     {
       "t": "notch",
@@ -6517,7 +6481,7 @@
       "d": null,
       "url": "https://audiomack.com/top/songs/dancehall",
       "h": false,
-      "notes": "Official United States Caribbean chart: 199/200 consecutive numbered entries inspected 27 Dec 2026, 22:17–22:20 EST; exact credit 450, Weekday. Rank 200 unavailable; prior unverified entries retained. No upstream timestamp or signed movement."
+      "notes": "Official United States Caribbean chart: 199/200 consecutive ranks inspected 27 Dec 2026, 23:13–23:16 EST; exact 450 & Weekday. Rank 200 unavailable; prior unverified rows retained. No upstream timestamp or signed movement."
     },
     {
       "t": "mood",
@@ -6529,7 +6493,7 @@
       "d": null,
       "url": "https://audiomack.com/top/songs/dancehall",
       "h": false,
-      "notes": "Official United States Caribbean chart: 199/200 consecutive numbered entries inspected 27 Dec 2026, 22:17–22:20 EST; exact credit 450, Weekday. Rank 200 unavailable; prior unverified entries retained. No upstream timestamp or signed movement."
+      "notes": "Official United States Caribbean chart: 199/200 consecutive ranks inspected 27 Dec 2026, 23:13–23:16 EST; exact 450 & Weekday. Rank 200 unavailable; prior unverified rows retained. No upstream timestamp or signed movement."
     },
     {
       "t": "days",
@@ -6541,7 +6505,7 @@
       "d": null,
       "url": "https://audiomack.com/top/songs/dancehall",
       "h": false,
-      "notes": "Official United States Caribbean chart: 199/200 consecutive numbered entries inspected 27 Dec 2026, 22:17–22:20 EST; exact credit Jamarii, 450, Weekday. Rank 200 unavailable; prior unverified entries retained. No upstream timestamp or signed movement."
+      "notes": "Official United States Caribbean chart: 199/200 consecutive ranks inspected 27 Dec 2026, 23:13–23:16 EST; exact Jamarii, 450 & Weekday. Rank 200 unavailable; prior unverified rows retained. No upstream timestamp or signed movement."
     },
     {
       "t": "good",
@@ -6553,7 +6517,7 @@
       "d": null,
       "url": "https://audiomack.com/top/songs/dancehall",
       "h": false,
-      "notes": "Official United States Caribbean chart: 199/200 consecutive numbered entries inspected 27 Dec 2026, 22:17–22:20 EST; exact credit 450, Damian Marley, Weekday. Rank 200 unavailable; prior unverified entries retained. No upstream timestamp or signed movement."
+      "notes": "Official United States Caribbean chart: 199/200 consecutive ranks inspected 27 Dec 2026, 23:13–23:16 EST; exact 450 & Damian “Jr. Gong” Marley & Weekday. Rank 200 unavailable; prior unverified rows retained. No upstream timestamp or signed movement."
     },
     {
       "t": "notch",
@@ -6565,7 +6529,7 @@
       "d": null,
       "url": "https://audiomack.com/top/songs/dancehall",
       "h": false,
-      "notes": "Official Jamaica Caribbean chart: 200/200 consecutive numbered entries inspected 27 Dec 2026, 22:17–22:20 EST; exact credit 450, Weekday. Complete chart. No upstream timestamp or signed movement."
+      "notes": "Official Jamaica Caribbean chart: all 200 consecutive numbered rows inspected 27 Dec 2026, 23:13–23:16 EST; exact 450 & Weekday. No upstream timestamp or verified movement."
     },
     {
       "t": "mood",
@@ -6577,7 +6541,7 @@
       "d": null,
       "url": "https://audiomack.com/top/songs/dancehall",
       "h": false,
-      "notes": "Official Jamaica Caribbean chart: 200/200 consecutive numbered entries inspected 27 Dec 2026, 22:17–22:20 EST; exact credit 450, Weekday. Complete chart. No upstream timestamp or signed movement."
+      "notes": "Official Jamaica Caribbean chart: all 200 consecutive numbered rows inspected 27 Dec 2026, 23:13–23:16 EST; exact 450 & Weekday. No upstream timestamp or verified movement."
     },
     {
       "t": "days",
@@ -6589,7 +6553,7 @@
       "d": null,
       "url": "https://audiomack.com/top/songs/dancehall",
       "h": false,
-      "notes": "Official Jamaica Caribbean chart: 200/200 consecutive numbered entries inspected 27 Dec 2026, 22:17–22:20 EST; exact credit Jamarii, 450, Weekday. Complete chart. No upstream timestamp or signed movement."
+      "notes": "Official Jamaica Caribbean chart: all 200 consecutive numbered rows inspected 27 Dec 2026, 23:13–23:16 EST; exact Jamarii, 450 & Weekday. No upstream timestamp or verified movement."
     },
     {
       "t": "mirror",
@@ -6601,7 +6565,7 @@
       "d": null,
       "url": "https://audiomack.com/top/songs/dancehall",
       "h": false,
-      "notes": "Official Jamaica Caribbean chart: 200/200 consecutive numbered entries inspected 27 Dec 2026, 22:17–22:20 EST; exact credit Jamarii, Shakespeare. Complete chart. No upstream timestamp or signed movement."
+      "notes": "Official Jamaica Caribbean chart: all 200 consecutive numbered rows inspected 27 Dec 2026, 23:13–23:16 EST; exact Jamarii & Shakespeare. No upstream timestamp or verified movement."
     },
     {
       "t": "notch",
@@ -6758,6 +6722,42 @@
       "url": "https://kworb.net/itunes/artist/450.html",
       "h": false,
       "notes": "Kworb rendered 450 snapshot 2026-12-27 23:05 EST; complete Songs listing, all services and markets, albums excluded; signed 24h movement as displayed."
+    },
+    {
+      "t": "good",
+      "r": 94,
+      "s": "Radio",
+      "c": "Airplay",
+      "l": "Jamaica",
+      "date": "28 Dec 2026",
+      "d": null,
+      "url": "https://www.soundcharts.com/en/charts/airplay/jamaica",
+      "h": false,
+      "notes": "Soundcharts live public Jamaica airplay listing, source label Week of December 28, 2026; observed 27 Dec 2026, 23:13–23:16 EST. Exact #94 GOOD MORNING, 450, DAMIAN “JR. GONG” MARLEY, WEEKDAY; 3 plays. Public listing partially locked; movement unavailable."
+    },
+    {
+      "t": "days",
+      "r": 26,
+      "s": "Radio",
+      "c": "Airplay",
+      "l": "French Guiana",
+      "date": "28 Dec 2026",
+      "d": null,
+      "url": "https://soundcharts.com/en/charts/airplay/french-guiana",
+      "h": false,
+      "notes": "Soundcharts live public French Guiana airplay listing, source label Week of December 28, 2026; observed 27 Dec 2026, 23:13–23:16 EST. Exact #26 No Days Off, Jamarii & 450 & Weekday; 40 plays. Full listing requires access; movement unavailable."
+    },
+    {
+      "t": "days",
+      "r": 94,
+      "s": "Apple Music",
+      "c": "Reggae Top Music Videos",
+      "l": "Jamaica",
+      "date": "27 Dec 2026",
+      "d": null,
+      "url": "https://music.apple.com/jm/new/top-charts/music-videos/?genreId=24",
+      "h": false,
+      "notes": "Official Jamaica Reggae Top Music Videos: 199/200 numbered ranks inspected 27 Dec 2026, 23:13–23:16 EST; rank 200 unavailable, exact #94 Jamarii, 450 & Weekday. No upstream timestamp or verified movement."
     }
   ]
 }
