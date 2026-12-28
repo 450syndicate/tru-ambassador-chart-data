@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-28T03:15:56Z",
-  "summary": "27 Dec 2026: Spotify authorized ordered reads: 25/34 known playlists fully mapped; 9 retained with original dates due to unmatched track IDs or incomplete pagination. All five known Apple Music playlists fully inspected (144/98/103/99/100 ordered tracks), placements unchanged. 1 known Spotify playlist order change. 11 new Spotify candidates checked, 10 complete and no matches; 1 availability-filtered. Apple Music search surfaced only existing playlist IDs. Playlist order is not chart rank; personalized Mix order can vary.",
+  "checkedAt": "2026-12-28T10:26:33Z",
+  "summary": "28 Dec 2026: authorized Spotify ordered reads: 25/34 known playlists fully mapped; 9 retained with old dates (alternate/unmapped track IDs or availability-filtered list). All five Apple Music playlists fully inspected (144/98/103/99/100 ordered tracks), unchanged. 5 Spotify personalized Mix position changes. 10 new Spotify candidates checked: 9 complete, no matching tracks; 1 incomplete. Apple search surfaced existing playlist ID only. Playlist order is not chart rank; personalized Mix order can vary.",
   "playlists": [
     {
       "n": "Fever",
@@ -19,14 +19,14 @@
           60
         ]
       ],
-      "date": "27 Dec 2026"
+      "date": "28 Dec 2026"
     },
     {
       "n": "All Reggae",
       "s": "Apple Music",
       "by": "Apple Music",
       "url": "https://music.apple.com/jm/playlist/all-reggae/pl.70e5370006504b09bff1119a281119f0",
-      "date": "27 Dec 2026",
+      "date": "28 Dec 2026",
       "entries": [
         [
           "notch",
@@ -238,7 +238,7 @@
           47
         ]
       ],
-      "date": "27 Dec 2026"
+      "date": "28 Dec 2026"
     },
     {
       "n": "This Is 450",
@@ -448,14 +448,14 @@
           50
         ]
       ],
-      "date": "27 Dec 2026"
+      "date": "28 Dec 2026"
     },
     {
       "n": "Breaking Reggae",
       "s": "Apple Music",
       "by": "Apple Music",
       "url": "https://music.apple.com/hr/playlist/breaking-reggae/pl.93db219da1b547b6add3123f999a90ed",
-      "date": "27 Dec 2026",
+      "date": "28 Dec 2026",
       "entries": [
         [
           "codeswitch",
@@ -575,7 +575,7 @@
           49
         ]
       ],
-      "date": "27 Dec 2026"
+      "date": "28 Dec 2026"
     },
     {
       "n": "New Dancehall 2026 🇯🇲 Official",
@@ -635,14 +635,14 @@
           154
         ]
       ],
-      "date": "27 Dec 2026"
+      "date": "28 Dec 2026"
     },
     {
       "n": "Worldwide Riddim",
       "s": "Apple Music",
       "by": "Apple Music",
       "url": "https://music.apple.com/mx/playlist/worldwide-riddim/pl.6b5b097ae9904504ab9229a39b9e0062?l=en-GB",
-      "date": "27 Dec 2026",
+      "date": "28 Dec 2026",
       "entries": [
         [
           "notch",
@@ -662,7 +662,7 @@
           20
         ]
       ],
-      "date": "27 Dec 2026"
+      "date": "28 Dec 2026"
     },
     {
       "n": "This Is Nhance",
@@ -676,7 +676,7 @@
           30
         ]
       ],
-      "date": "27 Dec 2026"
+      "date": "28 Dec 2026"
     },
     {
       "n": "This Is Shakespeare",
@@ -690,7 +690,7 @@
           1
         ]
       ],
-      "date": "27 Dec 2026"
+      "date": "28 Dec 2026"
     },
     {
       "n": "R&B Connect",
@@ -704,7 +704,7 @@
           80
         ]
       ],
-      "date": "27 Dec 2026"
+      "date": "28 Dec 2026"
     },
     {
       "n": "This Is Valiant",
@@ -718,7 +718,7 @@
           10
         ]
       ],
-      "date": "27 Dec 2026"
+      "date": "28 Dec 2026"
     },
     {
       "n": "This Is Shaneil Muir",
@@ -732,7 +732,7 @@
           5
         ]
       ],
-      "date": "27 Dec 2026"
+      "date": "28 Dec 2026"
     },
     {
       "n": "New Reggae 2027 🇯🇲 — Latest Songs & Riddims",
@@ -746,7 +746,7 @@
           2
         ]
       ],
-      "date": "27 Dec 2026"
+      "date": "28 Dec 2026"
     },
     {
       "n": "Top 100 Weekly: Jamaica",
@@ -764,7 +764,7 @@
           94
         ]
       ],
-      "date": "27 Dec 2026"
+      "date": "28 Dec 2026"
     },
     {
       "n": "JAMAICAN DANCEHALL TRENDING HITS 2026🎵🔥",
@@ -936,7 +936,7 @@
           130
         ]
       ],
-      "date": "27 Dec 2026"
+      "date": "28 Dec 2026"
     },
     {
       "n": "2026 Dancehall Bedroom Mix💦🛏️",
@@ -950,7 +950,7 @@
           4
         ]
       ],
-      "date": "27 Dec 2026"
+      "date": "28 Dec 2026"
     },
     {
       "n": "2026 Soca & Dancehall Mix",
@@ -968,7 +968,7 @@
           165
         ]
       ],
-      "date": "27 Dec 2026"
+      "date": "28 Dec 2026"
     },
     {
       "n": "Bedroom Dancehall 😏💦",
@@ -982,14 +982,14 @@
           133
         ]
       ],
-      "date": "27 Dec 2026"
+      "date": "28 Dec 2026"
     },
     {
       "n": "Run Tings",
       "s": "Apple Music",
       "by": "Apple Music Reggae",
       "url": "https://music.apple.com/mw/playlist/run-tings/pl.e75fb4f0f6f649a89f7c28ef4cc0442f",
-      "date": "27 Dec 2026",
+      "date": "28 Dec 2026",
       "entries": [
         [
           "notch",
@@ -1006,7 +1006,7 @@
       "s": "Apple Music",
       "by": "Apple Music",
       "url": "https://music.apple.com/es/playlist/pressure-drop/pl.863b5b8f54b947e5beee578e171bb27d?l=en-GB",
-      "date": "27 Dec 2026",
+      "date": "28 Dec 2026",
       "entries": [
         [
           "notch",
@@ -1108,7 +1108,7 @@
           99
         ]
       ],
-      "date": "27 Dec 2026"
+      "date": "28 Dec 2026"
     },
     {
       "n": "🇯🇲 New 2026 Clean Dancehall Playlist  Mix🔥Updated weekly,  Positive Jamaican music, Best Songs only!!",
@@ -1219,10 +1219,10 @@
       "entries": [
         [
           "notch",
-          4
+          5
         ]
       ],
-      "date": "27 Dec 2026"
+      "date": "28 Dec 2026"
     },
     {
       "n": "Blurbabyy Mix",
@@ -1236,7 +1236,7 @@
           3
         ]
       ],
-      "date": "27 Dec 2026"
+      "date": "28 Dec 2026"
     },
     {
       "n": "Reggae Tastemaker",
@@ -1250,7 +1250,7 @@
           23
         ]
       ],
-      "date": "27 Dec 2026"
+      "date": "28 Dec 2026"
     },
     {
       "n": "Clauby Mix",
@@ -1261,10 +1261,10 @@
       "entries": [
         [
           "applause",
-          4
+          3
         ]
       ],
-      "date": "27 Dec 2026"
+      "date": "28 Dec 2026"
     },
     {
       "n": "Gidiona Balentina Mix",
@@ -1275,10 +1275,10 @@
       "entries": [
         [
           "applause",
-          6
+          8
         ]
       ],
-      "date": "27 Dec 2026"
+      "date": "28 Dec 2026"
     },
     {
       "n": "DANNY_SZN Mix",
@@ -1289,14 +1289,14 @@
       "entries": [
         [
           "applause",
-          10
+          13
         ],
         [
           "imperfections",
           41
         ]
       ],
-      "date": "27 Dec 2026"
+      "date": "28 Dec 2026"
     },
     {
       "n": "Bigode da Mooca Mix",
@@ -1307,10 +1307,10 @@
       "entries": [
         [
           "applause",
-          4
+          10
         ]
       ],
-      "date": "27 Dec 2026"
+      "date": "28 Dec 2026"
     },
     {
       "n": "Jamarii, 450 - No Days Off ( Official Music Video )",
