@@ -1,18 +1,18 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-27T08:19:03Z",
-  "summary": "27 Dec 2026: live official Spotify profiles verified 450 482,685 and Jamarii 118,090 monthly listeners, and 19 distinct song play counts by exact track ID. Both profiles agreed on No Days Off (466,678). New 450 & Shakespeare single Bruk Out, released 27 Dec: official album page verified artist IDs, exact track, cover and 2:10 duration. Preview and plays unavailable; left blank/unset. Jamarii's Picture remains latest. Indexed Apple Music release lists lagged; existing release dates and unshown counters retained.",
+  "checkedAt": "2026-12-28T09:14:30Z",
+  "summary": "28 Dec 2026: official live Spotify profiles (04:05–04:14 EST) verified 450 481,963 and Jamarii 117,315 monthly listeners and 19 distinct exact-track-ID play counts. Both profiles agree No Days Off 468,647. Latest release cards still Bruk Out (450 & Shakespeare) and Picture (Jamarii & Jahshii); no additional release confirmed. Existing release dates, other play totals, preview fields and track metadata preserved; Apple release listings not independently refreshed.",
   "artists": [
     {
       "n": "Jamarii",
-      "audience": "118,090",
-      "audienceDate": "27 Dec 2026",
+      "audience": "117,315",
+      "audienceDate": "28 Dec 2026",
       "source": "https://open.spotify.com/artist/1EsaNWMktk5Be7vqbK51dm"
     },
     {
       "n": "450",
-      "audience": "482,685",
-      "audienceDate": "27 Dec 2026",
+      "audience": "481,963",
+      "audienceDate": "28 Dec 2026",
       "source": "https://open.spotify.com/artist/2v6V75NbousiJwy2HV44VL"
     }
   ],
@@ -24,8 +24,8 @@
       "url": "https://open.spotify.com/track/0HXUt1RlyZPwbmjn2qOz84",
       "preview": "https://p.scdn.co/mp3-preview/b6e7ea41fc48b5f7e01cc2c0116a253b902d4239.mp3",
       "secs": 177,
-      "plays": "466,483",
-      "playsDate": "27 Dec 2026"
+      "plays": "470,558",
+      "playsDate": "28 Dec 2026"
     },
     "days": {
       "n": "No Days Off",
@@ -34,8 +34,8 @@
       "url": "https://open.spotify.com/track/2OdWjAkhTUtIlj9RgT2fz8",
       "preview": "https://p.scdn.co/mp3-preview/fe0ad76c22a8db1959202948c3b52fa814bc12cb.mp3",
       "secs": 187,
-      "plays": "466,678",
-      "playsDate": "27 Dec 2026"
+      "plays": "468,647",
+      "playsDate": "28 Dec 2026"
     },
     "prettygirlsaffirmation": {
       "n": "Pretty Girls Affirmation",
@@ -44,8 +44,8 @@
       "url": "https://open.spotify.com/track/4RFRo9OINM8CqYWaenUDk8",
       "preview": "https://p.scdn.co/mp3-preview/7b609b8adc51e412cdb5748c6e49c61ee7413018.mp3",
       "secs": 136,
-      "plays": "82,007",
-      "playsDate": "27 Dec 2026"
+      "plays": "82,591",
+      "playsDate": "28 Dec 2026"
     },
     "clean": {
       "n": "Clean Heart",
@@ -54,8 +54,8 @@
       "url": "https://open.spotify.com/track/4L3hSS6b8mdH4zACITNLP8",
       "preview": "https://p.scdn.co/mp3-preview/08df679c708ca88352401199b2b799f2d3d1d543.mp3",
       "secs": 161,
-      "plays": "170,275",
-      "playsDate": "27 Dec 2026"
+      "plays": "170,826",
+      "playsDate": "28 Dec 2026"
     },
     "staytonight": {
       "n": "Stay Tonight",
@@ -64,8 +64,8 @@
       "url": "https://open.spotify.com/track/7jzbnKis3stpluELgJK09m",
       "preview": "https://p.scdn.co/mp3-preview/f939c882debc265e4ad1f3448cb643c52516c34d.mp3",
       "secs": 190,
-      "plays": "328,908",
-      "playsDate": "27 Dec 2026"
+      "plays": "329,206",
+      "playsDate": "28 Dec 2026"
     },
     "suppose": {
       "n": "Suppose",
@@ -74,8 +74,8 @@
       "url": "https://open.spotify.com/track/0DHePey6fYTADx6dzXn4Pi",
       "preview": "https://p.scdn.co/mp3-preview/199790fabc4f17682cd4ccfe017fbdb6eb24caba.mp3",
       "secs": 181,
-      "plays": "121,587",
-      "playsDate": "27 Dec 2026"
+      "plays": "121,856",
+      "playsDate": "28 Dec 2026"
     },
     "guestlist": {
       "n": "Guestlist",
@@ -85,8 +85,8 @@
       "preview": "https://p.scdn.co/mp3-preview/47c30f380965c0c9e8597033e9997134725e0c23.mp3",
       "secs": 145,
       "apple": "https://music.apple.com/hr/song/guestlist/6822430968",
-      "plays": "44,070",
-      "playsDate": "27 Dec 2026"
+      "plays": "45,087",
+      "playsDate": "28 Dec 2026"
     },
     "makeit": {
       "n": "Make It",
@@ -119,8 +119,8 @@
       "url": "https://open.spotify.com/track/33ZmEXF7kRx2pxUhAawD98",
       "preview": "https://p.scdn.co/mp3-preview/c48672a53e2b5f3e7150e5f01df3e03ea6f8d80a.mp3",
       "secs": 121,
-      "plays": "9,376",
-      "playsDate": "27 Dec 2026"
+      "plays": "9,468",
+      "playsDate": "28 Dec 2026"
     },
     "burymiheart": {
       "n": "Bury Mi Heart",
@@ -138,8 +138,8 @@
       "preview": "https://p.scdn.co/mp3-preview/a8bc2add67cf0a8dd60f498d62e041a84c0caba3.mp3",
       "secs": 145,
       "releaseDate": "2026-12-13",
-      "plays": "11,177",
-      "playsDate": "27 Dec 2026"
+      "plays": "12,086",
+      "playsDate": "28 Dec 2026"
     },
     "yttb": {
       "n": "YTTB",
@@ -420,8 +420,8 @@
       "url": "https://open.spotify.com/track/1sEx6IRjKR0Jir2armzuLR",
       "preview": "https://p.scdn.co/mp3-preview/6de3aabc88a1b1a2c57c1a60ae284cf20d768130.mp3",
       "secs": 168,
-      "plays": "22,525,546",
-      "playsDate": "27 Dec 2026"
+      "plays": "22,536,165",
+      "playsDate": "28 Dec 2026"
     },
     "good": {
       "n": "Good Morning",
@@ -430,8 +430,8 @@
       "url": "https://open.spotify.com/track/6RcqkNnsyQqRLdzzG7kUa6",
       "preview": "https://p.scdn.co/mp3-preview/ff1efc5596762cc63410c6744b29008fe6f2e585.mp3",
       "secs": 206,
-      "plays": "880,548",
-      "playsDate": "27 Dec 2026",
+      "plays": "886,888",
+      "playsDate": "28 Dec 2026",
       "apple": "https://music.apple.com/jm/song/good-morning/6815885883"
     },
     "journey": {
@@ -441,8 +441,8 @@
       "url": "https://open.spotify.com/track/4a7McmduzNphrhwcExeKI3",
       "preview": "https://p.scdn.co/mp3-preview/87ec04ca520cd39e0c3ceb7d8d0c6eb7fc75cf15.mp3",
       "secs": 189,
-      "plays": "12,754,629",
-      "playsDate": "27 Dec 2026"
+      "plays": "12,758,740",
+      "playsDate": "28 Dec 2026"
     },
     "notch": {
       "n": "Top Notch",
@@ -451,9 +451,9 @@
       "url": "https://open.spotify.com/track/3U2p9wZxDvoGpqorVTNf7M",
       "preview": "https://p.scdn.co/mp3-preview/7207fa55d642daa6a418da3910ec44dea96ef20e.mp3",
       "secs": 185,
-      "plays": "249,584",
+      "plays": "259,268",
       "apple": "https://music.apple.com/us/song/top-notch/6835633581",
-      "playsDate": "27 Dec 2026",
+      "playsDate": "28 Dec 2026",
       "releaseDate": "2026-11-27"
     },
     "rbfeatshenseea450": {
@@ -471,8 +471,8 @@
       "url": "https://open.spotify.com/track/7y2objQGolQmRyiV4trWID",
       "preview": "https://p.scdn.co/mp3-preview/4034494bfc9e10fd097f1955ff55f73f4ef54ecf.mp3",
       "secs": 199,
-      "plays": "716,989",
-      "playsDate": "27 Dec 2026"
+      "plays": "720,209",
+      "playsDate": "28 Dec 2026"
     },
     "faith": {
       "n": "Faith",
@@ -481,8 +481,8 @@
       "url": "https://open.spotify.com/track/7qUs5JgGw2CT2vuW205i1l",
       "preview": "https://p.scdn.co/mp3-preview/fac86578ced83701727191ab386e61461779e791.mp3",
       "secs": 221,
-      "plays": "2,712,385",
-      "playsDate": "27 Dec 2026"
+      "plays": "2,713,992",
+      "playsDate": "28 Dec 2026"
     },
     "demongyal": {
       "n": "Demon Gyal",
@@ -491,8 +491,8 @@
       "url": "https://open.spotify.com/track/6po3OE5nb6S7tjh7QUS5R2",
       "preview": "https://p.scdn.co/mp3-preview/25267ab46efb5a35b49a8d47c39fcc3b8ede993a.mp3",
       "secs": 132,
-      "plays": "3,594,007",
-      "playsDate": "27 Dec 2026"
+      "plays": "3,600,344",
+      "playsDate": "28 Dec 2026"
     },
     "badgyal": {
       "n": "Bad Gyal",
@@ -501,8 +501,8 @@
       "url": "https://open.spotify.com/track/1cTU8d5IbfxcHD2EXQZPOb",
       "preview": "https://p.scdn.co/mp3-preview/519610e8c5bf9a0e56a26d3598d238bd746fb101.mp3",
       "secs": 164,
-      "plays": "7,870,088",
-      "playsDate": "27 Dec 2026"
+      "plays": "7,873,242",
+      "playsDate": "28 Dec 2026"
     },
     "selfworth": {
       "n": "Self Worth",
@@ -520,8 +520,8 @@
       "url": "https://open.spotify.com/track/3iwkcjb4IUx9hHuiKhgfBk",
       "preview": "https://p.scdn.co/mp3-preview/841e9ede6e0160dc8f9155b3b0d95611a5cafaad.mp3",
       "secs": 176,
-      "plays": "2,667,286",
-      "playsDate": "27 Dec 2026"
+      "plays": "2,669,154",
+      "playsDate": "28 Dec 2026"
     },
     "knowwehyado": {
       "n": "Know Weh Ya Do",
@@ -834,8 +834,8 @@
       "url": "https://open.spotify.com/track/7mkb23Co5udxU23KQ6OI6V",
       "preview": "https://p.scdn.co/mp3-preview/316404dfaf8292713d1483f0895ef5059248ba7b.mp3",
       "secs": 178,
-      "plays": "140,668",
-      "playsDate": "27 Dec 2026"
+      "plays": "142,012",
+      "playsDate": "28 Dec 2026"
     },
     "beastmode": {
       "n": "Beast Mode",
