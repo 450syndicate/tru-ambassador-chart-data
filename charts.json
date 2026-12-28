@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-28T09:15:26Z",
-  "summary": "28 Dec EST: official Apple US/JM/CA/UK Reggae Songs + JM all-genre 200/200; US/CA Reggae videos 200/200, JM/UK 199/200. Kworb both complete Songs 04:05; no albums. Shazam 50/50, Florida 20/20, PopVortex 100/100 no matches. Chartoo indexed 27 Dec older (US reggae songs/videos and iTunes reggae/Modern Dancehall; live security verification). Reggae Vibes weekly matches unchanged. Soundcharts, YardHype, Audiomack, Spotify/YouTube/Deezer/Amazon/Billboard and iTunes video: no newer complete verification; prior dates/rows retained. 499 history/68 current.",
+  "checkedAt": "2026-12-28T09:18:48Z",
+  "summary": "28 Dec EST: official Apple US/JM/CA/UK Reggae Songs + JM all-genre 200/200; US/CA Reggae videos 200/200, JM/UK 199/200. Both Kworb complete Songs 04:05; albums excluded. Audiomack JM 200/200, US 199/200 unchanged; Shazam 50/50, Florida radio 20/20, PopVortex 100/100 no matches. Chartoo indexed 27 Dec older (US Reggae songs/videos, iTunes Reggae/Modern Dancehall); live security verification. Reggae Vibes weekly matches unchanged. Soundcharts, YardHype, Spotify/YouTube/Deezer/Amazon/Billboard and iTunes video not newly fully verified; prior rows/dates retained. 499 history/68 current.",
   "rows": [
     {
       "t": "notch",
@@ -6145,7 +6145,7 @@
       "d": null,
       "url": "https://audiomack.com/top/songs/dancehall",
       "h": false,
-      "notes": "Official United States Caribbean Top Songs: 199/200 sequential numbered ranks inspected 28 Dec 2026, 03:05–03:18 EST; exact credit: 450 & Damian “Jr. Gong” Marley & Weekday. Rank 200 unavailable; unverified prior rows retained. No upstream timestamp or independently verified signed movement."
+      "notes": "Official United States Caribbean Top Songs: 199/200 consecutive numbered ranks inspected 28 Dec 2026, 04:15–04:18 EST; exact credit: 450 & Damian “Jr. Gong” Marley & Weekday. Rank 200 unavailable; prior unverified positions retained. No upstream timestamp or independently verified signed movement."
     },
     {
       "t": "days",
@@ -6157,7 +6157,7 @@
       "d": null,
       "url": "https://audiomack.com/top/songs/dancehall",
       "h": false,
-      "notes": "Official United States Caribbean Top Songs: 199/200 sequential numbered ranks inspected 28 Dec 2026, 03:05–03:18 EST; exact credit: Jamarii, 450 & Weekday. Rank 200 unavailable; unverified prior rows retained. No upstream timestamp or independently verified signed movement."
+      "notes": "Official United States Caribbean Top Songs: 199/200 consecutive numbered ranks inspected 28 Dec 2026, 04:15–04:18 EST; exact credit: Jamarii, 450 & Weekday. Rank 200 unavailable; prior unverified positions retained. No upstream timestamp or independently verified signed movement."
     },
     {
       "t": "mood",
@@ -6169,7 +6169,7 @@
       "d": null,
       "url": "https://audiomack.com/top/songs/dancehall",
       "h": false,
-      "notes": "Official United States Caribbean Top Songs: 199/200 sequential numbered ranks inspected 28 Dec 2026, 03:05–03:18 EST; exact credit: 450 & Weekday. Rank 200 unavailable; unverified prior rows retained. No upstream timestamp or independently verified signed movement."
+      "notes": "Official United States Caribbean Top Songs: 199/200 consecutive numbered ranks inspected 28 Dec 2026, 04:15–04:18 EST; exact credit: 450 & Weekday. Rank 200 unavailable; prior unverified positions retained. No upstream timestamp or independently verified signed movement."
     },
     {
       "t": "notch",
@@ -6181,7 +6181,7 @@
       "d": null,
       "url": "https://audiomack.com/top/songs/dancehall",
       "h": false,
-      "notes": "Official United States Caribbean Top Songs: 199/200 sequential numbered ranks inspected 28 Dec 2026, 03:05–03:18 EST; exact credit: 450 & Weekday. Rank 200 unavailable; unverified prior rows retained. No upstream timestamp or independently verified signed movement."
+      "notes": "Official United States Caribbean Top Songs: 199/200 consecutive numbered ranks inspected 28 Dec 2026, 04:15–04:18 EST; exact credit: 450 & Weekday. Rank 200 unavailable; prior unverified positions retained. No upstream timestamp or independently verified signed movement."
     },
     {
       "t": "mirror",
@@ -6193,7 +6193,7 @@
       "d": null,
       "url": "https://audiomack.com/top/songs/dancehall",
       "h": false,
-      "notes": "Official Jamaica Caribbean Top Songs: 200/200 sequential numbered ranks inspected 28 Dec 2026, 03:05–03:18 EST; exact credit: Jamarii & Shakespeare. No upstream timestamp or independently verified signed movement."
+      "notes": "Official Jamaica Caribbean Top Songs: 200/200 consecutive numbered ranks inspected 28 Dec 2026, 04:15–04:18 EST; exact credit: Jamarii & Shakespeare. No upstream timestamp or independently verified signed movement."
     },
     {
       "t": "days",
@@ -6205,7 +6205,7 @@
       "d": null,
       "url": "https://audiomack.com/top/songs/dancehall",
       "h": false,
-      "notes": "Official Jamaica Caribbean Top Songs: 200/200 sequential numbered ranks inspected 28 Dec 2026, 03:05–03:18 EST; exact credit: Jamarii, 450 & Weekday. No upstream timestamp or independently verified signed movement."
+      "notes": "Official Jamaica Caribbean Top Songs: 200/200 consecutive numbered ranks inspected 28 Dec 2026, 04:15–04:18 EST; exact credit: Jamarii, 450 & Weekday. No upstream timestamp or independently verified signed movement."
     },
     {
       "t": "mood",
@@ -6217,7 +6217,7 @@
       "d": null,
       "url": "https://audiomack.com/top/songs/dancehall",
       "h": false,
-      "notes": "Official Jamaica Caribbean Top Songs: 200/200 sequential numbered ranks inspected 28 Dec 2026, 03:05–03:18 EST; exact credit: 450 & Weekday. No upstream timestamp or independently verified signed movement."
+      "notes": "Official Jamaica Caribbean Top Songs: 200/200 consecutive numbered ranks inspected 28 Dec 2026, 04:15–04:18 EST; exact credit: 450 & Weekday. No upstream timestamp or independently verified signed movement."
     },
     {
       "t": "notch",
@@ -6229,7 +6229,7 @@
       "d": null,
       "url": "https://audiomack.com/top/songs/dancehall",
       "h": false,
-      "notes": "Official Jamaica Caribbean Top Songs: 200/200 sequential numbered ranks inspected 28 Dec 2026, 03:05–03:18 EST; exact credit: 450 & Weekday. No upstream timestamp or independently verified signed movement."
+      "notes": "Official Jamaica Caribbean Top Songs: 200/200 consecutive numbered ranks inspected 28 Dec 2026, 04:15–04:18 EST; exact credit: 450 & Weekday. No upstream timestamp or independently verified signed movement."
     },
     {
       "t": "notch",
