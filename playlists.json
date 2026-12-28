@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-28T10:26:33Z",
-  "summary": "28 Dec 2026: authorized Spotify ordered reads: 25/34 known playlists fully mapped; 9 retained with old dates (alternate/unmapped track IDs or availability-filtered list). All five Apple Music playlists fully inspected (144/98/103/99/100 ordered tracks), unchanged. 5 Spotify personalized Mix position changes. 10 new Spotify candidates checked: 9 complete, no matching tracks; 1 incomplete. Apple search surfaced existing playlist ID only. Playlist order is not chart rank; personalized Mix order can vary.",
+  "checkedAt": "2026-12-28T17:19:53Z",
+  "summary": "28 Dec 2026: authorized Spotify ordered reads: 25/34 known playlists fully mapped; 9 retained with prior dates (unmapped alternate track IDs or availability-filtered list). All five Apple Music playlists completely inspected (144/98/103/99/100 ordered tracks). No verified position changes. 12 new Spotify candidates: 10 complete, no matches; 2 incomplete. Apple search did not confirm new listings. Positions are playlist order, not chart rank; personalized Mix ordering may vary.",
   "playlists": [
     {
       "n": "Fever",
