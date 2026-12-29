@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-29T08:19:38Z",
-  "summary": "29 Dec 2026 EST: authorized Spotify ordered reads, 25/34 known playlists fully mapped; 9 retained with prior dates (alternate unmapped recording IDs or missing tracks). 5 Apple Music playlists fully inspected in rendered order (144/98/103/99/100 songs); Top Notch #6 Worldwide Riddim (was #5), Code Switch #48 Run Tings (was #47). 11 new Spotify candidates checked: 8 complete, no target matches; 3 incomplete. Apple public search found no new verified playlists. Playlist positions are not chart rankings; personalized Mix ordering may vary.",
+  "checkedAt": "2026-12-29T15:31:36Z",
+  "summary": "29 Dec 2026 EST: authorized Spotify ordered reads: 25/34 known playlists fully mapped; 9 retained with prior dates (unmapped alternate recording IDs or missing tracks). 4 Mix playlists changed order. All 5 Apple Music playlists fully inspected (144/98/103/99/100 songs), unchanged. 11 new Spotify candidates inspected: 9 complete, no target matches; 2 incomplete. Apple public search yielded no new verified playlists. Playlist order is not chart rank; personalized Mix order may vary.",
   "playlists": [
     {
       "n": "Fever",
@@ -1269,7 +1269,7 @@
       "entries": [
         [
           "applause",
-          3
+          5
         ]
       ],
       "date": "29 Dec 2026"
@@ -1283,7 +1283,7 @@
       "entries": [
         [
           "applause",
-          8
+          6
         ]
       ],
       "date": "29 Dec 2026"
@@ -1297,11 +1297,11 @@
       "entries": [
         [
           "applause",
-          13
+          14
         ],
         [
           "imperfections",
-          41
+          44
         ]
       ],
       "date": "29 Dec 2026"
@@ -1315,7 +1315,7 @@
       "entries": [
         [
           "applause",
-          10
+          7
         ]
       ],
       "date": "29 Dec 2026"
