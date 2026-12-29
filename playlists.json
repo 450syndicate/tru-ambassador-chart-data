@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-29T15:31:36Z",
-  "summary": "29 Dec 2026 EST: authorized Spotify ordered reads: 25/34 known playlists fully mapped; 9 retained with prior dates (unmapped alternate recording IDs or missing tracks). 4 Mix playlists changed order. All 5 Apple Music playlists fully inspected (144/98/103/99/100 songs), unchanged. 11 new Spotify candidates inspected: 9 complete, no target matches; 2 incomplete. Apple public search yielded no new verified playlists. Playlist order is not chart rank; personalized Mix order may vary.",
+  "checkedAt": "2026-12-29T22:16:08Z",
+  "summary": "29 Dec 2026 EST: authorized Spotify ordered lists: 25/34 known fully mapped; 9 retained with prior dates (alternate IDs, incomplete counts or pagination). 2 changed: This Is Shakespeare and 2026 Dancehall Top 100. Apple Music Pressure Drop 99/99, Top Notch #5; four known Apple playlists timed out, retained. 11 new Spotify candidates checked, 10 complete, no new verified matches; Apple public search no new verified placements. Playlist order is not streaming rank.",
   "playlists": [
     {
       "n": "Fever",
@@ -695,7 +695,7 @@
         ],
         [
           "brukout",
-          38
+          28
         ]
       ],
       "date": "29 Dec 2026"
@@ -1105,15 +1105,15 @@
       "entries": [
         [
           "days",
-          38
+          31
         ],
         [
           "good",
-          93
+          79
         ],
         [
           "goodole",
-          99
+          85
         ]
       ],
       "date": "29 Dec 2026"
