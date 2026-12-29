@@ -1,14 +1,34 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-29T08:13:11Z",
-  "summary": "29 Dec 2026 EST: discovered all 106 official Apple Music City Top 25 playlists; 5 fully inspected (125 consecutive numbered tracks): Kingston, Fukuoka, Guangzhou, Jakarta and Kuala Lumpur. Top Notch by 450 & Weekday #9 Kingston, unchanged; no other matches in completed cities. 8 attempted cities incomplete (load/timeouts); 93 other cities not inspected during this scan. Prior unverified city rows and dates retained. No upstream timestamp/verified signed movement.",
+  "checkedAt": "2026-12-29T08:19:56Z",
+  "summary": "29 Dec 2026 EST: discovered 106 official Apple Music City Top 25 playlists; 25 fully inspected (625 consecutive numbered songs), including Kingston, Miami, New York, Los Angeles, London, Toronto, San Juan and all 15 cities incomplete in the prior scan. Top Notch by 450 & Weekday #9 Kingston, unchanged; no other matches in completed cities. Remaining 81 cities not inspected in this partial scan; prior unverified rows/dates retained. No upstream timestamp or verified signed movement.",
   "cityCheck": {
     "checked": [
+      "Accra",
+      "Bangkok",
+      "Budapest",
+      "Chengdu",
+      "Copenhagen",
       "Fukuoka",
       "Guangzhou",
       "Jakarta",
       "Kingston",
-      "Kuala Lumpur"
+      "Kuala Lumpur",
+      "Lagos",
+      "Lima",
+      "Liverpool",
+      "London",
+      "Los Angeles",
+      "Manila",
+      "Miami",
+      "Montréal",
+      "Nairobi",
+      "New York City",
+      "Québec City",
+      "San Juan",
+      "Shanghai",
+      "Toronto",
+      "Wuhan"
     ],
     "date": "29 Dec 2026",
     "url": "https://music.apple.com/us/new/top-charts/city-charts"
