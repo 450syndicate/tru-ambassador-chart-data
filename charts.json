@@ -1,8 +1,20 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-29T15:24:37Z",
-  "summary": "29 Dec EST: official US/JM Apple Reggae songs/videos & JM overall songs 200/200 each. US videos: Crawsis #78, Good Morning #109, No Days Off #139; songs Top Notch #70, Wild n' Rich #150. JM Top Notch #16 Reggae/#18 overall. Kworb complete Songs: 450 09:50, Jamarii 10:05 EST; Bermuda sales moved one place. Florida radio #1; current Reggae Vibes reconfirmed. Chartoo indexed US streaming stale/conflicting, iTunes results partial/stale; PopVortex untimestamped. UK/CA, USA iTunes videos, Spotify, YouTube, Shazam, Audiomack, Amazon, Billboard & other radio incomplete/unavailable; retained unverified rows/dates. 81 current/499 history.",
+  "checkedAt": "2026-12-29T16:13:20Z",
+  "summary": "29 Dec EST: Popnable daily Jamaican Songs Top 100 (100/100) confirms No Days Off #61 (+14; proprietary artist-origin ranking). Both current Reggae Vibes Top 25 charts unchanged; Kworb complete Songs snapshots unchanged (450 09:50, Jamarii 10:05 EST), albums excluded. Soundcharts JM/French Guiana and UK iTunes matches reconfirmed. Official US Apple Reggae songs 50/200 only; browser timed out, prior full US/JM/UK/CA rows retained. Indexed Chartoo US songs/videos and iTunes stale; PopVortex untimestamped. Florida ranks not visible in index; Audiomack partial/undated. Spotify, YouTube, Shazam, Amazon, Billboard, US iTunes videos incomplete/unavailable. 82 current/499 history.",
   "rows": [
+    {
+      "t": "days",
+      "r": 61,
+      "s": "Popnable",
+      "c": "Jamaican Songs Daily Top 100 (Popnable ranking)",
+      "l": "Jamaica",
+      "date": "29 Dec 2026",
+      "d": 14,
+      "url": "https://popnable.com/jamaica/charts/top-100-songs",
+      "h": false,
+      "notes": "29 Dec 2026 dated indexed daily chart, 100/100 consecutive ranks inspected: #61 No Days Off, credited to Jamarii; original music-video title confirms Jamarii and 450, produced by Weekday. Up 14 from #75; 168 days on chart. Popnable proprietary artist-origin ranking using video tracking; not official YouTube, national streaming, sales or radio. Methodology: https://popnable.com/about."
+    },
     {
       "t": "days",
       "r": 7,
