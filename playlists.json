@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-28T17:19:53Z",
-  "summary": "28 Dec 2026: authorized Spotify ordered reads: 25/34 known playlists fully mapped; 9 retained with prior dates (unmapped alternate track IDs or availability-filtered list). All five Apple Music playlists completely inspected (144/98/103/99/100 ordered tracks). No verified position changes. 12 new Spotify candidates: 10 complete, no matches; 2 incomplete. Apple search did not confirm new listings. Positions are playlist order, not chart rank; personalized Mix ordering may vary.",
+  "checkedAt": "2026-12-29T01:26:57Z",
+  "summary": "28 Dec 2026 EST: authorized Spotify ordered reads: 25/34 known playlists fully mapped; 9 retained with prior dates (alternate unmapped track IDs or filtered items). This Is Jamarii adds Picture #48; This Is 450 adds Mood #42; This Is Shakespeare adds Bruk Out #38. All 5 Apple Music playlists inspected (144/98/102/98/99 visible ordered rows); Top Notch #5 Worldwide Riddim, Code Switch #47 Run Tings. 23 new Spotify candidates: 19 complete, no matches; 4 incomplete. Apple search found no new verified playlists. Playlist positions are not chart ranks; personalized Mix ordering may vary.",
   "playlists": [
     {
       "n": "Fever",
@@ -86,11 +86,11 @@
           9
         ],
         [
-          "gta",
+          "makeit",
           10
         ],
         [
-          "makeit",
+          "gta",
           11
         ],
         [
@@ -142,35 +142,35 @@
           23
         ],
         [
-          "moonlight",
+          "keeptry",
           24
         ],
         [
-          "anothertime",
+          "shalalah",
           25
         ],
         [
-          "shalalah",
+          "moonlight",
           26
         ],
         [
-          "keeptry",
+          "anothertime",
           27
         ],
         [
-          "somedays",
+          "people",
           28
         ],
         [
-          "people",
+          "somedays",
           29
         ],
         [
-          "nuclear",
+          "style",
           30
         ],
         [
-          "tiny",
+          "nuclear",
           31
         ],
         [
@@ -178,19 +178,19 @@
           32
         ],
         [
-          "style",
+          "tiny",
           33
         ],
         [
-          "realestate",
+          "purpose",
           34
         ],
         [
-          "purpose",
+          "solidasarock",
           35
         ],
         [
-          "solidasarock",
+          "realestate",
           36
         ],
         [
@@ -198,11 +198,11 @@
           37
         ],
         [
-          "gwaan",
+          "fight",
           38
         ],
         [
-          "fight",
+          "gwaan",
           39
         ],
         [
@@ -214,15 +214,15 @@
           41
         ],
         [
-          "fvckrystart",
+          "mytype",
           42
         ],
         [
-          "mytype",
+          "bounce",
           43
         ],
         [
-          "bounce",
+          "fvckrystart",
           44
         ],
         [
@@ -236,6 +236,10 @@
         [
           "tableturn",
           47
+        ],
+        [
+          "picture",
+          48
         ]
       ],
       "date": "28 Dec 2026"
@@ -304,11 +308,11 @@
           14
         ],
         [
-          "crawsis",
+          "tonight",
           15
         ],
         [
-          "tonight",
+          "crawsis",
           16
         ],
         [
@@ -388,11 +392,11 @@
           35
         ],
         [
-          "piecesofme",
+          "lifeline",
           36
         ],
         [
-          "lifeline",
+          "piecesofme",
           37
         ],
         [
@@ -404,27 +408,27 @@
           39
         ],
         [
-          "anomaly",
+          "rumours",
           40
         ],
         [
-          "rumours",
+          "anomaly",
           41
         ],
         [
-          "pleasure",
+          "mood",
           42
         ],
         [
-          "morepanmore",
+          "pleasure",
           43
         ],
         [
-          "waterfall",
+          "morepanmore",
           44
         ],
         [
-          "payfimyfvck",
+          "waterfall",
           45
         ],
         [
@@ -432,19 +436,19 @@
           46
         ],
         [
-          "millions",
+          "payfimyfvck",
           47
         ],
         [
-          "iloveyou",
+          "millions",
           48
         ],
         [
-          "delulu",
+          "iloveyou",
           49
         ],
         [
-          "gyalmagnetraw",
+          "delulu",
           50
         ]
       ],
@@ -547,24 +551,24 @@
           21
         ],
         [
+          "mood",
+          22
+        ],
+        [
           "lonely",
-          23
+          24
         ],
         [
           "iloveyou",
-          25
-        ],
-        [
-          "delulu",
           26
         ],
         [
-          "mood",
+          "delulu",
           27
         ],
         [
           "gta",
-          32
+          33
         ],
         [
           "yttb",
@@ -572,7 +576,7 @@
         ],
         [
           "beastmode",
-          49
+          50
         ]
       ],
       "date": "28 Dec 2026"
@@ -646,7 +650,7 @@
       "entries": [
         [
           "notch",
-          6
+          5
         ]
       ]
     },
@@ -688,6 +692,10 @@
         [
           "mirror",
           1
+        ],
+        [
+          "brukout",
+          38
         ]
       ],
       "date": "28 Dec 2026"
@@ -997,7 +1005,7 @@
         ],
         [
           "codeswitch",
-          48
+          47
         ]
       ]
     },
