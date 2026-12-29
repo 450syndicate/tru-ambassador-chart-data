@@ -1,34 +1,26 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-29T08:19:56Z",
-  "summary": "29 Dec 2026 EST: discovered 106 official Apple Music City Top 25 playlists; 25 fully inspected (625 consecutive numbered songs), including Kingston, Miami, New York, Los Angeles, London, Toronto, San Juan and all 15 cities incomplete in the prior scan. Top Notch by 450 & Weekday #9 Kingston, unchanged; no other matches in completed cities. Remaining 81 cities not inspected in this partial scan; prior unverified rows/dates retained. No upstream timestamp or verified signed movement.",
+  "checkedAt": "2026-12-29T15:25:30Z",
+  "summary": "29 Dec 2026 EST: discovered all 106 official Apple Music City Top 25 playlists; 17 fully inspected (425 consecutive numbered songs), including Kingston, Miami, New York City, Los Angeles, London, Toronto, San Juan, Birmingham, Manchester and major African and US cities. Top Notch by 450 & Weekday #9 Kingston, unchanged; no other matches in inspected cities. Remaining 89 cities not inspected; prior unverified rows/dates retained. No upstream timestamp or verified signed movement.",
   "cityCheck": {
     "checked": [
       "Accra",
-      "Bangkok",
-      "Budapest",
-      "Chengdu",
-      "Copenhagen",
-      "Fukuoka",
-      "Guangzhou",
-      "Jakarta",
+      "Atlanta",
+      "Birmingham",
+      "Chicago",
+      "Houston",
+      "Johannesburg",
       "Kingston",
-      "Kuala Lumpur",
       "Lagos",
-      "Lima",
-      "Liverpool",
       "London",
       "Los Angeles",
-      "Manila",
+      "Manchester",
       "Miami",
-      "Montréal",
       "Nairobi",
       "New York City",
-      "Québec City",
       "San Juan",
-      "Shanghai",
       "Toronto",
-      "Wuhan"
+      "Washington, D.C."
     ],
     "date": "29 Dec 2026",
     "url": "https://music.apple.com/us/new/top-charts/city-charts"
@@ -122,7 +114,7 @@
       "d": null,
       "url": "https://music.apple.com/us/playlist/top-25-kingston/pl.66938025d1cf488093eeaee2b93b888b",
       "h": false,
-      "notes": "Official Apple Music Kingston City Top 25: all 25 consecutive numbered tracks inspected 29 Dec 2026, 03:07–03:11 EST scan window; exact Top Notch #9 (450 & Weekday); unchanged, no upstream timestamp or verified signed movement.",
+      "notes": "Official Apple Music Kingston City Top 25: all 25 consecutive numbered tracks inspected 29 Dec 2026, 10:07–10:22 EST check window; exact Top Notch #9 (450, Weekday); unchanged, no upstream timestamp or verified signed movement.",
       "city": "Kingston"
     }
   ],
