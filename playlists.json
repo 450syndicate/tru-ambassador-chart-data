@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-30T05:33:31Z",
-  "summary": "30 Dec 2026 EST: Spotify authorized ordered lists: 25/34 known fully mapped; 9 retained with prior dates due to alternate unmapped IDs or incomplete count. 4 Spotify lists changed, including This Is Weekday and This Is Jamarii. All 5 known Apple Music playlists fully inspected (144, 98, 102, 98 and 99 songs); Worldwide Riddim and Run Tings changed. 11 new Spotify candidates fully inspected with no verified matches; Apple public search found no new verified playlists. Positions are playlist order, not streaming chart rank.",
+  "checkedAt": "2026-12-30T12:17:45Z",
+  "summary": "30 Dec 2026 EST: Spotify authorized ordered lists checked: 25/34 known fully mapped, 9 retained with prior dates due to alternate unmapped track IDs or incomplete counts. Five known Spotify mixes changed. All 5 known Apple Music playlists fully inspected (144, 98, 102, 98, 99 songs), all unchanged. Of 15 new Spotify candidates, 11 fully inspected with no verified matches; 4 incomplete, none confirmed. Apple public search found no new verified playlist. Positions are playlist order, not chart ranks.",
   "playlists": [
     {
       "n": "Fever",
@@ -1223,7 +1223,7 @@
       "entries": [
         [
           "notch",
-          5
+          6
         ]
       ],
       "date": "30 Dec 2026"
@@ -1237,7 +1237,7 @@
       "entries": [
         [
           "notch",
-          3
+          4
         ]
       ],
       "date": "30 Dec 2026"
@@ -1265,7 +1265,7 @@
       "entries": [
         [
           "applause",
-          5
+          8
         ]
       ],
       "date": "30 Dec 2026"
@@ -1293,11 +1293,11 @@
       "entries": [
         [
           "applause",
-          14
+          16
         ],
         [
           "imperfections",
-          44
+          43
         ]
       ],
       "date": "30 Dec 2026"
@@ -1311,7 +1311,7 @@
       "entries": [
         [
           "applause",
-          7
+          10
         ]
       ],
       "date": "30 Dec 2026"
