@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-29T22:16:08Z",
-  "summary": "29 Dec 2026 EST: authorized Spotify ordered lists: 25/34 known fully mapped; 9 retained with prior dates (alternate IDs, incomplete counts or pagination). 2 changed: This Is Shakespeare and 2026 Dancehall Top 100. Apple Music Pressure Drop 99/99, Top Notch #5; four known Apple playlists timed out, retained. 11 new Spotify candidates checked, 10 complete, no new verified matches; Apple public search no new verified placements. Playlist order is not streaming rank.",
+  "checkedAt": "2026-12-30T05:33:31Z",
+  "summary": "30 Dec 2026 EST: Spotify authorized ordered lists: 25/34 known fully mapped; 9 retained with prior dates due to alternate unmapped IDs or incomplete count. 4 Spotify lists changed, including This Is Weekday and This Is Jamarii. All 5 known Apple Music playlists fully inspected (144, 98, 102, 98 and 99 songs); Worldwide Riddim and Run Tings changed. 11 new Spotify candidates fully inspected with no verified matches; Apple public search found no new verified playlists. Positions are playlist order, not streaming chart rank.",
   "playlists": [
     {
       "n": "Fever",
@@ -19,14 +19,14 @@
           60
         ]
       ],
-      "date": "29 Dec 2026"
+      "date": "30 Dec 2026"
     },
     {
       "n": "All Reggae",
       "s": "Apple Music",
       "by": "Apple Music",
       "url": "https://music.apple.com/jm/playlist/all-reggae/pl.70e5370006504b09bff1119a281119f0",
-      "date": "29 Dec 2026",
+      "date": "30 Dec 2026",
       "entries": [
         [
           "notch",
@@ -66,11 +66,11 @@
           4
         ],
         [
-          "suppose",
+          "guestlist",
           5
         ],
         [
-          "guestlist",
+          "suppose",
           6
         ],
         [
@@ -90,19 +90,19 @@
           10
         ],
         [
-          "gta",
+          "chattychatty",
           11
         ],
         [
-          "chattychatty",
+          "gta",
           12
         ],
         [
-          "burymiheart",
+          "noescape",
           13
         ],
         [
-          "noescape",
+          "burymiheart",
           14
         ],
         [
@@ -142,15 +142,15 @@
           23
         ],
         [
-          "keeptry",
+          "shalalah",
           24
         ],
         [
-          "shalalah",
+          "moonlight",
           25
         ],
         [
-          "moonlight",
+          "keeptry",
           26
         ],
         [
@@ -158,23 +158,23 @@
           27
         ],
         [
-          "people",
+          "picture",
           28
         ],
         [
-          "somedays",
+          "people",
           29
         ],
         [
-          "style",
+          "somedays",
           30
         ],
         [
-          "nuclear",
+          "style",
           31
         ],
         [
-          "teef",
+          "nuclear",
           32
         ],
         [
@@ -186,19 +186,19 @@
           34
         ],
         [
-          "solidasarock",
+          "teef",
           35
         ],
         [
-          "realestate",
+          "solidasarock",
           36
         ],
         [
-          "daadaadee",
+          "realestate",
           37
         ],
         [
-          "fight",
+          "daadaadee",
           38
         ],
         [
@@ -206,11 +206,11 @@
           39
         ],
         [
-          "fuckponhim",
+          "fight",
           40
         ],
         [
-          "foreverevil",
+          "fuckponhim",
           41
         ],
         [
@@ -218,15 +218,15 @@
           42
         ],
         [
-          "bounce",
+          "foreverevil",
           43
         ],
         [
-          "fvckrystart",
+          "bounce",
           44
         ],
         [
-          "everyday",
+          "fvckrystart",
           45
         ],
         [
@@ -234,15 +234,15 @@
           46
         ],
         [
-          "tableturn",
+          "everyday",
           47
         ],
         [
-          "picture",
+          "tableturn",
           48
         ]
       ],
-      "date": "29 Dec 2026"
+      "date": "30 Dec 2026"
     },
     {
       "n": "This Is 450",
@@ -368,11 +368,11 @@
           29
         ],
         [
-          "whatif",
+          "behonest",
           30
         ],
         [
-          "behonest",
+          "whatif",
           31
         ],
         [
@@ -380,11 +380,11 @@
           32
         ],
         [
-          "milesoff",
+          "roses",
           33
         ],
         [
-          "roses",
+          "milesoff",
           34
         ],
         [
@@ -416,11 +416,11 @@
           41
         ],
         [
-          "mood",
+          "pleasure",
           42
         ],
         [
-          "pleasure",
+          "mood",
           43
         ],
         [
@@ -432,11 +432,11 @@
           45
         ],
         [
-          "lonely",
+          "payfimyfvck",
           46
         ],
         [
-          "payfimyfvck",
+          "lonely",
           47
         ],
         [
@@ -452,14 +452,14 @@
           50
         ]
       ],
-      "date": "29 Dec 2026"
+      "date": "30 Dec 2026"
     },
     {
       "n": "Breaking Reggae",
       "s": "Apple Music",
       "by": "Apple Music",
       "url": "https://music.apple.com/hr/playlist/breaking-reggae/pl.93db219da1b547b6add3123f999a90ed",
-      "date": "29 Dec 2026",
+      "date": "30 Dec 2026",
       "entries": [
         [
           "codeswitch",
@@ -488,7 +488,7 @@
         ],
         [
           "notch",
-          4
+          3
         ],
         [
           "world",
@@ -573,13 +573,9 @@
         [
           "yttb",
           36
-        ],
-        [
-          "beastmode",
-          50
         ]
       ],
-      "date": "29 Dec 2026"
+      "date": "30 Dec 2026"
     },
     {
       "n": "New Dancehall 2026 🇯🇲 Official",
@@ -639,18 +635,18 @@
           154
         ]
       ],
-      "date": "29 Dec 2026"
+      "date": "30 Dec 2026"
     },
     {
       "n": "Worldwide Riddim",
       "s": "Apple Music",
       "by": "Apple Music",
       "url": "https://music.apple.com/mx/playlist/worldwide-riddim/pl.6b5b097ae9904504ab9229a39b9e0062?l=en-GB",
-      "date": "29 Dec 2026",
+      "date": "30 Dec 2026",
       "entries": [
         [
           "notch",
-          6
+          5
         ]
       ]
     },
@@ -666,7 +662,7 @@
           20
         ]
       ],
-      "date": "29 Dec 2026"
+      "date": "30 Dec 2026"
     },
     {
       "n": "This Is Nhance",
@@ -680,7 +676,7 @@
           30
         ]
       ],
-      "date": "29 Dec 2026"
+      "date": "30 Dec 2026"
     },
     {
       "n": "This Is Shakespeare",
@@ -698,7 +694,7 @@
           28
         ]
       ],
-      "date": "29 Dec 2026"
+      "date": "30 Dec 2026"
     },
     {
       "n": "R&B Connect",
@@ -712,7 +708,7 @@
           80
         ]
       ],
-      "date": "29 Dec 2026"
+      "date": "30 Dec 2026"
     },
     {
       "n": "This Is Valiant",
@@ -726,7 +722,7 @@
           10
         ]
       ],
-      "date": "29 Dec 2026"
+      "date": "30 Dec 2026"
     },
     {
       "n": "This Is Shaneil Muir",
@@ -740,7 +736,7 @@
           5
         ]
       ],
-      "date": "29 Dec 2026"
+      "date": "30 Dec 2026"
     },
     {
       "n": "New Reggae 2027 🇯🇲 — Latest Songs & Riddims",
@@ -754,7 +750,7 @@
           2
         ]
       ],
-      "date": "29 Dec 2026"
+      "date": "30 Dec 2026"
     },
     {
       "n": "Top 100 Weekly: Jamaica",
@@ -772,7 +768,7 @@
           94
         ]
       ],
-      "date": "29 Dec 2026"
+      "date": "30 Dec 2026"
     },
     {
       "n": "JAMAICAN DANCEHALL TRENDING HITS 2026🎵🔥",
@@ -944,7 +940,7 @@
           130
         ]
       ],
-      "date": "29 Dec 2026"
+      "date": "30 Dec 2026"
     },
     {
       "n": "2026 Dancehall Bedroom Mix💦🛏️",
@@ -958,7 +954,7 @@
           4
         ]
       ],
-      "date": "29 Dec 2026"
+      "date": "30 Dec 2026"
     },
     {
       "n": "2026 Soca & Dancehall Mix",
@@ -976,7 +972,7 @@
           165
         ]
       ],
-      "date": "29 Dec 2026"
+      "date": "30 Dec 2026"
     },
     {
       "n": "Bedroom Dancehall 😏💦",
@@ -990,14 +986,14 @@
           133
         ]
       ],
-      "date": "29 Dec 2026"
+      "date": "30 Dec 2026"
     },
     {
       "n": "Run Tings",
       "s": "Apple Music",
       "by": "Apple Music Reggae",
       "url": "https://music.apple.com/mw/playlist/run-tings/pl.e75fb4f0f6f649a89f7c28ef4cc0442f",
-      "date": "29 Dec 2026",
+      "date": "30 Dec 2026",
       "entries": [
         [
           "notch",
@@ -1005,7 +1001,7 @@
         ],
         [
           "codeswitch",
-          48
+          47
         ]
       ]
     },
@@ -1014,7 +1010,7 @@
       "s": "Apple Music",
       "by": "Apple Music",
       "url": "https://music.apple.com/es/playlist/pressure-drop/pl.863b5b8f54b947e5beee578e171bb27d?l=en-GB",
-      "date": "29 Dec 2026",
+      "date": "30 Dec 2026",
       "entries": [
         [
           "notch",
@@ -1109,14 +1105,14 @@
         ],
         [
           "good",
-          79
+          76
         ],
         [
           "goodole",
-          85
+          82
         ]
       ],
-      "date": "29 Dec 2026"
+      "date": "30 Dec 2026"
     },
     {
       "n": "🇯🇲 New 2026 Clean Dancehall Playlist  Mix🔥Updated weekly,  Positive Jamaican music, Best Songs only!!",
@@ -1230,7 +1226,7 @@
           5
         ]
       ],
-      "date": "29 Dec 2026"
+      "date": "30 Dec 2026"
     },
     {
       "n": "Blurbabyy Mix",
@@ -1244,7 +1240,7 @@
           3
         ]
       ],
-      "date": "29 Dec 2026"
+      "date": "30 Dec 2026"
     },
     {
       "n": "Reggae Tastemaker",
@@ -1258,7 +1254,7 @@
           23
         ]
       ],
-      "date": "29 Dec 2026"
+      "date": "30 Dec 2026"
     },
     {
       "n": "Clauby Mix",
@@ -1272,7 +1268,7 @@
           5
         ]
       ],
-      "date": "29 Dec 2026"
+      "date": "30 Dec 2026"
     },
     {
       "n": "Gidiona Balentina Mix",
@@ -1286,7 +1282,7 @@
           6
         ]
       ],
-      "date": "29 Dec 2026"
+      "date": "30 Dec 2026"
     },
     {
       "n": "DANNY_SZN Mix",
@@ -1304,7 +1300,7 @@
           44
         ]
       ],
-      "date": "29 Dec 2026"
+      "date": "30 Dec 2026"
     },
     {
       "n": "Bigode da Mooca Mix",
@@ -1318,7 +1314,7 @@
           7
         ]
       ],
-      "date": "29 Dec 2026"
+      "date": "30 Dec 2026"
     },
     {
       "n": "Jamarii, 450 - No Days Off ( Official Music Video )",
