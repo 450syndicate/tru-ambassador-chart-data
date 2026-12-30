@@ -1,25 +1,39 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-29T22:16:08Z",
-  "summary": "29 Dec 2026 EST: discovered all 106 official Apple Music City Top 25 playlists; 14 fully inspected (350 consecutive ranks), including Kingston, Miami, New York City, Los Angeles, Atlanta, London, Toronto, San Juan, Birmingham, Manchester, Accra, Lagos, Nairobi and Johannesburg. Top Notch by 450 & Weekday #9 Kingston, unchanged; no other matches in inspected cities. Remaining 92 cities not inspected; prior unverified rows/dates retained. No upstream timestamp or verified signed movement.",
+  "checkedAt": "2026-12-30T05:33:31Z",
+  "summary": "30 Dec 2026 EST: discovered all 106 official Apple Music City Top 25 playlists; 28 fully inspected (700 consecutive numbered songs), including Kingston, major US/UK/Canadian cities, Lagos, Accra, Nairobi and Santo Domingo. Top Notch by 450 & Weekday #9 Kingston, unchanged; no other exact artist matches in inspected cities. Remaining 78 cities were not completely inspected (some rendered no rows or timed out); prior unverified rows/dates retained. No upstream timestamp or verified signed movement.",
   "cityCheck": {
     "checked": [
       "Accra",
+      "Almaty",
       "Atlanta",
+      "Auckland",
+      "Austin",
+      "Bangkok",
+      "Berlin",
       "Birmingham",
-      "Johannesburg",
+      "Chicago",
+      "Dublin",
+      "Houston",
       "Kingston",
       "Lagos",
+      "Liverpool",
       "London",
       "Los Angeles",
       "Manchester",
       "Miami",
+      "Montréal",
       "Nairobi",
+      "Nashville",
       "New York City",
+      "Paris",
+      "San Francisco",
       "San Juan",
+      "Santo Domingo",
+      "Seattle",
       "Toronto"
     ],
-    "date": "29 Dec 2026",
+    "date": "30 Dec 2026",
     "url": "https://music.apple.com/us/new/top-charts/city-charts"
   },
   "rows": [
@@ -107,11 +121,11 @@
       "s": "Apple Music",
       "l": "Kingston, Jamaica",
       "c": "City Top 25",
-      "date": "29 Dec 2026",
+      "date": "30 Dec 2026",
       "d": null,
       "url": "https://music.apple.com/us/playlist/top-25-kingston/pl.66938025d1cf488093eeaee2b93b888b",
       "h": false,
-      "notes": "Official Apple Music Kingston City Top 25: all 25 consecutive numbered tracks inspected 29 Dec 2026, 17:04–17:13 EST check window; exact Top Notch #9, 450 & Weekday; unchanged. No upstream timestamp or verified signed movement.",
+      "notes": "Official Apple Music Kingston City Top 25: all 25 consecutive numbered songs inspected 30 Dec 2026 EST; exact Top Notch #9, 450 & Weekday, artist ID 1458532764 and song ID 6835633581; unchanged. No upstream timestamp or verified signed movement.",
       "city": "Kingston"
     }
   ],
@@ -121,7 +135,7 @@
       "s": "Apple Music",
       "by": "Apple Music",
       "url": "https://music.apple.com/us/playlist/top-25-kingston/pl.66938025d1cf488093eeaee2b93b888b",
-      "date": "29 Dec 2026",
+      "date": "30 Dec 2026",
       "entries": [
         [
           "notch",
