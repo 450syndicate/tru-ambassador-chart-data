@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-31T16:12:48Z",
-  "summary": "31 Dec 2026 EST: official Apple Reggae songs US/JM/UK/CA 200/200, videos US/JM/CA 200/200, UK 199/200 with duplicate titles; JM overall 199/200. Kworb complete Songs 450 11:05, Jamarii Dec 30 23:35 EST. Chartoo live security block; newer indexed Modern Dancehall sales exact matches, US Apple tracker ranks differ from official. PopVortex/US Reggae sales indexed no matches, iTunes videos unverified; UK/CA sales partial. Florida rank column blank; Observer Dec 30 confirms #1. Reggae Vibes and Soundcharts reconfirmed. Direct Spotify, Audiomack, YouTube, Shazam, Deezer, Amazon, Billboard not fully verified; retained older unverified rows. 80 current/499 history.",
+  "checkedAt": "2026-12-31T16:18:41Z",
+  "summary": "31 Dec 2026 EST: official Apple Reggae songs US/JM/UK/CA 200/200, videos US/JM/CA 200/200, UK 199/200 with duplicate titles; JM overall 199/200. Kworb complete Songs 450 11:05, Jamarii Dec 30 23:35 EST. Audiomack JM 200/200, US 199/200. Chartoo live security block; newer indexed Modern Dancehall sales exact matches; US Apple tracker differs from official. PopVortex live no target matches; iTunes videos unverified, UK/CA sales partial. Florida rank column blank; Observer Dec 30 confirms #1. Reggae Vibes and Soundcharts reconfirmed. Direct Spotify, YouTube, Shazam, Deezer, Amazon, Billboard not fully verified; prior unverified rows retained. 80 current/499 history.",
   "rows": [
     {
       "t": "days",
@@ -205,7 +205,7 @@
       "d": null,
       "url": "https://audiomack.com/top/songs/dancehall",
       "h": false,
-      "notes": "Official Jamaica Caribbean Top Songs: 200/200 consecutive numbered ranks inspected live 31 Dec 2026, 10:13–10:15 EST; exact credit 450 & Weekday. No upstream timestamp or movement. Select Jamaica in country menu."
+      "notes": "Official Jamaica Caribbean Top Songs: 200/200 consecutive numbered entries inspected live 31 Dec 2026, 11:16–11:18 EST; exact credit 450 & Weekday. No upstream timestamp or signed movement. Select Jamaica in country menu."
     },
     {
       "t": "mood",
@@ -217,7 +217,7 @@
       "d": null,
       "url": "https://audiomack.com/top/songs/dancehall",
       "h": false,
-      "notes": "Official Jamaica Caribbean Top Songs: 200/200 consecutive numbered ranks inspected live 31 Dec 2026, 10:13–10:15 EST; exact credit 450 & Weekday. No upstream timestamp or movement. Select Jamaica in country menu."
+      "notes": "Official Jamaica Caribbean Top Songs: 200/200 consecutive numbered entries inspected live 31 Dec 2026, 11:16–11:18 EST; exact credit 450 & Weekday. No upstream timestamp or signed movement. Select Jamaica in country menu."
     },
     {
       "t": "days",
@@ -229,7 +229,7 @@
       "d": null,
       "url": "https://audiomack.com/top/songs/dancehall",
       "h": false,
-      "notes": "Official Jamaica Caribbean Top Songs: 200/200 consecutive numbered ranks inspected live 31 Dec 2026, 10:13–10:15 EST; exact credit Jamarii, 450 & Weekday. No upstream timestamp or movement. Select Jamaica in country menu."
+      "notes": "Official Jamaica Caribbean Top Songs: 200/200 consecutive numbered entries inspected live 31 Dec 2026, 11:16–11:18 EST; exact credit Jamarii, 450 & Weekday. No upstream timestamp or signed movement. Select Jamaica in country menu."
     },
     {
       "t": "notokay",
@@ -241,7 +241,7 @@
       "d": null,
       "url": "https://audiomack.com/top/songs/dancehall",
       "h": false,
-      "notes": "Official Jamaica Caribbean Top Songs: 200/200 consecutive numbered ranks inspected live 31 Dec 2026, 10:13–10:15 EST; exact credit 450 & Weekday. No upstream timestamp or movement. Select Jamaica in country menu."
+      "notes": "Official Jamaica Caribbean Top Songs: 200/200 consecutive numbered entries inspected live 31 Dec 2026, 11:16–11:18 EST; exact credit 450 & Weekday. No upstream timestamp or signed movement. Select Jamaica in country menu."
     },
     {
       "t": "mirror",
@@ -253,7 +253,7 @@
       "d": null,
       "url": "https://audiomack.com/top/songs/dancehall",
       "h": false,
-      "notes": "Official Jamaica Caribbean Top Songs: 200/200 consecutive numbered ranks inspected live 31 Dec 2026, 10:13–10:15 EST; exact credit Jamarii & Shakespeare. No upstream timestamp or movement. Select Jamaica in country menu."
+      "notes": "Official Jamaica Caribbean Top Songs: 200/200 consecutive numbered entries inspected live 31 Dec 2026, 11:16–11:18 EST; exact credit Jamarii & Shakespeare. No upstream timestamp or signed movement. Select Jamaica in country menu."
     },
     {
       "t": "notch",
@@ -265,7 +265,7 @@
       "d": null,
       "url": "https://audiomack.com/top/songs/dancehall",
       "h": false,
-      "notes": "Official United States Caribbean Top Songs: 199/200 consecutive numbered ranks inspected live 31 Dec 2026, 10:13–10:15 EST; exact credit 450 & Weekday. No upstream timestamp or movement. Rank 200 unavailable; prior unmatched rows retained. Select United States in country menu."
+      "notes": "Official United States Caribbean Top Songs: 199/200 consecutive numbered entries inspected live 31 Dec 2026, 11:16–11:18 EST; exact credit 450 & Weekday. No upstream timestamp or signed movement. Rank 200 unavailable; prior unmatched rows retained. Select United States in country menu."
     },
     {
       "t": "mood",
@@ -277,7 +277,7 @@
       "d": null,
       "url": "https://audiomack.com/top/songs/dancehall",
       "h": false,
-      "notes": "Official United States Caribbean Top Songs: 199/200 consecutive numbered ranks inspected live 31 Dec 2026, 10:13–10:15 EST; exact credit 450 & Weekday. No upstream timestamp or movement. Rank 200 unavailable; prior unmatched rows retained. Select United States in country menu."
+      "notes": "Official United States Caribbean Top Songs: 199/200 consecutive numbered entries inspected live 31 Dec 2026, 11:16–11:18 EST; exact credit 450 & Weekday. No upstream timestamp or signed movement. Rank 200 unavailable; prior unmatched rows retained. Select United States in country menu."
     },
     {
       "t": "days",
@@ -289,7 +289,7 @@
       "d": null,
       "url": "https://audiomack.com/top/songs/dancehall",
       "h": false,
-      "notes": "Official United States Caribbean Top Songs: 199/200 consecutive numbered ranks inspected live 31 Dec 2026, 10:13–10:15 EST; exact credit Jamarii, 450 & Weekday. No upstream timestamp or movement. Rank 200 unavailable; prior unmatched rows retained. Select United States in country menu."
+      "notes": "Official United States Caribbean Top Songs: 199/200 consecutive numbered entries inspected live 31 Dec 2026, 11:16–11:18 EST; exact credit Jamarii, 450 & Weekday. No upstream timestamp or signed movement. Rank 200 unavailable; prior unmatched rows retained. Select United States in country menu."
     },
     {
       "t": "notokay",
@@ -301,7 +301,7 @@
       "d": null,
       "url": "https://audiomack.com/top/songs/dancehall",
       "h": false,
-      "notes": "Official United States Caribbean Top Songs: 199/200 consecutive numbered ranks inspected live 31 Dec 2026, 10:13–10:15 EST; exact credit 450 & Weekday. No upstream timestamp or movement. Rank 200 unavailable; prior unmatched rows retained. Select United States in country menu."
+      "notes": "Official United States Caribbean Top Songs: 199/200 consecutive numbered entries inspected live 31 Dec 2026, 11:16–11:18 EST; exact credit 450 & Weekday. No upstream timestamp or signed movement. Rank 200 unavailable; prior unmatched rows retained. Select United States in country menu."
     },
     {
       "t": "mirror",
@@ -313,7 +313,7 @@
       "d": null,
       "url": "https://audiomack.com/top/songs/dancehall",
       "h": false,
-      "notes": "Official United States Caribbean Top Songs: 199/200 consecutive numbered ranks inspected live 31 Dec 2026, 10:13–10:15 EST; exact credit Jamarii & Shakespeare. No upstream timestamp or movement. Rank 200 unavailable; prior unmatched rows retained. Select United States in country menu."
+      "notes": "Official United States Caribbean Top Songs: 199/200 consecutive numbered entries inspected live 31 Dec 2026, 11:16–11:18 EST; exact credit Jamarii & Shakespeare. No upstream timestamp or signed movement. Rank 200 unavailable; prior unmatched rows retained. Select United States in country menu."
     },
     {
       "t": "notch",
