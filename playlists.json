@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-30T19:16:00Z",
-  "summary": "30 Dec 2026 EST: authorized Spotify ordered lists: 25/34 known fully mapped; 9 retained with old dates (alternate track IDs or truncated/incomplete counts). 1 known Spotify placements changed. All five known Apple Music playlists fully inspected (144, 98, 102, 98, 99 songs), unchanged. 11/11 new relevant Spotify candidates fully inspected; 0 new verified playlists. Apple public search found no new verified lists. Positions are playlist order, not charts.",
+  "checkedAt": "2026-12-31T02:24:05Z",
+  "summary": "30 Dec 2026 EST: authorized Spotify checked all 34 known lists; 25 fully mapped, 9 retained (alternate track IDs or incomplete counts). 2 verified placement lists changed. Two new relevant public Spotify candidates fully inspected, neither contained exact artist tracks. Apple public search yielded no verified new placements; browser connection timed out, so five known Apple Music playlists retained with prior dates. Positions are playlist order, not charts.",
   "playlists": [
     {
       "n": "Fever",
@@ -705,7 +705,7 @@
       "entries": [
         [
           "good",
-          80
+          81
         ]
       ],
       "date": "30 Dec 2026"
@@ -937,7 +937,7 @@
       "entries": [
         [
           "badgyal",
-          133
+          134
         ]
       ],
       "date": "30 Dec 2026"
