@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-31T09:20:03Z",
-  "summary": "31 Dec 2026 EST: verified an additional existing catalog recording, We Love Di Gal Dem (feat. 450), by Shaggy & 450, via official Spotify track ID and metadata; discovered through VP Records playlist. Not confirmed as a new release. Last daily audience and play metrics verified 30 Dec 2026 (450 482,753; Jamarii 116,620); listener, play and release dates unchanged. No new metrics claimed.",
+  "checkedAt": "2026-12-31T16:13:52Z",
+  "summary": "31 Dec 2026 EST: verified additional song Thunda, Deno Crazy, 450, Falconn, in official Spotify playlist metadata (track ID, duration, cover and credits); not confirmed as a new release. Daily audience/play metrics last verified 30 Dec 2026 (450 482,753; Jamarii 116,620); existing audienceDate, playsDate and releaseDate unchanged. Prior catalog entries preserved.",
   "artists": [
     {
       "n": "Jamarii",
@@ -951,6 +951,15 @@
       "url": "https://open.spotify.com/track/483vxSQb6WcsgJB11219O5",
       "preview": "https://p.scdn.co/mp3-preview/eec6cf81d75caced03b00de4366eaedb067a008a.mp3",
       "secs": 146
+    },
+    "thunda": {
+      "n": "Thunda",
+      "a": "Deno Crazy, 450, Falconn",
+      "img": "https://i.scdn.co/image/ab67616d0000b27351c47a20107185b96d3c7645",
+      "url": "https://open.spotify.com/track/6bzGsrzTDC3IS1lNVOjAJ2",
+      "preview": "",
+      "secs": 162,
+      "apple": ""
     }
   }
 }
