@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-31T09:20:27Z",
-  "summary": "31 Dec 2026 EST: all five known Apple Music playlists fully inspected (541 songs), positions unchanged. Spotify checked 34 known lists, 20 fully mapped; 14 retained at prior dates due to incomplete counts/alternate IDs or inaccessible results. Seven additional public Spotify lists fully inspected: VP Records Dancehall 2026 | New has four exact target placements (Shaggy & 450 at #55; Good Ole #128, Self Worth #349, Make It #423); other six no exact matches. No new Apple playlist confirmed. Positions are playlist order, not chart ranks.",
+  "checkedAt": "2026-12-31T16:20:57Z",
+  "summary": "31 Dec 2026 EST: 5/5 known Apple Music playlists fully inspected (541 ordered songs). Spotify: 34/35 known playlists fully inspected, exact track IDs or matching title, credits and duration; Clauby Mix no matches and removed. Gyal Tunes Bruk Out partial (280/282): confirmed prior songs and Wild n' Rich, Thunda; order unverified, null positions. Five additional Spotify lists inspected, no exact matches. No new Apple playlist confirmed. Placements are playlist order, not chart ranks.",
   "playlists": [
     {
       "n": "Fever",
@@ -106,15 +106,15 @@
           14
         ],
         [
-          "yttb",
+          "notsorry",
           15
         ],
         [
-          "question",
+          "yttb",
           16
         ],
         [
-          "notsorry",
+          "question",
           17
         ],
         [
@@ -122,11 +122,11 @@
           18
         ],
         [
-          "jealous",
+          "everlasting",
           19
         ],
         [
-          "everlasting",
+          "jealous",
           20
         ],
         [
@@ -138,27 +138,27 @@
           22
         ],
         [
-          "fidicountry",
+          "picture",
           23
         ],
         [
-          "shalalah",
+          "fidicountry",
           24
         ],
         [
-          "moonlight",
+          "shalalah",
           25
         ],
         [
-          "keeptry",
+          "somedays",
           26
         ],
         [
-          "anothertime",
+          "moonlight",
           27
         ],
         [
-          "picture",
+          "keeptry",
           28
         ],
         [
@@ -166,7 +166,7 @@
           29
         ],
         [
-          "somedays",
+          "anothertime",
           30
         ],
         [
@@ -174,23 +174,23 @@
           31
         ],
         [
-          "nuclear",
+          "purpose",
           32
         ],
         [
-          "tiny",
+          "nuclear",
           33
         ],
         [
-          "purpose",
+          "teef",
           34
         ],
         [
-          "teef",
+          "solidasarock",
           35
         ],
         [
-          "solidasarock",
+          "tiny",
           36
         ],
         [
@@ -214,11 +214,11 @@
           41
         ],
         [
-          "mytype",
+          "foreverevil",
           42
         ],
         [
-          "foreverevil",
+          "fvckrystart",
           43
         ],
         [
@@ -226,7 +226,7 @@
           44
         ],
         [
-          "fvckrystart",
+          "mytype",
           45
         ],
         [
@@ -256,11 +256,11 @@
           1
         ],
         [
-          "good",
+          "notch",
           2
         ],
         [
-          "notch",
+          "good",
           3
         ],
         [
@@ -384,43 +384,43 @@
           33
         ],
         [
-          "milesoff",
+          "overwhelming",
           34
         ],
         [
-          "overwhelming",
+          "milesoff",
           35
         ],
         [
-          "lifeline",
+          "mood",
           36
         ],
         [
-          "piecesofme",
+          "lifeline",
           37
         ],
         [
-          "upsidedown",
+          "piecesofme",
           38
         ],
         [
-          "confession",
+          "upsidedown",
           39
         ],
         [
-          "rumours",
+          "confession",
           40
         ],
         [
-          "anomaly",
+          "rumours",
           41
         ],
         [
-          "pleasure",
+          "anomaly",
           42
         ],
         [
-          "mood",
+          "pleasure",
           43
         ],
         [
@@ -428,15 +428,15 @@
           44
         ],
         [
-          "waterfall",
+          "lonely",
           45
         ],
         [
-          "payfimyfvck",
+          "waterfall",
           46
         ],
         [
-          "lonely",
+          "payfimyfvck",
           47
         ],
         [
@@ -483,11 +483,11 @@
           1
         ],
         [
-          "good",
+          "notch",
           2
         ],
         [
-          "notch",
+          "good",
           3
         ],
         [
@@ -543,15 +543,15 @@
           19
         ],
         [
-          "staytonight",
+          "mood",
           20
         ],
         [
-          "upsidedown",
+          "staytonight",
           21
         ],
         [
-          "mood",
+          "upsidedown",
           22
         ],
         [
@@ -578,7 +578,7 @@
       "date": "31 Dec 2026"
     },
     {
-      "n": "New Dancehall 2026 🇯🇲 Official",
+      "n": "New Dancehall 2027 🇯🇲 Official",
       "by": "Island Ting",
       "s": "Spotify",
       "url": "https://open.spotify.com/playlist/7BSOtcmHO8enyDLGteYQFN",
@@ -601,7 +601,7 @@
           90
         ]
       ],
-      "date": "26 Dec 2026"
+      "date": "31 Dec 2026"
     },
     {
       "n": "New Dancehall 2027 🇯🇲 — Latest Songs & Riddims",
@@ -673,7 +673,7 @@
       "entries": [
         [
           "makeit",
-          30
+          29
         ]
       ],
       "date": "31 Dec 2026"
@@ -691,7 +691,7 @@
         ],
         [
           "brukout",
-          28
+          18
         ]
       ],
       "date": "31 Dec 2026"
@@ -719,7 +719,7 @@
       "entries": [
         [
           "faith",
-          10
+          11
         ]
       ],
       "date": "31 Dec 2026"
@@ -779,94 +779,94 @@
       "entries": [
         [
           "good",
-          89
+          90
         ],
         [
           "dozeoff",
-          167
+          168
         ],
         [
           "nopatience",
-          204
+          205
         ]
       ],
-      "date": "26 Dec 2026"
+      "date": "31 Dec 2026"
     },
     {
-      "n": "New 2026 Dancehall 🇯🇲 [Ex]",
+      "n": "New 2027 Dancehall 🇯🇲 [Ex]",
       "by": "kingdebodaboss",
       "s": "Spotify",
       "url": "https://open.spotify.com/playlist/77PHsWeaTxJKa2WVJgTuv9",
       "img": "https://mosaic.scdn.co/1280/ab67616d0000b273093bb154f78bdb7492fb87b0ab67616d0000b27313c0b382c47133789ffeeda0ab67616d0000b2738d56bb5bae13e95b4c595584ab67616d0000b273bec2feaae57190409e77da16",
-      "date": "26 Dec 2026",
+      "date": "31 Dec 2026",
       "entries": [
         [
           "notokay",
-          29
+          31
         ],
         [
           "bounce30",
-          76
+          78
         ],
         [
           "selfworth",
-          118
+          120
         ],
         [
           "lifeline",
-          152
+          154
         ],
         [
           "dozeoff",
-          174
+          176
         ],
         [
           "nopatience",
-          203
+          205
         ],
         [
           "provethemwrong",
-          212
+          214
         ],
         [
           "delulu",
-          237
+          239
         ],
         [
           "demongyal",
-          280
+          282
         ],
         [
           "levels",
-          290
+          292
         ],
         [
           "wild",
-          321
+          323
         ],
         [
           "coldstreetspt1_falconn",
-          336
+          338
         ],
         [
           "faith_single",
-          351
+          353
         ],
         [
           "whatif",
-          359
+          361
         ],
         [
           "noattachment",
-          372
+          374
         ],
         [
           "rumours",
-          399
+          401
         ],
         [
           "goodole",
-          414
+          416
         ]
       ]
     },
@@ -876,55 +876,55 @@
       "s": "Spotify",
       "url": "https://open.spotify.com/playlist/3p1Iaf0a1C5VYthG52nUpP",
       "img": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebbccfd57151e33ef2ffc99412c",
-      "date": "26 Dec 2026",
+      "date": "31 Dec 2026",
       "entries": [
         [
           "notch",
-          12
+          18
         ],
         [
           "goodole",
-          96
+          102
         ],
         [
           "bounce30",
-          117
+          123
         ],
         [
           "iloveyou",
-          135
+          141
         ],
         [
           "pleasure",
-          140
+          146
         ],
         [
           "confession",
-          157
+          163
         ],
         [
           "rumours",
-          164
+          170
         ],
         [
           "lifeline",
-          208
+          214
         ],
         [
           "dozeoff",
-          240
+          246
         ],
         [
           "provethemwrong",
-          285
+          291
         ],
         [
           "nopatience",
-          320
+          326
         ],
         [
           "delulu",
-          348
+          354
         ]
       ]
     },
@@ -1090,7 +1090,7 @@
           782
         ]
       ],
-      "date": "26 Dec 2026"
+      "date": "31 Dec 2026"
     },
     {
       "n": "2026 Dancehall Top 100  **Updated Weekly**",
@@ -1142,7 +1142,7 @@
           697
         ]
       ],
-      "date": "26 Dec 2026"
+      "date": "31 Dec 2026"
     },
     {
       "n": "🇯🇲 2026 Dancehall Mix Fresh Finds - New Dancehall Hits🔥 Top Trending Dancehall Official/Reggae Weekly",
@@ -1212,7 +1212,7 @@
           986
         ]
       ],
-      "date": "26 Dec 2026"
+      "date": "31 Dec 2026"
     },
     {
       "n": "CARLDE MAN Mix",
@@ -1223,7 +1223,7 @@
       "entries": [
         [
           "notch",
-          6
+          16
         ]
       ],
       "date": "31 Dec 2026"
@@ -1237,10 +1237,10 @@
       "entries": [
         [
           "notch",
-          4
+          10
         ]
       ],
-      "date": "30 Dec 2026"
+      "date": "31 Dec 2026"
     },
     {
       "n": "Reggae Tastemaker",
@@ -1254,20 +1254,6 @@
           23
         ]
       ],
-      "date": "30 Dec 2026"
-    },
-    {
-      "n": "Clauby Mix",
-      "by": "Spotify",
-      "s": "Spotify",
-      "url": "https://open.spotify.com/playlist/37i9dQZF1EIXhdYpJtHjly",
-      "img": "https://pickasso.spotifycdn.com/image/ab67c0de0000deef/dt/v1/img/artistmix/0rm3ZyPK7l9qrei30W0Xq6/en",
-      "entries": [
-        [
-          "applause",
-          8
-        ]
-      ],
       "date": "31 Dec 2026"
     },
     {
@@ -1279,10 +1265,10 @@
       "entries": [
         [
           "applause",
-          6
+          5
         ]
       ],
-      "date": "30 Dec 2026"
+      "date": "31 Dec 2026"
     },
     {
       "n": "DANNY_SZN Mix",
@@ -1293,14 +1279,10 @@
       "entries": [
         [
           "applause",
-          16
-        ],
-        [
-          "imperfections",
-          43
+          38
         ]
       ],
-      "date": "30 Dec 2026"
+      "date": "31 Dec 2026"
     },
     {
       "n": "Bigode da Mooca Mix",
@@ -1311,10 +1293,10 @@
       "entries": [
         [
           "applause",
-          10
+          19
         ]
       ],
-      "date": "30 Dec 2026"
+      "date": "31 Dec 2026"
     },
     {
       "n": "Jamarii, 450 - No Days Off ( Official Music Video )",
@@ -1372,6 +1354,10 @@
           12
         ],
         [
+          "nopatience",
+          13
+        ],
+        [
           "world",
           14
         ],
@@ -1384,7 +1370,7 @@
           16
         ]
       ],
-      "date": "27 Dec 2026"
+      "date": "31 Dec 2026"
     },
     {
       "n": "Gyal Tunes Bruk Out",
@@ -1404,9 +1390,17 @@
         [
           "demongyal",
           null
+        ],
+        [
+          "wild",
+          null
+        ],
+        [
+          "thunda",
+          null
         ]
       ],
-      "date": "27 Dec 2026"
+      "date": "31 Dec 2026"
     },
     {
       "n": "Dancehall 2026 | New 🇯🇲",
