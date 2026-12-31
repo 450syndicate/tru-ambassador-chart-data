@@ -1,7 +1,7 @@
 {
   "version": 1,
   "checkedAt": "2026-12-31T02:20:01Z",
-  "summary": "30 Dec 2026 EST: live Apple US/JM/CA Reggae songs and US Reggae videos 200/200; UK Reggae 150/200, JM overall 199/200. Top Notch US #65, JM #18/#19, UK #52, CA #47; Wild n' Rich US #150, UK #141, CA #157. Kworb complete both 21:05 EST, songs only; Applause Bermuda #22. PopVortex US reggae sales 100/100 Top Notch #53; Florida radio Good Morning #1, Observer and Reggae Vibes weekly listings confirmed. Chartoo live security loop; older indexed genre sales/videos retained. Audiomack, JM/UK/CA videos, independent Spotify/YouTube/Shazam/Deezer/Amazon/Billboard, other sales/video/airplay sources not freshly verified; prior rows kept. 75 current/499 history.",
+  "summary": "30 Dec 2026 EST: live Apple US/JM/CA Reggae songs and US Reggae videos 200/200; UK Reggae 150/200, JM overall 199/200. Top Notch US #65, JM #18/#19, UK #52, CA #47; Wild n' Rich US #150, UK #141, CA #157. Kworb complete both 21:05 EST, songs only; Applause Bermuda #22. PopVortex US reggae sales 100/100 Top Notch #53; Florida radio Good Morning #1, Observer, Reggae Vibes and Soundcharts weekly listings confirmed. Chartoo live security loop; 19:25:25 indexed Modern Dancehall Top Notch #1 marked Re, movement null; other older indexed genre sales/videos retained. Audiomack, JM/UK/CA videos, independent Spotify/YouTube/Shazam/Deezer/Amazon/Billboard, other sales/video/airplay sources not freshly verified; prior rows kept. 75 current/499 history.",
   "rows": [
     {
       "t": "days",
@@ -754,9 +754,9 @@
       "c": "Modern Dancehall Top Songs",
       "l": "United States",
       "date": "30 Dec 2026",
-      "d": 7,
+      "d": null,
       "url": "https://www.chartoo.com/itunes/topsongs/reggae/moderndancehall",
-      "notes": "Chartoo indexed US iTunes Modern Dancehall paid-download chart, displayed snapshot 2026-12-30 19:25:25 (timezone unspecified); exact #1 Top Notch, 450 & Weekday; signed movement +7. Live security check blocked verification; other index snapshots differ and prior unmatched rows retained.",
+      "notes": "Chartoo indexed US iTunes Modern Dancehall paid-download chart; displayed snapshot 2026-12-30 19:25:25 (timezone unspecified); exact #1 Top Notch, 450 & Weekday. Source marks Re; signed movement unavailable. Live security verification blocked; older indexed snapshot differs. Prior unmatched rows retained.",
       "h": false
     },
     {
