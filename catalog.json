@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-30T11:13:31Z",
-  "summary": "30 Dec 2026 EST: official public Spotify artist pages verified 450 482,753 and Jamarii 116,620 monthly listeners and 19 distinct exact track-ID play totals (both profiles agree on No Days Off, 473,174). Latest release cards still Bruk Out (450) and Picture (Jamarii); no new release confirmed in the profiles. Other metadata, stream totals, release dates and previews unchanged; Apple full release listing not independently refreshed.",
+  "checkedAt": "2026-12-31T09:20:03Z",
+  "summary": "31 Dec 2026 EST: verified an additional existing catalog recording, We Love Di Gal Dem (feat. 450), by Shaggy & 450, via official Spotify track ID and metadata; discovered through VP Records playlist. Not confirmed as a new release. Last daily audience and play metrics verified 30 Dec 2026 (450 482,753; Jamarii 116,620); listener, play and release dates unchanged. No new metrics claimed.",
   "artists": [
     {
       "n": "Jamarii",
@@ -943,6 +943,14 @@
       "secs": 130,
       "apple": "",
       "releaseDate": "2026-12-27"
+    },
+    "welovedigaldem": {
+      "n": "We Love Di Gal Dem (feat. 450)",
+      "a": "Shaggy, 450",
+      "img": "https://i.scdn.co/image/ab67616d0000b273b78e3e28decac7753951b500",
+      "url": "https://open.spotify.com/track/483vxSQb6WcsgJB11219O5",
+      "preview": "https://p.scdn.co/mp3-preview/eec6cf81d75caced03b00de4366eaedb067a008a.mp3",
+      "secs": 146
     }
   }
 }
