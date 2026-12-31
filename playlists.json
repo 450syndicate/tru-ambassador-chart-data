@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-31T02:24:05Z",
-  "summary": "30 Dec 2026 EST: authorized Spotify checked all 34 known lists; 25 fully mapped, 9 retained (alternate track IDs or incomplete counts). 2 verified placement lists changed. Two new relevant public Spotify candidates fully inspected, neither contained exact artist tracks. Apple public search yielded no verified new placements; browser connection timed out, so five known Apple Music playlists retained with prior dates. Positions are playlist order, not charts.",
+  "checkedAt": "2026-12-31T09:20:27Z",
+  "summary": "31 Dec 2026 EST: all five known Apple Music playlists fully inspected (541 songs), positions unchanged. Spotify checked 34 known lists, 20 fully mapped; 14 retained at prior dates due to incomplete counts/alternate IDs or inaccessible results. Seven additional public Spotify lists fully inspected: VP Records Dancehall 2026 | New has four exact target placements (Shaggy & 450 at #55; Good Ole #128, Self Worth #349, Make It #423); other six no exact matches. No new Apple playlist confirmed. Positions are playlist order, not chart ranks.",
   "playlists": [
     {
       "n": "Fever",
@@ -19,14 +19,14 @@
           60
         ]
       ],
-      "date": "30 Dec 2026"
+      "date": "31 Dec 2026"
     },
     {
       "n": "All Reggae",
       "s": "Apple Music",
       "by": "Apple Music",
       "url": "https://music.apple.com/jm/playlist/all-reggae/pl.70e5370006504b09bff1119a281119f0",
-      "date": "30 Dec 2026",
+      "date": "31 Dec 2026",
       "entries": [
         [
           "notch",
@@ -242,7 +242,7 @@
           48
         ]
       ],
-      "date": "30 Dec 2026"
+      "date": "31 Dec 2026"
     },
     {
       "n": "This Is 450",
@@ -452,14 +452,14 @@
           50
         ]
       ],
-      "date": "30 Dec 2026"
+      "date": "31 Dec 2026"
     },
     {
       "n": "Breaking Reggae",
       "s": "Apple Music",
       "by": "Apple Music",
       "url": "https://music.apple.com/hr/playlist/breaking-reggae/pl.93db219da1b547b6add3123f999a90ed",
-      "date": "30 Dec 2026",
+      "date": "31 Dec 2026",
       "entries": [
         [
           "codeswitch",
@@ -575,7 +575,7 @@
           36
         ]
       ],
-      "date": "30 Dec 2026"
+      "date": "31 Dec 2026"
     },
     {
       "n": "New Dancehall 2026 🇯🇲 Official",
@@ -635,14 +635,14 @@
           154
         ]
       ],
-      "date": "30 Dec 2026"
+      "date": "31 Dec 2026"
     },
     {
       "n": "Worldwide Riddim",
       "s": "Apple Music",
       "by": "Apple Music",
       "url": "https://music.apple.com/mx/playlist/worldwide-riddim/pl.6b5b097ae9904504ab9229a39b9e0062?l=en-GB",
-      "date": "30 Dec 2026",
+      "date": "31 Dec 2026",
       "entries": [
         [
           "notch",
@@ -662,7 +662,7 @@
           20
         ]
       ],
-      "date": "30 Dec 2026"
+      "date": "31 Dec 2026"
     },
     {
       "n": "This Is Nhance",
@@ -676,7 +676,7 @@
           30
         ]
       ],
-      "date": "30 Dec 2026"
+      "date": "31 Dec 2026"
     },
     {
       "n": "This Is Shakespeare",
@@ -694,7 +694,7 @@
           28
         ]
       ],
-      "date": "30 Dec 2026"
+      "date": "31 Dec 2026"
     },
     {
       "n": "R&B Connect",
@@ -708,7 +708,7 @@
           81
         ]
       ],
-      "date": "30 Dec 2026"
+      "date": "31 Dec 2026"
     },
     {
       "n": "This Is Valiant",
@@ -722,7 +722,7 @@
           10
         ]
       ],
-      "date": "30 Dec 2026"
+      "date": "31 Dec 2026"
     },
     {
       "n": "This Is Shaneil Muir",
@@ -736,7 +736,7 @@
           5
         ]
       ],
-      "date": "30 Dec 2026"
+      "date": "31 Dec 2026"
     },
     {
       "n": "New Reggae 2027 🇯🇲 — Latest Songs & Riddims",
@@ -750,7 +750,7 @@
           2
         ]
       ],
-      "date": "30 Dec 2026"
+      "date": "31 Dec 2026"
     },
     {
       "n": "Top 100 Weekly: Jamaica",
@@ -768,7 +768,7 @@
           94
         ]
       ],
-      "date": "30 Dec 2026"
+      "date": "31 Dec 2026"
     },
     {
       "n": "JAMAICAN DANCEHALL TRENDING HITS 2026🎵🔥",
@@ -940,7 +940,7 @@
           134
         ]
       ],
-      "date": "30 Dec 2026"
+      "date": "31 Dec 2026"
     },
     {
       "n": "2026 Dancehall Bedroom Mix💦🛏️",
@@ -954,7 +954,7 @@
           4
         ]
       ],
-      "date": "30 Dec 2026"
+      "date": "31 Dec 2026"
     },
     {
       "n": "2026 Soca & Dancehall Mix",
@@ -972,7 +972,7 @@
           165
         ]
       ],
-      "date": "30 Dec 2026"
+      "date": "31 Dec 2026"
     },
     {
       "n": "Bedroom Dancehall 😏💦",
@@ -986,14 +986,14 @@
           133
         ]
       ],
-      "date": "30 Dec 2026"
+      "date": "31 Dec 2026"
     },
     {
       "n": "Run Tings",
       "s": "Apple Music",
       "by": "Apple Music Reggae",
       "url": "https://music.apple.com/mw/playlist/run-tings/pl.e75fb4f0f6f649a89f7c28ef4cc0442f",
-      "date": "30 Dec 2026",
+      "date": "31 Dec 2026",
       "entries": [
         [
           "notch",
@@ -1010,7 +1010,7 @@
       "s": "Apple Music",
       "by": "Apple Music",
       "url": "https://music.apple.com/es/playlist/pressure-drop/pl.863b5b8f54b947e5beee578e171bb27d?l=en-GB",
-      "date": "30 Dec 2026",
+      "date": "31 Dec 2026",
       "entries": [
         [
           "notch",
@@ -1112,7 +1112,7 @@
           82
         ]
       ],
-      "date": "30 Dec 2026"
+      "date": "31 Dec 2026"
     },
     {
       "n": "🇯🇲 New 2026 Clean Dancehall Playlist  Mix🔥Updated weekly,  Positive Jamaican music, Best Songs only!!",
@@ -1226,7 +1226,7 @@
           6
         ]
       ],
-      "date": "30 Dec 2026"
+      "date": "31 Dec 2026"
     },
     {
       "n": "Blurbabyy Mix",
@@ -1268,7 +1268,7 @@
           8
         ]
       ],
-      "date": "30 Dec 2026"
+      "date": "31 Dec 2026"
     },
     {
       "n": "Gidiona Balentina Mix",
@@ -1407,6 +1407,32 @@
         ]
       ],
       "date": "27 Dec 2026"
+    },
+    {
+      "n": "Dancehall 2026 | New 🇯🇲",
+      "s": "Spotify",
+      "by": "VP Records",
+      "url": "https://open.spotify.com/playlist/4Fz74ZmK4kIPlRAZrpS4qr",
+      "img": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebbd505cbd5ad0d1a8770431d53",
+      "entries": [
+        [
+          "welovedigaldem",
+          55
+        ],
+        [
+          "goodole",
+          128
+        ],
+        [
+          "selfworth",
+          349
+        ],
+        [
+          "makeit",
+          423
+        ]
+      ],
+      "date": "31 Dec 2026"
     }
   ]
 }
