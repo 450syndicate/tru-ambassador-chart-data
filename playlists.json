@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-31T16:20:57Z",
-  "summary": "31 Dec 2026 EST: 5/5 known Apple Music playlists fully inspected (541 ordered songs). Spotify: 34/35 known playlists fully inspected, exact track IDs or matching title, credits and duration; Clauby Mix no matches and removed. Gyal Tunes Bruk Out partial (280/282): confirmed prior songs and Wild n' Rich, Thunda; order unverified, null positions. Five additional Spotify lists inspected, no exact matches. No new Apple playlist confirmed. Placements are playlist order, not chart ranks.",
+  "checkedAt": "2026-12-31T23:16:29Z",
+  "summary": "31 Dec 2026 EST: 33/34 known Spotify playlists fully inspected via ordered authorized results; 1 partial (Gyal Tunes Bruk Out 280/282; confirmed five tracks, order null). Six additional public Spotify playlists inspected; 2 newly verified placements lists. Matched exact artist IDs, canonical track IDs or title/credits and recording metadata. Apple Music 5 known playlists: public index incomplete/old or unavailable; live Apple rate limited. Prior Apple placements retained unchanged. Positions are playlist order, not chart rank.",
   "playlists": [
     {
       "n": "Fever",
@@ -612,27 +612,23 @@
       "entries": [
         [
           "days",
-          40
+          43
         ],
         [
           "good",
-          45
+          49
         ],
         [
           "remix",
-          98
+          101
         ],
         [
           "selfworth",
-          131
-        ],
-        [
-          "rbfeatshenseea450",
-          143
+          129
         ],
         [
           "notch",
-          154
+          151
         ]
       ],
       "date": "31 Dec 2026"
@@ -937,7 +933,7 @@
       "entries": [
         [
           "badgyal",
-          134
+          136
         ]
       ],
       "date": "31 Dec 2026"
@@ -1388,15 +1384,15 @@
           null
         ],
         [
-          "demongyal",
-          null
-        ],
-        [
           "wild",
           null
         ],
         [
           "thunda",
+          null
+        ],
+        [
+          "demongyal",
           null
         ]
       ],
@@ -1424,6 +1420,54 @@
         [
           "makeit",
           423
+        ]
+      ],
+      "date": "31 Dec 2026"
+    },
+    {
+      "n": "CLEAN DANCEHALL 2026!🇯🇲",
+      "by": "SommeyFaye",
+      "s": "Spotify",
+      "url": "https://open.spotify.com/playlist/7yFdX95uYhG612dCkaehco",
+      "img": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebb608bcd13800dc0b4f45979ab",
+      "entries": [
+        [
+          "dozeoff",
+          76
+        ],
+        [
+          "nopatience",
+          77
+        ]
+      ],
+      "date": "31 Dec 2026"
+    },
+    {
+      "n": "🇯🇲 New 2025 Clean Dancehall Playlist  Mix🔥Updated weekly,  Positive Jamaican music, Best Songs only!! (2)",
+      "by": "Tavarfortune",
+      "s": "Spotify",
+      "url": "https://open.spotify.com/playlist/08eUWmyRN0hvwA4dA5Ef6C",
+      "img": "https://mosaic.scdn.co/1280/ab67616d0000b2736e74013212c0db1d4a9594c9ab67616d0000b273b2b9f226ea1dd9abce9d814eab67616d0000b273db8fb3aff6a7fc64d53b9c1bab67616d0000b273f5ba3df85bf9fc630e113113",
+      "entries": [
+        [
+          "overwhelming",
+          36
+        ],
+        [
+          "knowwehyado",
+          45
+        ],
+        [
+          "levels",
+          466
+        ],
+        [
+          "journey",
+          469
+        ],
+        [
+          "wild",
+          702
         ]
       ],
       "date": "31 Dec 2026"
