@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "checkedAt": "2027-01-01T13:18:07Z",
-  "summary": "1 Jan 2027 EST: 34/36 known Spotify playlists fully inspected through authorized ordered results. Gyal Tunes Bruk Out 280/282; New 2025 Clean Dancehall (2) 660/1081 (rate limit); verified placements retained with null order for partial lists, unmatched prior entries kept. 11 newly discovered Spotify public playlists inspected (no exact target tracks). All five Apple Music playlists fully inspected live (99, 102, 144, 98 and 99 tracks); orders unchanged. Exact IDs or title/artist credits matched. Playlist order is not chart rank.",
+  "checkedAt": "2027-01-01T20:19:52Z",
+  "summary": "1 Jan 2027 EST: 35/36 known Spotify playlists fully inspected using authorized ordered results; Gyal Tunes Bruk Out 280/282 (filtered), prior unmatched entries retained and confirmed order left null. Earlier partial New 2025 Clean Dancehall (2) now fully inspected (1,081/1,081). All five Apple Music playlists fully inspected live (144, 99, 102, 98, 99 tracks); placements unchanged. 13 new Spotify candidates searched, 11 complete, two filtered; no exact target songs confirmed. Exact track IDs or unambiguous title, credits and duration/preview matched; order is not chart rank.",
   "playlists": [
     {
       "n": "Fever",
@@ -90,15 +90,15 @@
           10
         ],
         [
-          "chattychatty",
+          "noescape",
           11
         ],
         [
-          "gta",
+          "chattychatty",
           12
         ],
         [
-          "noescape",
+          "gta",
           13
         ],
         [
@@ -114,11 +114,11 @@
           16
         ],
         [
-          "question",
+          "picture",
           17
         ],
         [
-          "nevergiveup",
+          "question",
           18
         ],
         [
@@ -126,11 +126,11 @@
           19
         ],
         [
-          "jealous",
+          "nevergiveup",
           20
         ],
         [
-          "picture",
+          "jealous",
           21
         ],
         [
@@ -150,15 +150,15 @@
           25
         ],
         [
-          "keeptry",
+          "moonlight",
           26
         ],
         [
-          "moonlight",
+          "people",
           27
         ],
         [
-          "people",
+          "keeptry",
           28
         ],
         [
@@ -174,11 +174,11 @@
           31
         ],
         [
-          "solidasarock",
+          "nuclear",
           32
         ],
         [
-          "nuclear",
+          "daadaadee",
           33
         ],
         [
@@ -186,19 +186,19 @@
           34
         ],
         [
-          "teef",
+          "solidasarock",
           35
         ],
         [
-          "tiny",
+          "realestate",
           36
         ],
         [
-          "realestate",
+          "teef",
           37
         ],
         [
-          "daadaadee",
+          "tiny",
           38
         ],
         [
@@ -218,15 +218,15 @@
           42
         ],
         [
-          "fvckrystart",
+          "bounce",
           43
         ],
         [
-          "foreverevil",
+          "fvckrystart",
           44
         ],
         [
-          "bounce",
+          "foreverevil",
           45
         ],
         [
@@ -348,7 +348,7 @@
           24
         ],
         [
-          "savemelife",
+          "mood",
           25
         ],
         [
@@ -356,11 +356,11 @@
           26
         ],
         [
-          "levels",
+          "savemelife",
           27
         ],
         [
-          "mood",
+          "levels",
           28
         ],
         [
@@ -372,11 +372,11 @@
           30
         ],
         [
-          "behonest",
+          "whatif",
           31
         ],
         [
-          "whatif",
+          "behonest",
           32
         ],
         [
@@ -384,11 +384,11 @@
           33
         ],
         [
-          "roses",
+          "overwhelming",
           34
         ],
         [
-          "overwhelming",
+          "roses",
           35
         ],
         [
@@ -436,11 +436,11 @@
           46
         ],
         [
-          "payfimyfvck",
+          "millions",
           47
         ],
         [
-          "millions",
+          "payfimyfvck",
           48
         ],
         [
@@ -527,11 +527,11 @@
           15
         ],
         [
-          "levels",
+          "mood",
           16
         ],
         [
-          "mood",
+          "levels",
           17
         ],
         [
@@ -572,11 +572,7 @@
         ],
         [
           "yttb",
-          36
-        ],
-        [
-          "beastmode",
-          49
+          35
         ]
       ],
       "date": "1 Jan 2027"
@@ -733,7 +729,7 @@
       "entries": [
         [
           "crawsis",
-          5
+          4
         ]
       ],
       "date": "1 Jan 2027"
@@ -880,51 +876,51 @@
       "entries": [
         [
           "notch",
-          18
+          19
         ],
         [
           "goodole",
-          102
+          103
         ],
         [
           "bounce30",
-          123
+          124
         ],
         [
           "iloveyou",
-          141
+          142
         ],
         [
           "pleasure",
-          146
+          147
         ],
         [
           "confession",
-          163
+          164
         ],
         [
           "rumours",
-          170
+          171
         ],
         [
           "lifeline",
-          214
+          215
         ],
         [
           "dozeoff",
-          246
+          247
         ],
         [
           "provethemwrong",
-          291
+          292
         ],
         [
           "nopatience",
-          326
+          327
         ],
         [
           "delulu",
-          354
+          355
         ]
       ]
     },
@@ -1455,19 +1451,19 @@
       "entries": [
         [
           "overwhelming",
-          null
+          36
         ],
         [
           "knowwehyado",
-          null
+          45
         ],
         [
           "levels",
-          null
+          466
         ],
         [
           "journey",
-          null
+          469
         ],
         [
           "wild",
