@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "checkedAt": "2027-01-01T06:20:19Z",
-  "summary": "1 Jan 2027 EST: 35/36 known Spotify playlists fully inspected through authorized ordered results (including three >1,000-song lists); Gyal Tunes Bruk Out 280/282, five tracks confirmed but order null. Four newly discovered public Spotify playlists fully inspected, no target tracks. All five known Apple Music playlists fully inspected live, matching prior order. Exact artist IDs, track IDs or title/credits matched. Positions are playlist order, not chart rank.",
+  "checkedAt": "2027-01-01T13:18:07Z",
+  "summary": "1 Jan 2027 EST: 34/36 known Spotify playlists fully inspected through authorized ordered results. Gyal Tunes Bruk Out 280/282; New 2025 Clean Dancehall (2) 660/1081 (rate limit); verified placements retained with null order for partial lists, unmatched prior entries kept. 11 newly discovered Spotify public playlists inspected (no exact target tracks). All five Apple Music playlists fully inspected live (99, 102, 144, 98 and 99 tracks); orders unchanged. Exact IDs or title/artist credits matched. Playlist order is not chart rank.",
   "playlists": [
     {
       "n": "Fever",
@@ -1223,7 +1223,7 @@
       "entries": [
         [
           "notch",
-          16
+          12
         ]
       ],
       "date": "1 Jan 2027"
@@ -1237,7 +1237,7 @@
       "entries": [
         [
           "notch",
-          10
+          8
         ]
       ],
       "date": "1 Jan 2027"
@@ -1265,7 +1265,7 @@
       "entries": [
         [
           "applause",
-          5
+          4
         ]
       ],
       "date": "1 Jan 2027"
@@ -1279,7 +1279,7 @@
       "entries": [
         [
           "applause",
-          38
+          44
         ]
       ],
       "date": "1 Jan 2027"
@@ -1293,7 +1293,7 @@
       "entries": [
         [
           "applause",
-          19
+          18
         ]
       ],
       "date": "1 Jan 2027"
@@ -1455,19 +1455,19 @@
       "entries": [
         [
           "overwhelming",
-          36
+          null
         ],
         [
           "knowwehyado",
-          45
+          null
         ],
         [
           "levels",
-          466
+          null
         ],
         [
           "journey",
-          469
+          null
         ],
         [
           "wild",
