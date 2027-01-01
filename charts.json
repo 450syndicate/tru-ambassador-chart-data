@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "checkedAt": "2027-01-01T20:17:25Z",
-  "summary": "1 Jan 2027 EST: official Apple Reggae songs/videos US/JM/UK/CA 200 each; JM national 199 and Anguilla 200. Kworb full Songs 450 14:20, Jamarii 13:20 EST; albums excluded, newer first-party ranks preferred. PopVortex US reggae sales 100, no matches. Chartoo live security check; Dec 31 indexed US reggae/Modern Dancehall/video snapshots stale, prior ranks retained. Florida radio #1 confirmed; Observer Dec 30 corroborates. Australia, Audiomack, Popnable, Soundcharts radio, Reggae Vibes, other unavailable/unverified platforms and prior iTunes genre rows retained; direct Spotify/YouTube/Shazam/Deezer/Amazon/Billboard not fully verified. 78 current, 499 history.",
+  "checkedAt": "2027-01-01T20:24:38Z",
+  "summary": "1 Jan 2027 EST: official Apple Reggae songs/videos US/JM/UK/CA/AU 200 each; JM national 199, Anguilla 200. Kworb complete Songs 450 14:20, Jamarii 13:20 EST; albums excluded; newer official ranks preferred. Audiomack JM 200/US 199; prior unmatched US retained. PopVortex US reggae sales 100, no matches. Chartoo live security verification; stale Dec 31 indexed US reggae/Modern Dancehall/video snapshots not used. Florida radio #1 and Observer Dec 30 verified; Reggae Vibes both Jan 1–7 Top 25 and Soundcharts Dec 28 week reconfirmed; Popnable Jan 1 reconfirmed. Direct Spotify/YouTube/Shazam/Deezer/Amazon/Billboard and US iTunes video/genre coverage incomplete; prior rows retained. 78 current, 499 history.",
   "rows": [
     {
       "t": "livenlearn",
@@ -6217,7 +6217,7 @@
       "d": null,
       "url": "https://soundcharts.com/en/charts/airplay/french-guiana",
       "h": false,
-      "notes": "Soundcharts public French Guiana airplay, Week of December 28, 2026; #26 No Days Off, Jamarii & 450 & Weekday; 40 plays. Reconfirmed public Soundcharts week of 28 Dec 2026 on 1 Jan 2027; source date retained."
+      "notes": "Soundcharts public French Guiana airplay, Week of December 28, 2026; #26 No Days Off, Jamarii & 450 & Weekday; 40 plays. Reconfirmed public Soundcharts week of 28 Dec 2026 on 1 Jan 2027 during 15:06–15:25 EST check; source date retained."
     },
     {
       "t": "good",
@@ -6229,7 +6229,7 @@
       "d": null,
       "url": "https://www.soundcharts.com/en/charts/airplay/jamaica",
       "h": false,
-      "notes": "Soundcharts public Jamaica airplay, Week of December 28, 2026; #94 Good Morning, 450, Damian “Jr. Gong” Marley, Weekday; 3 plays. Reconfirmed public Soundcharts week of 28 Dec 2026 on 1 Jan 2027; source date retained."
+      "notes": "Soundcharts public Jamaica airplay, Week of December 28, 2026; #94 Good Morning, 450, Damian “Jr. Gong” Marley, Weekday; 3 plays. Reconfirmed public Soundcharts week of 28 Dec 2026 on 1 Jan 2027 during 15:06–15:25 EST check; source date retained."
     },
     {
       "t": "days",
@@ -6241,7 +6241,7 @@
       "d": -2,
       "url": "https://www.reggae-vibes.com/charts/2027/01/jamaicas-dancehall-chart-top-25-singles-jan-1-7-2027/",
       "h": false,
-      "notes": "Official 1–7 Jan 2027 weekly chart; 25 titles inspected, source numbered counter #9. Last week #7; 20 weeks on chart, two weeks at #1."
+      "notes": "Official 1–7 Jan 2027 weekly chart; 25 titles inspected, source numbered counter #9. Last week #7; 20 weeks on chart, two weeks at #1. Reconfirmed complete 25 numbered ranks live 1 Jan 2027 EST; weekly source date retained."
     },
     {
       "t": "good",
@@ -6253,7 +6253,7 @@
       "d": 2,
       "url": "https://www.reggae-vibes.com/charts/2027/01/jamaicas-reggae-chart-top-25-singles-jan-1-7-2027/",
       "h": false,
-      "notes": "Official 1–7 Jan 2027 weekly chart, all 25 numbered rows inspected. Last week #4; 11 weeks on chart."
+      "notes": "Official 1–7 Jan 2027 weekly chart, all 25 numbered rows inspected. Last week #4; 11 weeks on chart. Reconfirmed complete 25 numbered ranks live 1 Jan 2027 EST; weekly source date retained."
     },
     {
       "t": "mood",
@@ -6277,7 +6277,7 @@
       "d": -31,
       "url": "https://music.apple.com/au/new/top-charts/music-videos/?genreId=24",
       "h": false,
-      "notes": "Official Australia Reggae Top Music Videos: 200/200 numbered ranks inspected live 1 Jan 2027, 14:05–14:15 EST (scan window). Exact credit: 450 & Weekday. No upstream timestamp. Signed movement independently corroborated. Matching Chartoo Australia snapshot 2027-01-01 17:21:02 (timezone unspecified), https://au.chartoo.com/apple-music/top-music-videos/24-reggae, corroborates -31."
+      "notes": "Official Australia Reggae Top Music Videos: 200/200 numbered ranks inspected live 1 Jan 2027, 15:20–15:25 EST; exact credit 450 & Weekday, #130. Prior matching Chartoo snapshot 2027-01-01 17:21:02 (timezone unspecified) corroborates -31; no newer source movement verified."
     },
     {
       "t": "applause",
@@ -6301,7 +6301,7 @@
       "d": null,
       "url": "https://audiomack.com/top/songs/dancehall",
       "h": false,
-      "notes": "Official Jamaica Caribbean Top Songs: 200/200 consecutive numbered ranks inspected live 1 Jan 2027, 14:05–14:15 EST (scan window). Exact credit: 450 & Weekday. Country selected in menu. No upstream timestamp or verified movement."
+      "notes": "Official Jamaica Caribbean Top Songs: 200/200 consecutive numbered ranks inspected live 1 Jan 2027, 15:20–15:23 EST. Exact credited artists: 450 & Weekday. No upstream timestamp or verified movement."
     },
     {
       "t": "mood",
@@ -6313,7 +6313,7 @@
       "d": null,
       "url": "https://audiomack.com/top/songs/dancehall",
       "h": false,
-      "notes": "Official Jamaica Caribbean Top Songs: 200/200 consecutive numbered ranks inspected live 1 Jan 2027, 14:05–14:15 EST (scan window). Exact credit: 450 & Weekday. Country selected in menu. No upstream timestamp or verified movement."
+      "notes": "Official Jamaica Caribbean Top Songs: 200/200 consecutive numbered ranks inspected live 1 Jan 2027, 15:20–15:23 EST. Exact credited artists: 450 & Weekday. No upstream timestamp or verified movement."
     },
     {
       "t": "days",
@@ -6325,7 +6325,7 @@
       "d": null,
       "url": "https://audiomack.com/top/songs/dancehall",
       "h": false,
-      "notes": "Official Jamaica Caribbean Top Songs: 200/200 consecutive numbered ranks inspected live 1 Jan 2027, 14:05–14:15 EST (scan window). Exact credit: Jamarii, 450 & Weekday. Country selected in menu. No upstream timestamp or verified movement."
+      "notes": "Official Jamaica Caribbean Top Songs: 200/200 consecutive numbered ranks inspected live 1 Jan 2027, 15:20–15:23 EST. Exact credited artists: Jamarii, 450 & Weekday. No upstream timestamp or verified movement."
     },
     {
       "t": "mirror",
@@ -6337,7 +6337,7 @@
       "d": null,
       "url": "https://audiomack.com/top/songs/dancehall",
       "h": false,
-      "notes": "Official Jamaica Caribbean Top Songs: 200/200 consecutive numbered ranks inspected live 1 Jan 2027, 14:05–14:15 EST (scan window). Exact credit: Jamarii & Shakespeare. Country selected in menu. No upstream timestamp or verified movement."
+      "notes": "Official Jamaica Caribbean Top Songs: 200/200 consecutive numbered ranks inspected live 1 Jan 2027, 15:20–15:23 EST. Exact credited artists: Jamarii & Shakespeare. No upstream timestamp or verified movement."
     },
     {
       "t": "notokay",
@@ -6349,7 +6349,7 @@
       "d": null,
       "url": "https://audiomack.com/top/songs/dancehall",
       "h": false,
-      "notes": "Official Jamaica Caribbean Top Songs: 200/200 consecutive numbered ranks inspected live 1 Jan 2027, 14:05–14:15 EST (scan window). Exact credit: 450 & Weekday. Country selected in menu. No upstream timestamp or verified movement."
+      "notes": "Official Jamaica Caribbean Top Songs: 200/200 consecutive numbered ranks inspected live 1 Jan 2027, 15:20–15:23 EST. Exact credited artists: 450 & Weekday. No upstream timestamp or verified movement."
     },
     {
       "t": "notch",
@@ -6361,7 +6361,7 @@
       "d": null,
       "url": "https://audiomack.com/top/songs/dancehall",
       "h": false,
-      "notes": "Official United States Caribbean Top Songs: 199/200 consecutive numbered ranks inspected live 1 Jan 2027, 14:05–14:15 EST (scan window). Exact credit: 450 & Weekday. Country selected in menu. No upstream timestamp or verified movement. Rank 200 unavailable; prior unmatched positions retained."
+      "notes": "Official United States Caribbean Top Songs: 199/200 consecutive numbered ranks inspected live 1 Jan 2027, 15:20–15:23 EST. Exact credited artists: 450 & Weekday. No upstream timestamp or verified movement. Rank 200 unavailable; prior unmatched rows retained."
     },
     {
       "t": "mood",
@@ -6373,7 +6373,7 @@
       "d": null,
       "url": "https://audiomack.com/top/songs/dancehall",
       "h": false,
-      "notes": "Official United States Caribbean Top Songs: 199/200 consecutive numbered ranks inspected live 1 Jan 2027, 14:05–14:15 EST (scan window). Exact credit: 450 & Weekday. Country selected in menu. No upstream timestamp or verified movement. Rank 200 unavailable; prior unmatched positions retained."
+      "notes": "Official United States Caribbean Top Songs: 199/200 consecutive numbered ranks inspected live 1 Jan 2027, 15:20–15:23 EST. Exact credited artists: 450 & Weekday. No upstream timestamp or verified movement. Rank 200 unavailable; prior unmatched rows retained."
     },
     {
       "t": "notokay",
@@ -6385,7 +6385,7 @@
       "d": null,
       "url": "https://audiomack.com/top/songs/dancehall",
       "h": false,
-      "notes": "Official United States Caribbean Top Songs: 199/200 consecutive numbered ranks inspected live 1 Jan 2027, 14:05–14:15 EST (scan window). Exact credit: 450 & Weekday. Country selected in menu. No upstream timestamp or verified movement. Rank 200 unavailable; prior unmatched positions retained."
+      "notes": "Official United States Caribbean Top Songs: 199/200 consecutive numbered ranks inspected live 1 Jan 2027, 15:20–15:23 EST. Exact credited artists: 450 & Weekday. No upstream timestamp or verified movement. Rank 200 unavailable; prior unmatched rows retained."
     },
     {
       "t": "days",
@@ -6397,7 +6397,7 @@
       "d": null,
       "url": "https://audiomack.com/top/songs/dancehall",
       "h": false,
-      "notes": "Official United States Caribbean Top Songs: 199/200 consecutive numbered ranks inspected live 1 Jan 2027, 14:05–14:15 EST (scan window). Exact credit: Jamarii, 450 & Weekday. Country selected in menu. No upstream timestamp or verified movement. Rank 200 unavailable; prior unmatched positions retained."
+      "notes": "Official United States Caribbean Top Songs: 199/200 consecutive numbered ranks inspected live 1 Jan 2027, 15:20–15:23 EST. Exact credited artists: Jamarii, 450 & Weekday. No upstream timestamp or verified movement. Rank 200 unavailable; prior unmatched rows retained."
     },
     {
       "t": "notch",
