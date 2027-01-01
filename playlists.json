@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-31T23:16:29Z",
-  "summary": "31 Dec 2026 EST: 33/34 known Spotify playlists fully inspected via ordered authorized results; 1 partial (Gyal Tunes Bruk Out 280/282; confirmed five tracks, order null). Six additional public Spotify playlists inspected; 2 newly verified placements lists. Matched exact artist IDs, canonical track IDs or title/credits and recording metadata. Apple Music 5 known playlists: public index incomplete/old or unavailable; live Apple rate limited. Prior Apple placements retained unchanged. Positions are playlist order, not chart rank.",
+  "checkedAt": "2027-01-01T06:20:19Z",
+  "summary": "1 Jan 2027 EST: 35/36 known Spotify playlists fully inspected through authorized ordered results (including three >1,000-song lists); Gyal Tunes Bruk Out 280/282, five tracks confirmed but order null. Four newly discovered public Spotify playlists fully inspected, no target tracks. All five known Apple Music playlists fully inspected live, matching prior order. Exact artist IDs, track IDs or title/credits matched. Positions are playlist order, not chart rank.",
   "playlists": [
     {
       "n": "Fever",
@@ -19,14 +19,14 @@
           60
         ]
       ],
-      "date": "31 Dec 2026"
+      "date": "1 Jan 2027"
     },
     {
       "n": "All Reggae",
       "s": "Apple Music",
       "by": "Apple Music",
       "url": "https://music.apple.com/jm/playlist/all-reggae/pl.70e5370006504b09bff1119a281119f0",
-      "date": "31 Dec 2026",
+      "date": "1 Jan 2027",
       "entries": [
         [
           "notch",
@@ -106,11 +106,11 @@
           14
         ],
         [
-          "notsorry",
+          "yttb",
           15
         ],
         [
-          "yttb",
+          "notsorry",
           16
         ],
         [
@@ -130,15 +130,15 @@
           20
         ],
         [
-          "alright",
+          "picture",
           21
         ],
         [
-          "wickedgyal",
+          "alright",
           22
         ],
         [
-          "picture",
+          "wickedgyal",
           23
         ],
         [
@@ -150,7 +150,7 @@
           25
         ],
         [
-          "somedays",
+          "keeptry",
           26
         ],
         [
@@ -158,23 +158,23 @@
           27
         ],
         [
-          "keeptry",
+          "people",
           28
         ],
         [
-          "people",
+          "anothertime",
           29
         ],
         [
-          "anothertime",
+          "style",
           30
         ],
         [
-          "style",
+          "somedays",
           31
         ],
         [
-          "purpose",
+          "solidasarock",
           32
         ],
         [
@@ -182,11 +182,11 @@
           33
         ],
         [
-          "teef",
+          "purpose",
           34
         ],
         [
-          "solidasarock",
+          "teef",
           35
         ],
         [
@@ -214,7 +214,7 @@
           41
         ],
         [
-          "foreverevil",
+          "mytype",
           42
         ],
         [
@@ -222,19 +222,19 @@
           43
         ],
         [
-          "bounce",
+          "foreverevil",
           44
         ],
         [
-          "mytype",
+          "bounce",
           45
         ],
         [
-          "evablessgyal",
+          "everyday",
           46
         ],
         [
-          "everyday",
+          "evablessgyal",
           47
         ],
         [
@@ -242,7 +242,7 @@
           48
         ]
       ],
-      "date": "31 Dec 2026"
+      "date": "1 Jan 2027"
     },
     {
       "n": "This Is 450",
@@ -312,11 +312,11 @@
           15
         ],
         [
-          "crawsis",
+          "wellnessbench",
           16
         ],
         [
-          "wellnessbench",
+          "crawsis",
           17
         ],
         [
@@ -360,39 +360,39 @@
           27
         ],
         [
-          "addicted",
+          "mood",
           28
         ],
         [
-          "coldstreetspt1",
+          "addicted",
           29
         ],
         [
-          "behonest",
+          "coldstreetspt1",
           30
         ],
         [
-          "whatif",
+          "behonest",
           31
         ],
         [
-          "gyalthief",
+          "whatif",
           32
         ],
         [
-          "roses",
+          "gyalthief",
           33
         ],
         [
-          "overwhelming",
+          "roses",
           34
         ],
         [
-          "milesoff",
+          "overwhelming",
           35
         ],
         [
-          "mood",
+          "milesoff",
           36
         ],
         [
@@ -452,14 +452,14 @@
           50
         ]
       ],
-      "date": "31 Dec 2026"
+      "date": "1 Jan 2027"
     },
     {
       "n": "Breaking Reggae",
       "s": "Apple Music",
       "by": "Apple Music",
       "url": "https://music.apple.com/hr/playlist/breaking-reggae/pl.93db219da1b547b6add3123f999a90ed",
-      "date": "31 Dec 2026",
+      "date": "1 Jan 2027",
       "entries": [
         [
           "codeswitch",
@@ -519,11 +519,11 @@
           13
         ],
         [
-          "nopatience",
+          "clean",
           14
         ],
         [
-          "clean",
+          "nopatience",
           15
         ],
         [
@@ -531,19 +531,19 @@
           16
         ],
         [
-          "addicted",
+          "mood",
           17
         ],
         [
-          "whatif",
+          "addicted",
           18
         ],
         [
-          "roses",
+          "whatif",
           19
         ],
         [
-          "mood",
+          "roses",
           20
         ],
         [
@@ -556,7 +556,7 @@
         ],
         [
           "lonely",
-          24
+          23
         ],
         [
           "iloveyou",
@@ -573,9 +573,13 @@
         [
           "yttb",
           36
+        ],
+        [
+          "beastmode",
+          49
         ]
       ],
-      "date": "31 Dec 2026"
+      "date": "1 Jan 2027"
     },
     {
       "n": "New Dancehall 2027 🇯🇲 Official",
@@ -601,7 +605,7 @@
           90
         ]
       ],
-      "date": "31 Dec 2026"
+      "date": "1 Jan 2027"
     },
     {
       "n": "New Dancehall 2027 🇯🇲 — Latest Songs & Riddims",
@@ -631,14 +635,14 @@
           151
         ]
       ],
-      "date": "31 Dec 2026"
+      "date": "1 Jan 2027"
     },
     {
       "n": "Worldwide Riddim",
       "s": "Apple Music",
       "by": "Apple Music",
       "url": "https://music.apple.com/mx/playlist/worldwide-riddim/pl.6b5b097ae9904504ab9229a39b9e0062?l=en-GB",
-      "date": "31 Dec 2026",
+      "date": "1 Jan 2027",
       "entries": [
         [
           "notch",
@@ -658,7 +662,7 @@
           20
         ]
       ],
-      "date": "31 Dec 2026"
+      "date": "1 Jan 2027"
     },
     {
       "n": "This Is Nhance",
@@ -669,10 +673,10 @@
       "entries": [
         [
           "makeit",
-          29
+          28
         ]
       ],
-      "date": "31 Dec 2026"
+      "date": "1 Jan 2027"
     },
     {
       "n": "This Is Shakespeare",
@@ -687,10 +691,10 @@
         ],
         [
           "brukout",
-          18
+          15
         ]
       ],
-      "date": "31 Dec 2026"
+      "date": "1 Jan 2027"
     },
     {
       "n": "R&B Connect",
@@ -704,7 +708,7 @@
           81
         ]
       ],
-      "date": "31 Dec 2026"
+      "date": "1 Jan 2027"
     },
     {
       "n": "This Is Valiant",
@@ -718,7 +722,7 @@
           11
         ]
       ],
-      "date": "31 Dec 2026"
+      "date": "1 Jan 2027"
     },
     {
       "n": "This Is Shaneil Muir",
@@ -732,7 +736,7 @@
           5
         ]
       ],
-      "date": "31 Dec 2026"
+      "date": "1 Jan 2027"
     },
     {
       "n": "New Reggae 2027 🇯🇲 — Latest Songs & Riddims",
@@ -746,7 +750,7 @@
           2
         ]
       ],
-      "date": "31 Dec 2026"
+      "date": "1 Jan 2027"
     },
     {
       "n": "Top 100 Weekly: Jamaica",
@@ -764,7 +768,7 @@
           94
         ]
       ],
-      "date": "31 Dec 2026"
+      "date": "1 Jan 2027"
     },
     {
       "n": "JAMAICAN DANCEHALL TRENDING HITS 2026🎵🔥",
@@ -786,7 +790,7 @@
           205
         ]
       ],
-      "date": "31 Dec 2026"
+      "date": "1 Jan 2027"
     },
     {
       "n": "New 2027 Dancehall 🇯🇲 [Ex]",
@@ -794,7 +798,7 @@
       "s": "Spotify",
       "url": "https://open.spotify.com/playlist/77PHsWeaTxJKa2WVJgTuv9",
       "img": "https://mosaic.scdn.co/1280/ab67616d0000b273093bb154f78bdb7492fb87b0ab67616d0000b27313c0b382c47133789ffeeda0ab67616d0000b2738d56bb5bae13e95b4c595584ab67616d0000b273bec2feaae57190409e77da16",
-      "date": "31 Dec 2026",
+      "date": "1 Jan 2027",
       "entries": [
         [
           "notokay",
@@ -872,7 +876,7 @@
       "s": "Spotify",
       "url": "https://open.spotify.com/playlist/3p1Iaf0a1C5VYthG52nUpP",
       "img": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebbccfd57151e33ef2ffc99412c",
-      "date": "31 Dec 2026",
+      "date": "1 Jan 2027",
       "entries": [
         [
           "notch",
@@ -925,7 +929,7 @@
       ]
     },
     {
-      "n": "Dancehall Mix | 2026",
+      "n": "Dancehall Mix | 2027",
       "by": "James Boyes",
       "s": "Spotify",
       "url": "https://open.spotify.com/playlist/05xAhbXgRXCscABeNZEPuf",
@@ -936,7 +940,7 @@
           136
         ]
       ],
-      "date": "31 Dec 2026"
+      "date": "1 Jan 2027"
     },
     {
       "n": "2026 Dancehall Bedroom Mix💦🛏️",
@@ -950,7 +954,7 @@
           4
         ]
       ],
-      "date": "31 Dec 2026"
+      "date": "1 Jan 2027"
     },
     {
       "n": "2026 Soca & Dancehall Mix",
@@ -968,7 +972,7 @@
           165
         ]
       ],
-      "date": "31 Dec 2026"
+      "date": "1 Jan 2027"
     },
     {
       "n": "Bedroom Dancehall 😏💦",
@@ -982,14 +986,14 @@
           133
         ]
       ],
-      "date": "31 Dec 2026"
+      "date": "1 Jan 2027"
     },
     {
       "n": "Run Tings",
       "s": "Apple Music",
       "by": "Apple Music Reggae",
       "url": "https://music.apple.com/mw/playlist/run-tings/pl.e75fb4f0f6f649a89f7c28ef4cc0442f",
-      "date": "31 Dec 2026",
+      "date": "1 Jan 2027",
       "entries": [
         [
           "notch",
@@ -1006,7 +1010,7 @@
       "s": "Apple Music",
       "by": "Apple Music",
       "url": "https://music.apple.com/es/playlist/pressure-drop/pl.863b5b8f54b947e5beee578e171bb27d?l=en-GB",
-      "date": "31 Dec 2026",
+      "date": "1 Jan 2027",
       "entries": [
         [
           "notch",
@@ -1015,7 +1019,7 @@
       ]
     },
     {
-      "n": "🇯🇲  2026 Dancehall Mix Updated weekly!!🔥 New Dancehall  2026 Official  MIX",
+      "n": "🇯🇲  2027 Dancehall Mix Updated weekly!!🔥 New Dancehall  2027 Official  MIX",
       "by": "DJ Kenii",
       "s": "Spotify",
       "url": "https://open.spotify.com/playlist/63LkBCO9eY99pXyoVUcJMF",
@@ -1086,7 +1090,7 @@
           782
         ]
       ],
-      "date": "31 Dec 2026"
+      "date": "1 Jan 2027"
     },
     {
       "n": "2026 Dancehall Top 100  **Updated Weekly**",
@@ -1108,7 +1112,7 @@
           82
         ]
       ],
-      "date": "31 Dec 2026"
+      "date": "1 Jan 2027"
     },
     {
       "n": "🇯🇲 New 2026 Clean Dancehall Playlist  Mix🔥Updated weekly,  Positive Jamaican music, Best Songs only!!",
@@ -1138,7 +1142,7 @@
           697
         ]
       ],
-      "date": "31 Dec 2026"
+      "date": "1 Jan 2027"
     },
     {
       "n": "🇯🇲 2026 Dancehall Mix Fresh Finds - New Dancehall Hits🔥 Top Trending Dancehall Official/Reggae Weekly",
@@ -1149,66 +1153,66 @@
       "entries": [
         [
           "rumours",
-          90
+          91
         ],
         [
           "selfworth",
-          113
+          114
         ],
         [
           "lifeline",
-          125
+          126
         ],
         [
           "overwhelming",
-          358
+          361
         ],
         [
           "addicted",
-          375
+          378
         ],
         [
           "demongyal",
-          389
+          392
         ],
         [
           "levels",
-          410
+          413
         ],
         [
           "waterfall",
-          492
+          495
         ],
         [
           "coldstreetspt1_falconn",
-          534
+          537
         ],
         [
           "whatif",
-          547
+          550
         ],
         [
           "badgyal",
-          578
+          581
         ],
         [
           "gyalthief",
-          761
+          764
         ],
         [
           "timefiyou",
-          841
+          844
         ],
         [
           "iloveyou",
-          896
+          899
         ],
         [
           "good",
-          986
+          989
         ]
       ],
-      "date": "31 Dec 2026"
+      "date": "1 Jan 2027"
     },
     {
       "n": "CARLDE MAN Mix",
@@ -1222,7 +1226,7 @@
           16
         ]
       ],
-      "date": "31 Dec 2026"
+      "date": "1 Jan 2027"
     },
     {
       "n": "Blurbabyy Mix",
@@ -1236,7 +1240,7 @@
           10
         ]
       ],
-      "date": "31 Dec 2026"
+      "date": "1 Jan 2027"
     },
     {
       "n": "Reggae Tastemaker",
@@ -1250,7 +1254,7 @@
           23
         ]
       ],
-      "date": "31 Dec 2026"
+      "date": "1 Jan 2027"
     },
     {
       "n": "Gidiona Balentina Mix",
@@ -1264,7 +1268,7 @@
           5
         ]
       ],
-      "date": "31 Dec 2026"
+      "date": "1 Jan 2027"
     },
     {
       "n": "DANNY_SZN Mix",
@@ -1278,7 +1282,7 @@
           38
         ]
       ],
-      "date": "31 Dec 2026"
+      "date": "1 Jan 2027"
     },
     {
       "n": "Bigode da Mooca Mix",
@@ -1292,7 +1296,7 @@
           19
         ]
       ],
-      "date": "31 Dec 2026"
+      "date": "1 Jan 2027"
     },
     {
       "n": "Jamarii, 450 - No Days Off ( Official Music Video )",
@@ -1366,7 +1370,7 @@
           16
         ]
       ],
-      "date": "31 Dec 2026"
+      "date": "1 Jan 2027"
     },
     {
       "n": "Gyal Tunes Bruk Out",
@@ -1396,7 +1400,7 @@
           null
         ]
       ],
-      "date": "31 Dec 2026"
+      "date": "1 Jan 2027"
     },
     {
       "n": "Dancehall 2026 | New 🇯🇲",
@@ -1422,7 +1426,7 @@
           423
         ]
       ],
-      "date": "31 Dec 2026"
+      "date": "1 Jan 2027"
     },
     {
       "n": "CLEAN DANCEHALL 2026!🇯🇲",
@@ -1440,7 +1444,7 @@
           77
         ]
       ],
-      "date": "31 Dec 2026"
+      "date": "1 Jan 2027"
     },
     {
       "n": "🇯🇲 New 2025 Clean Dancehall Playlist  Mix🔥Updated weekly,  Positive Jamaican music, Best Songs only!! (2)",
@@ -1470,7 +1474,7 @@
           702
         ]
       ],
-      "date": "31 Dec 2026"
+      "date": "1 Jan 2027"
     }
   ]
 }
