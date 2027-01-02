@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "checkedAt": "2027-01-02T12:07:38Z",
-  "summary": "2 Jan 2027 EST: verified existing album track Chant (450, Pieces Of Me, 2:10) via authorized Spotify catalog, added for official BVI chart appearance. Audience and plays dates unchanged: 1 Jan official Spotify check confirmed 450 483,903 and Jamarii 115,677 monthly listeners and 19 matched popular-track counts. Lost (Jamarii & Weekday, 1 Jan) and Destiny previously verified. No new daily metrics scan due; prior source dates retained.",
+  "checkedAt": "2027-01-02T17:27:54Z",
+  "summary": "2 Jan 2027 EST: four previously released 450 tracks added from authorized Spotify track metadata for newly confirmed playlist appearances: 2 Face (Black Shadow), More Money Less Talking (Falconn), Size Ten and Blessings (Rajev Caution). Exact titles, credits, durations, official track URLs, covers and available preview URLs verified. Release dates and stream counts not available for these tracks; left blank/unset. Existing catalog and audience/plays dates retained; no daily statistics check due.",
   "artists": [
     {
       "n": "Jamarii",
@@ -988,6 +988,46 @@
       "url": "https://open.spotify.com/track/54xVplBX21iQojj7ngIHMi",
       "preview": "https://p.scdn.co/mp3-preview/fa38606c21907497aec65cb9de1d0b9bff29ef36.mp3",
       "secs": 130
+    },
+    "twoface": {
+      "n": "2 Face",
+      "a": "450, Black Shadow",
+      "img": "https://i.scdn.co/image/ab67616d0000b273c347ec403b64cb4f99ff76a8",
+      "url": "https://open.spotify.com/track/0cUBKZ2H2Jr4GQYPo8VxO7",
+      "preview": "https://p.scdn.co/mp3-preview/765875a280ae24d58766190ac04b7b1a67b3eeda.mp3",
+      "secs": 143,
+      "plays": "",
+      "playsDate": ""
+    },
+    "moremoneylesstalking": {
+      "n": "More Money Less Talking",
+      "a": "450, Falconn",
+      "img": "https://i.scdn.co/image/ab67616d0000b273cbbe81f289ffa6e4f6e1d67a",
+      "url": "https://open.spotify.com/track/2UvyVM2vAVdwHcGOOInmva",
+      "preview": "https://p.scdn.co/mp3-preview/c845de01d933563c880e0293066b617f5014e913.mp3",
+      "secs": 180,
+      "plays": "",
+      "playsDate": ""
+    },
+    "sizeten": {
+      "n": "Size Ten",
+      "a": "450",
+      "img": "https://i.scdn.co/image/ab67616d0000b2731bee92ee622e4366f206eed3",
+      "url": "https://open.spotify.com/track/0b5MILtW3uKWk0y79Guxp8",
+      "preview": "https://p.scdn.co/mp3-preview/59bf193513c26846dbfbb7f6963c685e3244cfe2.mp3",
+      "secs": 199,
+      "plays": "",
+      "playsDate": ""
+    },
+    "blessings": {
+      "n": "Blessings",
+      "a": "450, Rajev Caution",
+      "img": "https://i.scdn.co/image/ab67616d0000b2733f85090ac0aeba8d4982b668",
+      "url": "https://open.spotify.com/track/3R6nzzLDTP8YT8arYaM1UZ",
+      "preview": "https://p.scdn.co/mp3-preview/684c7883c262d331bb25753f4f5f4599e7388d4d.mp3",
+      "secs": 166,
+      "plays": "",
+      "playsDate": ""
     }
   }
 }
