@@ -1,7 +1,7 @@
 {
   "version": 1,
   "checkedAt": "2027-01-02T10:17:12Z",
-  "summary": "2 Jan 2027 EST: official US/JM reggae songs/videos, JM/BVI national and CA reggae songs 200/200; Anguilla 150/200; UK incomplete. US Top Notch #72, Wild n' Rich #134; No Days Off video #69, Good Morning #70. Kworb 450 complete Songs 05:05; Jamarii Jan 1 13:20 stale, official Apple preferred. PopVortex US reggae sales 100/100 no matches; Chartoo security check, indexed Jan 1 snapshots stale; iTunes modern dancehall/video and other markets incomplete. Florida radio #1; Reggae Vibes Jan 1–7, Soundcharts Dec 28 reconfirmed. Observer and Spotify/YouTube/Shazam/Audiomack/Deezer/Amazon/Billboard direct coverage incomplete; unverifiable rows retained. 84 current, 499 history.",
+  "summary": "2 Jan 2027 EST: official US/JM reggae songs/videos, JM/BVI national and CA reggae songs 200/200; Anguilla 150/200; UK incomplete. US Top Notch #72, Wild n' Rich #134; No Days Off video #69, Good Morning #70. Kworb 450 complete Songs 05:05; Jamarii Jan 1 13:20 stale, official Apple preferred. PopVortex US reggae sales 100/100 no matches; Chartoo security check, indexed Jan 1 snapshots stale; UK modern dancehall indexed Jan 1 19:27:20: Top Notch #19, Mirror Mirror #50, Mood #72; US modern dancehall older/conflicting; iTunes videos and other markets incomplete. Florida radio #1; Reggae Vibes Jan 1–7, Soundcharts Dec 28 reconfirmed. Observer and Spotify/YouTube/Shazam/Audiomack/Deezer/Amazon/Billboard direct coverage incomplete; unverifiable rows retained. 86 current, 499 history.",
   "rows": [
     {
       "t": "nopatience",
@@ -38,18 +38,6 @@
       "url": "https://audiomack.com/top/songs/dancehall",
       "h": false,
       "notes": "Official United States Caribbean Top Songs: 199/200 consecutive numbered entries inspected live 31 Dec 2026, 06:01–06:09 EST; exact credit 450 & Damian “Jr. Gong” Marley & Weekday. No upstream timestamp or verified signed movement. Rank 200 unavailable; prior unmatched positions retained. Select United States in country menu."
-    },
-    {
-      "t": "mood",
-      "r": 10,
-      "s": "iTunes",
-      "c": "Modern Dancehall Top Songs",
-      "l": "United Kingdom",
-      "date": "31 Dec 2026",
-      "d": 45,
-      "url": "https://www.chartoo.co.uk/itunes/topsongs/reggae/moderndancehall",
-      "h": false,
-      "notes": "Chartoo indexed UK iTunes Modern Dancehall paid-download chart, displayed snapshot 2026-12-31 19:20:27 (timezone unspecified); exact title Mood, credit 450 & Weekday. Signed movement +45. Partial indexed chart; live Chartoo security verification prevented direct inspection."
     },
     {
       "t": "prettygirlsaffirmation",
@@ -1010,6 +998,54 @@
       "url": "https://voiceofthecaribbean.com/",
       "h": false,
       "notes": "Voice of the Caribbean Florida Reggae & Dancehall Top 20 live 2 Jan 2027, 05:08–05:16 EST; #1 Good Morning, 450 Ft. Damian “Jr. Gong” Marley. No displayed upstream timestamp or movement."
+    },
+    {
+      "t": "notch",
+      "r": 19,
+      "s": "iTunes",
+      "c": "Modern Dancehall Top Songs",
+      "l": "United Kingdom",
+      "date": "1 Jan 2027",
+      "d": null,
+      "url": "https://www.chartoo.co.uk/itunes/topsongs/reggae/moderndancehall",
+      "h": false,
+      "notes": "Chartoo indexed UK iTunes Modern Dancehall paid-download chart, exact snapshot 2027-01-01 19:27:20 (timezone unspecified). #19 Top Notch, 450 & Weekday; Re (re-entry), no signed movement. Live Chartoo security verification blocked; partial indexed coverage, unmatched prior rows retained."
+    },
+    {
+      "t": "mirror",
+      "r": 50,
+      "s": "iTunes",
+      "c": "Modern Dancehall Top Songs",
+      "l": "United Kingdom",
+      "date": "1 Jan 2027",
+      "d": -27,
+      "url": "https://www.chartoo.co.uk/itunes/topsongs/reggae/moderndancehall",
+      "h": false,
+      "notes": "Chartoo indexed UK iTunes Modern Dancehall paid-download chart, exact snapshot 2027-01-01 19:27:20 (timezone unspecified). #50 Mirror Mirror, Jamarii & Shakespeare; signed movement -27. Live Chartoo security verification blocked; partial indexed coverage, unmatched prior rows retained."
+    },
+    {
+      "t": "mood",
+      "r": 72,
+      "s": "iTunes",
+      "c": "Modern Dancehall Top Songs",
+      "l": "United Kingdom",
+      "date": "1 Jan 2027",
+      "d": -32,
+      "url": "https://www.chartoo.co.uk/itunes/topsongs/reggae/moderndancehall",
+      "h": false,
+      "notes": "Chartoo indexed UK iTunes Modern Dancehall paid-download chart, exact snapshot 2027-01-01 19:27:20 (timezone unspecified). #72 Mood, 450 & Weekday; signed movement -32. Live Chartoo security verification blocked; partial indexed coverage, unmatched prior rows retained."
+    },
+    {
+      "t": "mood",
+      "r": 10,
+      "s": "iTunes",
+      "c": "Modern Dancehall Top Songs",
+      "l": "United Kingdom",
+      "date": "31 Dec 2026",
+      "d": 45,
+      "url": "https://www.chartoo.co.uk/itunes/topsongs/reggae/moderndancehall",
+      "h": true,
+      "notes": "Chartoo indexed UK iTunes Modern Dancehall paid-download chart, displayed snapshot 2026-12-31 19:20:27 (timezone unspecified); exact title Mood, credit 450 & Weekday. Signed movement +45. Partial indexed chart; live Chartoo security verification prevented direct inspection."
     },
     {
       "t": "gyalthief",
@@ -6986,18 +7022,6 @@
       "url": "https://music.apple.com/gb/new/top-charts/music-videos/?genreId=24",
       "h": true,
       "notes": "Official United Kingdom Reggae Top Music Videos: 200/200 consecutive numbered entries inspected in live check 30 Dec 2026, 12:01–12:08 EST; exact credit 450, Damian \"Jr. Gong\" Marley & Weekday. No upstream timestamp or verified signed movement."
-    },
-    {
-      "t": "selfworth",
-      "r": 74,
-      "s": "Apple Music",
-      "c": "Reggae Top Music Videos",
-      "l": "United Kingdom",
-      "date": "30 Dec 2026",
-      "d": null,
-      "url": "https://music.apple.com/gb/new/top-charts/music-videos/?genreId=24",
-      "h": true,
-      "notes": "Official United Kingdom Reggae Top Music Videos: 200/200 consecutive numbered entries inspected in live check 30 Dec 2026, 12:01–12:08 EST; exact credit 450 & CJTheChemist. No upstream timestamp or verified signed movement."
     }
   ]
 }
