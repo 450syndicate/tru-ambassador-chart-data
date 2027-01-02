@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "checkedAt": "2027-01-02T10:19:59Z",
-  "summary": "2 Jan 2027 EST: 34/36 Spotify lists fully loaded; 33 mapped completely, including Dancehall Mix | 2027 now accessible. One 2027 Dancehall Mix contains an alternate Imperfections track ID with unverified recording identity; previous placement/date retained. Gyal Tunes Bruk Out 280/282, all five known matches reconfirmed with null order; New 2025 Clean Dancehall (2) 600/1081 before rate limit, old entries/date retained. All five Apple Music lists fully verified (144/99/102/98/99 songs), unchanged. Public search found no independently verified new playlist; Spotify discovery limited by rate limit. Playlist order is not music chart rank.",
+  "checkedAt": "2027-01-02T17:28:39Z",
+  "summary": "2 Jan 2027 EST: 34/36 known Spotify playlists fully loaded and mapped (exact URI or unique matching title, credits and rounded duration); 1 filtered/partial (Gyal Tunes Bruk Out: 280/282, order null); 1 with uncertain alternate recordings retained, including Imperfections. All five Apple Music playlists fully verified (144/99/102/98/99 songs). Spotify discovery inspected 22 candidates; two new verified lists: 2026 Dancehall Gyal Dem Mix (236/236) and DJ Marniie Dancehall Mix (1200/1448, partial; order null, uncertain recordings omitted). Four catalog tracks added before publishing. Playlist order is not chart rank.",
   "playlists": [
     {
       "n": "Fever",
@@ -933,7 +933,7 @@
       "entries": [
         [
           "badgyal",
-          136
+          138
         ]
       ],
       "date": "2 Jan 2027"
@@ -1470,7 +1470,183 @@
           702
         ]
       ],
-      "date": "1 Jan 2027"
+      "date": "2 Jan 2027"
+    },
+    {
+      "n": "DANCEHALL MIX 2027/2026🇯🇲🇹🇹🥳-vybz kartel, teejay, malie donn, armanii, valiant, alkaline &mo",
+      "by": "DJ Marniie",
+      "s": "Spotify",
+      "url": "https://open.spotify.com/playlist/0wLULnUyK8kD9RBAKvrwje",
+      "img": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebbe5aa96129732351530928906",
+      "entries": [
+        [
+          "journey",
+          null
+        ],
+        [
+          "gyalthief",
+          null
+        ],
+        [
+          "twoface",
+          null
+        ],
+        [
+          "behonest",
+          null
+        ],
+        [
+          "knowwehyado",
+          null
+        ],
+        [
+          "moremoneylesstalking",
+          null
+        ],
+        [
+          "savemelife",
+          null
+        ],
+        [
+          "thunda",
+          null
+        ],
+        [
+          "wellnessbench",
+          null
+        ],
+        [
+          "crawsis",
+          null
+        ],
+        [
+          "badgyal",
+          null
+        ],
+        [
+          "gyalmagnetraw",
+          null
+        ],
+        [
+          "wild",
+          null
+        ],
+        [
+          "millions",
+          null
+        ],
+        [
+          "roses",
+          null
+        ],
+        [
+          "whatif",
+          null
+        ]
+      ],
+      "date": "2 Jan 2027"
+    },
+    {
+      "n": "2026 Dancehall Gyal Dem Mix",
+      "by": "Myles.J.C",
+      "s": "Spotify",
+      "url": "https://open.spotify.com/playlist/5zdhTWbcdiGjs82PI5DvOb",
+      "img": "https://mosaic.scdn.co/1280/ab67616d0000b27382d712e9751c297186d6836cab67616d0000b2739d9f63abe704d5dfbdda844bab67616d0000b273aeb71fb7ac6a710c2b3fee77ab67616d0000b273c4959ab8083dba6cdcf6408d",
+      "entries": [
+        [
+          "crawsis",
+          1
+        ],
+        [
+          "lonely",
+          2
+        ],
+        [
+          "badgyal",
+          6
+        ],
+        [
+          "roses",
+          8
+        ],
+        [
+          "sizeten",
+          48
+        ],
+        [
+          "noattachment",
+          85
+        ],
+        [
+          "gyalmagnetraw",
+          91
+        ],
+        [
+          "anomaly",
+          93
+        ],
+        [
+          "wellnessbench",
+          99
+        ],
+        [
+          "addicted",
+          109
+        ],
+        [
+          "demongyal",
+          114
+        ],
+        [
+          "iloveyou",
+          122
+        ],
+        [
+          "waterfall",
+          123
+        ],
+        [
+          "wild",
+          126
+        ],
+        [
+          "confession",
+          133
+        ],
+        [
+          "blessings",
+          136
+        ],
+        [
+          "nopatience",
+          139
+        ],
+        [
+          "dozeoff",
+          160
+        ],
+        [
+          "bounce30",
+          164
+        ],
+        [
+          "delulu",
+          167
+        ],
+        [
+          "sprinkler",
+          192
+        ],
+        [
+          "goodole",
+          208
+        ],
+        [
+          "notch",
+          235
+        ]
+      ],
+      "date": "2 Jan 2027"
     }
   ]
 }
