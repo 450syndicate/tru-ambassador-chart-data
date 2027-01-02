@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "checkedAt": "2027-01-02T00:13:20Z",
-  "summary": "1 Jan 2027 EST: official Spotify artist pages verified 450 483,903 and Jamarii 115,677 monthly listeners; 19 unique matched Popular song stream counts updated by exact track ID. Jamarii & Weekday's Lost (2:35), official Spotify single dated 1 Jan 2027, added with verified track ID, cover, credits and preview; 450's latest listed release remains Bruk Out. Kworb's aggregate song stats stale (5 Sep 2026); prior plays and release dates retained where not verified. Added verified 450 album track Destiny (3:05) via authorized Spotify metadata for its indexed US iTunes Modern Dancehall chart appearance; metrics unchanged.",
+  "checkedAt": "2027-01-02T12:07:38Z",
+  "summary": "2 Jan 2027 EST: verified existing album track Chant (450, Pieces Of Me, 2:10) via authorized Spotify catalog, added for official BVI chart appearance. Audience and plays dates unchanged: 1 Jan official Spotify check confirmed 450 483,903 and Jamarii 115,677 monthly listeners and 19 matched popular-track counts. Lost (Jamarii & Weekday, 1 Jan) and Destiny previously verified. No new daily metrics scan due; prior source dates retained.",
   "artists": [
     {
       "n": "Jamarii",
@@ -980,6 +980,14 @@
       "preview": "https://p.scdn.co/mp3-preview/71f8bfc26d73f4de548d1aa1e57b20c93d87dd17.mp3",
       "secs": 185,
       "apple": ""
+    },
+    "chant": {
+      "n": "Chant",
+      "a": "450",
+      "img": "https://i.scdn.co/image/ab67616d0000b273381917501191be18743d9590",
+      "url": "https://open.spotify.com/track/54xVplBX21iQojj7ngIHMi",
+      "preview": "https://p.scdn.co/mp3-preview/fa38606c21907497aec65cb9de1d0b9bff29ef36.mp3",
+      "secs": 130
     }
   }
 }
