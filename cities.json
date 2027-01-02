@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "checkedAt": "2027-01-02T03:23:16Z",
-  "summary": "1 Jan 2027 EST: all 106 city names discovered on official Apple Music directory. Fully inspected 36/106 city playlists (900 consecutive numbered tracks), including Kingston, New York City, Miami, Los Angeles, Atlanta, Birmingham, London, Toronto, Lagos and Accra. Kingston: Top Notch, 450 & Weekday #10, unchanged. No other exact artist/title matches in 35 other fully checked cities. Remaining 70 playlists not inspected this run; prior verified positions outside inspected cities retained with original dates.",
+  "checkedAt": "2027-01-02T10:17:42Z",
+  "summary": "2 Jan 2027 EST: all 106 city names discovered on official Apple Music directory. Fully inspected 25/106 City Top 25 playlists (625 consecutive numbered songs), including Kingston, Miami, Los Angeles, Atlanta, Birmingham, Accra and 19 others. Top Notch, 450 & Weekday, Kingston #8 (previous verified #10); no other exact matches in 24 fully checked cities. Remaining 81 not fully inspected, including New York City; prior verified positions outside inspected cities retained with original dates.",
   "cityCheck": {
     "checked": [
       "Accra",
@@ -21,27 +21,16 @@
       "Budapest",
       "Chicago",
       "Houston",
-      "Johannesburg",
       "Kingston",
-      "Lagos",
-      "London",
       "Los Angeles",
-      "Manchester",
       "Miami",
-      "Montréal",
-      "Nairobi",
       "Nashville",
-      "New York City",
-      "Ottawa",
       "San Francisco",
       "San Juan",
-      "Santo Domingo",
       "Seattle",
-      "Toronto",
-      "Vancouver",
       "Washington, D.C."
     ],
-    "date": "1 Jan 2027",
+    "date": "2 Jan 2027",
     "url": "https://music.apple.com/us/new/top-charts/city-charts"
   },
   "rows": [
@@ -158,8 +147,21 @@
       "date": "1 Jan 2027",
       "d": 0,
       "url": "https://music.apple.com/us/playlist/top-25-kingston/pl.66938025d1cf488093eeaee2b93b888b",
-      "h": false,
+      "h": true,
       "notes": "Official Apple Music Kingston City Top 25: all 25 sequential numbered rows inspected live 1 Jan 2027 EST; exact #10 Top Notch, 450 & Weekday. Unchanged versus preceding verified scan.",
+      "city": "Kingston"
+    },
+    {
+      "t": "notch",
+      "r": 8,
+      "s": "Apple Music",
+      "l": "Kingston, Jamaica",
+      "c": "City Top 25",
+      "date": "2 Jan 2027",
+      "d": null,
+      "url": "https://music.apple.com/us/playlist/top-25-kingston/pl.66938025d1cf488093eeaee2b93b888b",
+      "h": false,
+      "notes": "Official Kingston City Top 25: all 25 consecutively numbered songs inspected live 2 Jan 2027. Exact credit: 450 & Weekday, Apple Music song 6835633581. Previous verified rank #10; source does not supply signed movement.",
       "city": "Kingston"
     }
   ],
@@ -169,11 +171,11 @@
       "s": "Apple Music",
       "by": "Apple Music",
       "url": "https://music.apple.com/us/playlist/top-25-kingston/pl.66938025d1cf488093eeaee2b93b888b",
-      "date": "1 Jan 2027",
+      "date": "2 Jan 2027",
       "entries": [
         [
           "notch",
-          10
+          8
         ]
       ],
       "city": "Kingston"
