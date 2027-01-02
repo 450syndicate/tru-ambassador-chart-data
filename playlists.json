@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "checkedAt": "2027-01-01T20:19:52Z",
-  "summary": "1 Jan 2027 EST: 35/36 known Spotify playlists fully inspected using authorized ordered results; Gyal Tunes Bruk Out 280/282 (filtered), prior unmatched entries retained and confirmed order left null. Earlier partial New 2025 Clean Dancehall (2) now fully inspected (1,081/1,081). All five Apple Music playlists fully inspected live (144, 99, 102, 98, 99 tracks); placements unchanged. 13 new Spotify candidates searched, 11 complete, two filtered; no exact target songs confirmed. Exact track IDs or unambiguous title, credits and duration/preview matched; order is not chart rank.",
+  "checkedAt": "2027-01-02T03:16:29Z",
+  "summary": "1 Jan 2027 EST: 33/36 known Spotify playlists fully inspected (complete ordered item totals); exact track IDs or unambiguous title, credits and duration matched. Gyal Tunes Bruk Out 280/282, order null; Dancehall Mix | 2027 access denied; New 2025 Clean Dancehall (2) 840/1081 before rate limit; prior unverifiable placements retained. All five Apple Music playlists fully inspected live (144/99/102/98/99 tracks), unchanged. Bruk Out in This Is Shakespeare #11 (was #15); other order changes reconciled. Public search for new placements yielded no independently verified new playlist; connector rate-limited further discovery. Playlist order is not chart rank.",
   "playlists": [
     {
       "n": "Fever",
@@ -687,7 +687,7 @@
         ],
         [
           "brukout",
-          15
+          11
         ]
       ],
       "date": "1 Jan 2027"
@@ -775,15 +775,15 @@
       "entries": [
         [
           "good",
-          90
+          92
         ],
         [
           "dozeoff",
-          168
+          170
         ],
         [
           "nopatience",
-          205
+          207
         ]
       ],
       "date": "1 Jan 2027"
@@ -876,51 +876,51 @@
       "entries": [
         [
           "notch",
-          19
+          20
         ],
         [
           "goodole",
-          103
+          104
         ],
         [
           "bounce30",
-          124
+          125
         ],
         [
           "iloveyou",
-          142
+          143
         ],
         [
           "pleasure",
-          147
+          148
         ],
         [
           "confession",
-          164
+          165
         ],
         [
           "rumours",
-          171
+          172
         ],
         [
           "lifeline",
-          215
+          216
         ],
         [
           "dozeoff",
-          247
+          248
         ],
         [
           "provethemwrong",
-          292
+          293
         ],
         [
           "nopatience",
-          327
+          328
         ],
         [
           "delulu",
-          355
+          356
         ]
       ]
     },
