@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "checkedAt": "2027-01-02T02:06:16Z",
-  "summary": "1 Jan 2027 EST: official Apple Reggae US/JM songs and US videos (200 each); US #73/#137; national JM, Anguilla & BVI (200 each). BVI No Days Off #84, Wellness Bench #137, Bad Gyal #190. Kworb complete Songs 450 20:50, Jamarii 13:20; official ranks supersede conflicting trackers. Chartoo live security verification; older/partial indexed sales and conflicting streaming data retained/rejected as applicable. PopVortex US reggae sales search no matches; iTunes videos unverified. Florida #1 corroborated by Observer Dec 30; Reggae Vibes Jan 1–7 and Soundcharts Dec 28 reconfirmed. Other markets, Spotify, Audiomack, YouTube, Shazam, Deezer, Amazon and Billboard incomplete; prior verified rows retained. 83 current, 499 history.",
+  "checkedAt": "2027-01-02T02:11:42Z",
+  "summary": "1 Jan 2027 EST: official Apple Reggae songs US/JM/UK/CA and videos US/JM, national JM/Anguilla/BVI (200 each). US #73/#137; BVI No Days Off #84, Wellness Bench #137, Bad Gyal #190. Kworb complete Songs 450 20:50, Jamarii 13:20; official ranks supersede conflicts. Chartoo live security verification; cached/partial sales retained, conflicting streaming rejected. PopVortex US reggae sales 100 no matches; iTunes videos unverified. Audiomack JM 200, US 199 (unmatched retained). Florida #1 live, Observer Dec 30; Reggae Vibes Jan 1–7 and Soundcharts Dec 28 reconfirmed. Spotify national charts login required; other markets, YouTube, Shazam, Deezer, Amazon and Billboard incomplete; prior verified rows retained. 83 current, 499 history.",
   "rows": [
     {
       "t": "nopatience",
@@ -313,7 +313,7 @@
       "d": null,
       "url": "https://music.apple.com/gb/new/top-charts/songs/?genreId=24",
       "h": false,
-      "notes": "Official United Kingdom Reggae Top Songs: 200/200 consecutive numbered ranks inspected live 1 Jan 2027, 20:07–20:19 EST (scan window). Exact credit: 450 & Weekday. No upstream timestamp or verified signed movement."
+      "notes": "Official United Kingdom Reggae Top Songs: 200/200 consecutive numbered ranks inspected live 1 Jan 2027, 21:06–21:11 EST (scan window). Exact credit: 450 & Weekday. No upstream timestamp or verified signed movement."
     },
     {
       "t": "wild",
@@ -325,7 +325,7 @@
       "d": null,
       "url": "https://music.apple.com/gb/new/top-charts/songs/?genreId=24",
       "h": false,
-      "notes": "Official United Kingdom Reggae Top Songs: 200/200 consecutive numbered ranks inspected live 1 Jan 2027, 20:07–20:19 EST (scan window). Exact credit: 450 & Weekday. No upstream timestamp or verified signed movement."
+      "notes": "Official United Kingdom Reggae Top Songs: 200/200 consecutive numbered ranks inspected live 1 Jan 2027, 21:06–21:11 EST (scan window). Exact credit: 450 & Weekday. No upstream timestamp or verified signed movement."
     },
     {
       "t": "notch",
@@ -337,7 +337,7 @@
       "d": null,
       "url": "https://music.apple.com/ca/new/top-charts/songs/?genreId=24",
       "h": false,
-      "notes": "Official Canada Reggae Top Songs: 200/200 consecutive numbered ranks inspected live 1 Jan 2027, 20:07–20:19 EST (scan window). Exact credit: 450 & Weekday. No upstream timestamp or verified signed movement."
+      "notes": "Official Canada Reggae Top Songs: 200/200 consecutive numbered ranks inspected live 1 Jan 2027, 21:06–21:11 EST (scan window). Exact credit: 450 & Weekday. No upstream timestamp or verified signed movement."
     },
     {
       "t": "wild",
@@ -349,7 +349,7 @@
       "d": null,
       "url": "https://music.apple.com/ca/new/top-charts/songs/?genreId=24",
       "h": false,
-      "notes": "Official Canada Reggae Top Songs: 200/200 consecutive numbered ranks inspected live 1 Jan 2027, 20:07–20:19 EST (scan window). Exact credit: 450 & Weekday. No upstream timestamp or verified signed movement."
+      "notes": "Official Canada Reggae Top Songs: 200/200 consecutive numbered ranks inspected live 1 Jan 2027, 21:06–21:11 EST (scan window). Exact credit: 450 & Weekday. No upstream timestamp or verified signed movement."
     },
     {
       "t": "good",
@@ -361,7 +361,7 @@
       "d": null,
       "url": "https://music.apple.com/jm/new/top-charts/music-videos/?genreId=24",
       "h": false,
-      "notes": "Official Jamaica Reggae Top Music Videos: 200/200 consecutive numbered ranks inspected live 1 Jan 2027, 20:07–20:19 EST (scan window). Exact credit: 450, Damian \"Jr. Gong\" Marley & Weekday. No upstream timestamp or verified signed movement."
+      "notes": "Official Jamaica Reggae Top Music Videos: 200/200 consecutive numbered ranks inspected live 1 Jan 2027, 21:06–21:11 EST (scan window). Exact credit: 450, Damian \"Jr. Gong\" Marley & Weekday. No upstream timestamp or verified signed movement."
     },
     {
       "t": "days",
@@ -373,7 +373,7 @@
       "d": null,
       "url": "https://music.apple.com/jm/new/top-charts/music-videos/?genreId=24",
       "h": false,
-      "notes": "Official Jamaica Reggae Top Music Videos: 200/200 consecutive numbered ranks inspected live 1 Jan 2027, 20:07–20:19 EST (scan window). Exact credit: Jamarii, 450 & Weekday. No upstream timestamp or verified signed movement."
+      "notes": "Official Jamaica Reggae Top Music Videos: 200/200 consecutive numbered ranks inspected live 1 Jan 2027, 21:06–21:11 EST (scan window). Exact credit: Jamarii, 450 & Weekday. No upstream timestamp or verified signed movement."
     },
     {
       "t": "staytonight",
@@ -469,7 +469,7 @@
       "d": null,
       "url": "https://audiomack.com/top/songs/dancehall",
       "h": false,
-      "notes": "Official Jamaica Caribbean Top Songs: 200/200 consecutive numbered ranks inspected live 1 Jan 2027, 20:07–20:19 EST (scan window). Exact credit: 450 & Weekday. Selected Jamaica and Caribbean. No upstream timestamp or verified signed movement."
+      "notes": "Official Jamaica Caribbean Top Songs: 200/200 consecutive numbered entries inspected live 1 Jan 2027, 21:06–21:11 EST (scan window). Exact credit: 450 & Weekday. No upstream timestamp or verified signed movement."
     },
     {
       "t": "mood",
@@ -481,7 +481,7 @@
       "d": null,
       "url": "https://audiomack.com/top/songs/dancehall",
       "h": false,
-      "notes": "Official Jamaica Caribbean Top Songs: 200/200 consecutive numbered ranks inspected live 1 Jan 2027, 20:07–20:19 EST (scan window). Exact credit: 450 & Weekday. Selected Jamaica and Caribbean. No upstream timestamp or verified signed movement."
+      "notes": "Official Jamaica Caribbean Top Songs: 200/200 consecutive numbered entries inspected live 1 Jan 2027, 21:06–21:11 EST (scan window). Exact credit: 450 & Weekday. No upstream timestamp or verified signed movement."
     },
     {
       "t": "days",
@@ -493,7 +493,7 @@
       "d": null,
       "url": "https://audiomack.com/top/songs/dancehall",
       "h": false,
-      "notes": "Official Jamaica Caribbean Top Songs: 200/200 consecutive numbered ranks inspected live 1 Jan 2027, 20:07–20:19 EST (scan window). Exact credit: Jamarii, 450 & Weekday. Selected Jamaica and Caribbean. No upstream timestamp or verified signed movement."
+      "notes": "Official Jamaica Caribbean Top Songs: 200/200 consecutive numbered entries inspected live 1 Jan 2027, 21:06–21:11 EST (scan window). Exact credit: Jamarii, 450 & Weekday. No upstream timestamp or verified signed movement."
     },
     {
       "t": "mirror",
@@ -505,7 +505,7 @@
       "d": null,
       "url": "https://audiomack.com/top/songs/dancehall",
       "h": false,
-      "notes": "Official Jamaica Caribbean Top Songs: 200/200 consecutive numbered ranks inspected live 1 Jan 2027, 20:07–20:19 EST (scan window). Exact credit: Jamarii & Shakespeare. Selected Jamaica and Caribbean. No upstream timestamp or verified signed movement."
+      "notes": "Official Jamaica Caribbean Top Songs: 200/200 consecutive numbered entries inspected live 1 Jan 2027, 21:06–21:11 EST (scan window). Exact credit: Jamarii & Shakespeare. No upstream timestamp or verified signed movement."
     },
     {
       "t": "notokay",
@@ -517,7 +517,7 @@
       "d": null,
       "url": "https://audiomack.com/top/songs/dancehall",
       "h": false,
-      "notes": "Official Jamaica Caribbean Top Songs: 200/200 consecutive numbered ranks inspected live 1 Jan 2027, 20:07–20:19 EST (scan window). Exact credit: 450 & Weekday. Selected Jamaica and Caribbean. No upstream timestamp or verified signed movement."
+      "notes": "Official Jamaica Caribbean Top Songs: 200/200 consecutive numbered entries inspected live 1 Jan 2027, 21:06–21:11 EST (scan window). Exact credit: 450 & Weekday. No upstream timestamp or verified signed movement."
     },
     {
       "t": "notch",
@@ -529,7 +529,7 @@
       "d": null,
       "url": "https://audiomack.com/top/songs/dancehall",
       "h": false,
-      "notes": "Official United States Caribbean Top Songs: 199/200 consecutive numbered ranks inspected live 1 Jan 2027, 20:07–20:19 EST (scan window). Exact credit: 450 & Weekday. Selected United States and Caribbean. No upstream timestamp or verified signed movement. Rank 200 unavailable; prior unmatched positions retained."
+      "notes": "Official United States Caribbean Top Songs: 199/200 consecutive numbered entries inspected live 1 Jan 2027, 21:06–21:11 EST (scan window). Exact credit: 450 & Weekday. No upstream timestamp or verified signed movement. Rank 200 unavailable; prior unmatched placements retained."
     },
     {
       "t": "mood",
@@ -541,7 +541,7 @@
       "d": null,
       "url": "https://audiomack.com/top/songs/dancehall",
       "h": false,
-      "notes": "Official United States Caribbean Top Songs: 199/200 consecutive numbered ranks inspected live 1 Jan 2027, 20:07–20:19 EST (scan window). Exact credit: 450 & Weekday. Selected United States and Caribbean. No upstream timestamp or verified signed movement. Rank 200 unavailable; prior unmatched positions retained."
+      "notes": "Official United States Caribbean Top Songs: 199/200 consecutive numbered entries inspected live 1 Jan 2027, 21:06–21:11 EST (scan window). Exact credit: 450 & Weekday. No upstream timestamp or verified signed movement. Rank 200 unavailable; prior unmatched placements retained."
     },
     {
       "t": "notokay",
@@ -553,7 +553,7 @@
       "d": null,
       "url": "https://audiomack.com/top/songs/dancehall",
       "h": false,
-      "notes": "Official United States Caribbean Top Songs: 199/200 consecutive numbered ranks inspected live 1 Jan 2027, 20:07–20:19 EST (scan window). Exact credit: 450 & Weekday. Selected United States and Caribbean. No upstream timestamp or verified signed movement. Rank 200 unavailable; prior unmatched positions retained."
+      "notes": "Official United States Caribbean Top Songs: 199/200 consecutive numbered entries inspected live 1 Jan 2027, 21:06–21:11 EST (scan window). Exact credit: 450 & Weekday. No upstream timestamp or verified signed movement. Rank 200 unavailable; prior unmatched placements retained."
     },
     {
       "t": "days",
@@ -565,7 +565,7 @@
       "d": null,
       "url": "https://audiomack.com/top/songs/dancehall",
       "h": false,
-      "notes": "Official United States Caribbean Top Songs: 199/200 consecutive numbered ranks inspected live 1 Jan 2027, 20:07–20:19 EST (scan window). Exact credit: Jamarii, 450 & Weekday. Selected United States and Caribbean. No upstream timestamp or verified signed movement. Rank 200 unavailable; prior unmatched positions retained."
+      "notes": "Official United States Caribbean Top Songs: 199/200 consecutive numbered entries inspected live 1 Jan 2027, 21:06–21:11 EST (scan window). Exact credit: Jamarii, 450 & Weekday. No upstream timestamp or verified signed movement. Rank 200 unavailable; prior unmatched placements retained."
     },
     {
       "t": "good",
@@ -577,7 +577,7 @@
       "d": 0,
       "url": "https://voiceofthecaribbean.com/",
       "h": false,
-      "notes": "Official Florida chart #1 Good Morning, 450 Ft. Damian “Jr. Gong” Marley, verified live 1 Jan 2027, 20:07–20:19 EST (scan window); all 20 rows inspected. Jamaica Observer 30 Dec 2026 confirms second consecutive week at #1. No station snapshot timestamp."
+      "notes": "Voice of the Caribbean official Florida Reggae & Dancehall Top 20 Singles chart: all 20 numbered rows inspected live 1 Jan 2027, 21:06–21:11 EST (scan window); #1 Good Morning, 450 ft. Damian “Jr. Gong” Marley. Jamaica Observer 30 Dec 2026 confirms #1 for second week; no upstream timestamp on radio page."
     },
     {
       "t": "notch",
