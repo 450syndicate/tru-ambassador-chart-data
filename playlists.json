@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "checkedAt": "2027-01-02T03:16:29Z",
-  "summary": "1 Jan 2027 EST: 33/36 known Spotify playlists fully inspected (complete ordered item totals); exact track IDs or unambiguous title, credits and duration matched. Gyal Tunes Bruk Out 280/282, order null; Dancehall Mix | 2027 access denied; New 2025 Clean Dancehall (2) 840/1081 before rate limit; prior unverifiable placements retained. All five Apple Music playlists fully inspected live (144/99/102/98/99 tracks), unchanged. Bruk Out in This Is Shakespeare #11 (was #15); other order changes reconciled. Public search for new placements yielded no independently verified new playlist; connector rate-limited further discovery. Playlist order is not chart rank.",
+  "checkedAt": "2027-01-02T10:19:59Z",
+  "summary": "2 Jan 2027 EST: 34/36 Spotify lists fully loaded; 33 mapped completely, including Dancehall Mix | 2027 now accessible. One 2027 Dancehall Mix contains an alternate Imperfections track ID with unverified recording identity; previous placement/date retained. Gyal Tunes Bruk Out 280/282, all five known matches reconfirmed with null order; New 2025 Clean Dancehall (2) 600/1081 before rate limit, old entries/date retained. All five Apple Music lists fully verified (144/99/102/98/99 songs), unchanged. Public search found no independently verified new playlist; Spotify discovery limited by rate limit. Playlist order is not music chart rank.",
   "playlists": [
     {
       "n": "Fever",
@@ -19,14 +19,14 @@
           60
         ]
       ],
-      "date": "1 Jan 2027"
+      "date": "2 Jan 2027"
     },
     {
       "n": "All Reggae",
       "s": "Apple Music",
       "by": "Apple Music",
       "url": "https://music.apple.com/jm/playlist/all-reggae/pl.70e5370006504b09bff1119a281119f0",
-      "date": "1 Jan 2027",
+      "date": "2 Jan 2027",
       "entries": [
         [
           "notch",
@@ -242,7 +242,7 @@
           48
         ]
       ],
-      "date": "1 Jan 2027"
+      "date": "2 Jan 2027"
     },
     {
       "n": "This Is 450",
@@ -452,14 +452,14 @@
           50
         ]
       ],
-      "date": "1 Jan 2027"
+      "date": "2 Jan 2027"
     },
     {
       "n": "Breaking Reggae",
       "s": "Apple Music",
       "by": "Apple Music",
       "url": "https://music.apple.com/hr/playlist/breaking-reggae/pl.93db219da1b547b6add3123f999a90ed",
-      "date": "1 Jan 2027",
+      "date": "2 Jan 2027",
       "entries": [
         [
           "codeswitch",
@@ -575,7 +575,7 @@
           35
         ]
       ],
-      "date": "1 Jan 2027"
+      "date": "2 Jan 2027"
     },
     {
       "n": "New Dancehall 2027 🇯🇲 Official",
@@ -601,7 +601,7 @@
           90
         ]
       ],
-      "date": "1 Jan 2027"
+      "date": "2 Jan 2027"
     },
     {
       "n": "New Dancehall 2027 🇯🇲 — Latest Songs & Riddims",
@@ -631,14 +631,14 @@
           151
         ]
       ],
-      "date": "1 Jan 2027"
+      "date": "2 Jan 2027"
     },
     {
       "n": "Worldwide Riddim",
       "s": "Apple Music",
       "by": "Apple Music",
       "url": "https://music.apple.com/mx/playlist/worldwide-riddim/pl.6b5b097ae9904504ab9229a39b9e0062?l=en-GB",
-      "date": "1 Jan 2027",
+      "date": "2 Jan 2027",
       "entries": [
         [
           "notch",
@@ -658,7 +658,7 @@
           20
         ]
       ],
-      "date": "1 Jan 2027"
+      "date": "2 Jan 2027"
     },
     {
       "n": "This Is Nhance",
@@ -672,7 +672,7 @@
           28
         ]
       ],
-      "date": "1 Jan 2027"
+      "date": "2 Jan 2027"
     },
     {
       "n": "This Is Shakespeare",
@@ -690,7 +690,7 @@
           11
         ]
       ],
-      "date": "1 Jan 2027"
+      "date": "2 Jan 2027"
     },
     {
       "n": "R&B Connect",
@@ -704,7 +704,7 @@
           81
         ]
       ],
-      "date": "1 Jan 2027"
+      "date": "2 Jan 2027"
     },
     {
       "n": "This Is Valiant",
@@ -718,7 +718,7 @@
           11
         ]
       ],
-      "date": "1 Jan 2027"
+      "date": "2 Jan 2027"
     },
     {
       "n": "This Is Shaneil Muir",
@@ -732,7 +732,7 @@
           4
         ]
       ],
-      "date": "1 Jan 2027"
+      "date": "2 Jan 2027"
     },
     {
       "n": "New Reggae 2027 🇯🇲 — Latest Songs & Riddims",
@@ -746,7 +746,7 @@
           2
         ]
       ],
-      "date": "1 Jan 2027"
+      "date": "2 Jan 2027"
     },
     {
       "n": "Top 100 Weekly: Jamaica",
@@ -764,7 +764,7 @@
           94
         ]
       ],
-      "date": "1 Jan 2027"
+      "date": "2 Jan 2027"
     },
     {
       "n": "JAMAICAN DANCEHALL TRENDING HITS 2026🎵🔥",
@@ -786,7 +786,7 @@
           207
         ]
       ],
-      "date": "1 Jan 2027"
+      "date": "2 Jan 2027"
     },
     {
       "n": "New 2027 Dancehall 🇯🇲 [Ex]",
@@ -794,7 +794,7 @@
       "s": "Spotify",
       "url": "https://open.spotify.com/playlist/77PHsWeaTxJKa2WVJgTuv9",
       "img": "https://mosaic.scdn.co/1280/ab67616d0000b273093bb154f78bdb7492fb87b0ab67616d0000b27313c0b382c47133789ffeeda0ab67616d0000b2738d56bb5bae13e95b4c595584ab67616d0000b273bec2feaae57190409e77da16",
-      "date": "1 Jan 2027",
+      "date": "2 Jan 2027",
       "entries": [
         [
           "notokay",
@@ -872,7 +872,7 @@
       "s": "Spotify",
       "url": "https://open.spotify.com/playlist/3p1Iaf0a1C5VYthG52nUpP",
       "img": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000bebbccfd57151e33ef2ffc99412c",
-      "date": "1 Jan 2027",
+      "date": "2 Jan 2027",
       "entries": [
         [
           "notch",
@@ -936,7 +936,7 @@
           136
         ]
       ],
-      "date": "1 Jan 2027"
+      "date": "2 Jan 2027"
     },
     {
       "n": "2026 Dancehall Bedroom Mix💦🛏️",
@@ -950,7 +950,7 @@
           4
         ]
       ],
-      "date": "1 Jan 2027"
+      "date": "2 Jan 2027"
     },
     {
       "n": "2026 Soca & Dancehall Mix",
@@ -968,7 +968,7 @@
           165
         ]
       ],
-      "date": "1 Jan 2027"
+      "date": "2 Jan 2027"
     },
     {
       "n": "Bedroom Dancehall 😏💦",
@@ -982,14 +982,14 @@
           133
         ]
       ],
-      "date": "1 Jan 2027"
+      "date": "2 Jan 2027"
     },
     {
       "n": "Run Tings",
       "s": "Apple Music",
       "by": "Apple Music Reggae",
       "url": "https://music.apple.com/mw/playlist/run-tings/pl.e75fb4f0f6f649a89f7c28ef4cc0442f",
-      "date": "1 Jan 2027",
+      "date": "2 Jan 2027",
       "entries": [
         [
           "notch",
@@ -1006,7 +1006,7 @@
       "s": "Apple Music",
       "by": "Apple Music",
       "url": "https://music.apple.com/es/playlist/pressure-drop/pl.863b5b8f54b947e5beee578e171bb27d?l=en-GB",
-      "date": "1 Jan 2027",
+      "date": "2 Jan 2027",
       "entries": [
         [
           "notch",
@@ -1108,7 +1108,7 @@
           82
         ]
       ],
-      "date": "1 Jan 2027"
+      "date": "2 Jan 2027"
     },
     {
       "n": "🇯🇲 New 2026 Clean Dancehall Playlist  Mix🔥Updated weekly,  Positive Jamaican music, Best Songs only!!",
@@ -1138,7 +1138,7 @@
           697
         ]
       ],
-      "date": "1 Jan 2027"
+      "date": "2 Jan 2027"
     },
     {
       "n": "🇯🇲 2026 Dancehall Mix Fresh Finds - New Dancehall Hits🔥 Top Trending Dancehall Official/Reggae Weekly",
@@ -1208,7 +1208,7 @@
           989
         ]
       ],
-      "date": "1 Jan 2027"
+      "date": "2 Jan 2027"
     },
     {
       "n": "CARLDE MAN Mix",
@@ -1222,7 +1222,7 @@
           12
         ]
       ],
-      "date": "1 Jan 2027"
+      "date": "2 Jan 2027"
     },
     {
       "n": "Blurbabyy Mix",
@@ -1236,7 +1236,7 @@
           8
         ]
       ],
-      "date": "1 Jan 2027"
+      "date": "2 Jan 2027"
     },
     {
       "n": "Reggae Tastemaker",
@@ -1250,7 +1250,7 @@
           23
         ]
       ],
-      "date": "1 Jan 2027"
+      "date": "2 Jan 2027"
     },
     {
       "n": "Gidiona Balentina Mix",
@@ -1261,10 +1261,10 @@
       "entries": [
         [
           "applause",
-          4
+          5
         ]
       ],
-      "date": "1 Jan 2027"
+      "date": "2 Jan 2027"
     },
     {
       "n": "DANNY_SZN Mix",
@@ -1275,10 +1275,10 @@
       "entries": [
         [
           "applause",
-          44
+          48
         ]
       ],
-      "date": "1 Jan 2027"
+      "date": "2 Jan 2027"
     },
     {
       "n": "Bigode da Mooca Mix",
@@ -1289,10 +1289,10 @@
       "entries": [
         [
           "applause",
-          18
+          30
         ]
       ],
-      "date": "1 Jan 2027"
+      "date": "2 Jan 2027"
     },
     {
       "n": "Jamarii, 450 - No Days Off ( Official Music Video )",
@@ -1366,7 +1366,7 @@
           16
         ]
       ],
-      "date": "1 Jan 2027"
+      "date": "2 Jan 2027"
     },
     {
       "n": "Gyal Tunes Bruk Out",
@@ -1396,7 +1396,7 @@
           null
         ]
       ],
-      "date": "1 Jan 2027"
+      "date": "2 Jan 2027"
     },
     {
       "n": "Dancehall 2026 | New 🇯🇲",
@@ -1422,7 +1422,7 @@
           423
         ]
       ],
-      "date": "1 Jan 2027"
+      "date": "2 Jan 2027"
     },
     {
       "n": "CLEAN DANCEHALL 2026!🇯🇲",
@@ -1440,7 +1440,7 @@
           77
         ]
       ],
-      "date": "1 Jan 2027"
+      "date": "2 Jan 2027"
     },
     {
       "n": "🇯🇲 New 2025 Clean Dancehall Playlist  Mix🔥Updated weekly,  Positive Jamaican music, Best Songs only!! (2)",
